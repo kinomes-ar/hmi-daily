@@ -85,6 +85,36 @@ motorcycle.com, electrek, designboom, brand newsrooms); this may use part of the
 fetch budget. Name the show in the title so readers see they are from the show, and
 keep `tag` as one of the beats below.
 
+**Temporary: Auto Guangzhou 2026 (through 2026-12-10 Asia/Shanghai, then ignore this block).**
+The 24th Guangzhou International Auto Show (广州车展 / Auto Guangzhou) runs **27 Nov–6 Dec
+2026** at the Canton Fair Complex (media day 27 Nov; professional days 28–29 Nov; public
+30 Nov–6 Dec). If today in Asia/Shanghai is **on or before 10 Dec 2026**, treat it as a
+major trade show and **research it FIRST**, before STASH / Motionographer / Yanko / the
+usual graphic sources. If today is **after 10 Dec 2026**, ignore this entire block, go
+back to the normal source order, and do not keep the extra sources below as defaults.
+
+Search keywords, in addition to the usual HMI terms: `广州车展`, `广州国际汽车展览会`,
+`Auto Guangzhou`, `Guangzhou Auto Show`.
+
+Temporary sources — fetch these **in addition to** the existing list; do not drop any
+current source: CarNewsChina (promote from "a check, not a default" to a default listing
+page in this window), CnEVPost (`cnevpost.com`), 懂车帝 (`dongchedi.com`, original
+articles only), 汽车之家 (`autohome.com.cn` original news rooms such as `/news/` — never
+`chejiahao` dealer/user posts or forums), 42号车库 (`42how.com`), brand newsrooms,
+designboom, carscoops, electrek, cardesignnews, and the official show site
+`autoguangzhou.org.cn`.
+
+Aim for several show stories per edition in this window (target 4–6 when the day is rich;
+never fewer than 3 on a weekday if relevant HMI / cockpit / interior / UX / design
+launches exist). Name `广州车展` or `Auto Guangzhou` in the title so readers can see they
+are from the show. Keep `tag` as one of the normal beats. Skip generic price/range
+launches with no design or interface angle.
+
+During this window only, a Chinese automaker story may lead or be a Feishu pick when it
+has a genuinely new control, graphic, or cabin idea from the show — not another bigger
+screen, HUD size, or range figure. After 10 Dec 2026 the normal "Chinese automakers are
+not the lead" rule applies again.
+
 **Core beats, in priority order**
 
 1. **Car / motorcycle / scooter HMI and cockpit** — clusters, center screens, HUDs,

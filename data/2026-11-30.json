@@ -208,5 +208,49 @@
   "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
   "img": "assets/2026-11-30-16.jpg",
   "img_src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B6927_e6db04.jpeg?quality=90&strip=all&crop=0%2C6.9923008450148%2C100%2C78.534031413613&w=1200"
+ },
+ {
+  "tag": "Interaction",
+  "t": "Auto Guangzhou: T09's Vortex talks in light",
+  "en": "The Avatr T09 production model is on the Guangzhou Auto Show stand. At the centre of the cabin is Vortex, a retractable unit with a 360-degree seamless dual-section curve and 118 independently addressable RGB-LEDs. It ties into a 6-layer, 24-point ambient system for welcome and farewell, music rhythm, and a warning when a car approaches from behind. A 10.25-inch cluster sits with two 17.2-inch 3.4K displays, and an NFC pad under the console pairs a phone.",
+  "blurb": "A retractable 118-LED Vortex cues welcome, music and rear traffic beside two 17.2-inch screens",
+  "zh": "阿维塔T09量产车在广州车展展台上亮相。座舱核心是可升降的Vortex情感涡流：360度无缝双曲面，内藏118颗可独立控制的RGB-LED，并与6层24点氛围灯联动，用于迎宾、送别、音乐节奏和后方来车提醒。仪表是10.25英寸，两侧各一块17.2英寸3.4K屏，中岛下方有NFC贴车区域。",
+  "ko": "아바타 T09 양산 모델이 광저우 모터쇼 전시장에 올랐다. 실내 중심은 오르내리는 Vortex다. 360도 이음새 없는 이중 곡면 안에 독립 제어 RGB-LED 118개가 들어 있고, 6층 24포인트 앰비언트 조명과 맞물려 환영, 배웅, 음악 리듬, 후방 접근 경고를 빛으로 보여 준다. 계기판은 10.25인치이고, 양옆에 17.2인치 3.4K 화면이 있으며, 센터 콘솔 아래 NFC로 스마트폰을 붙인다.",
+  "src": "CarNewsChina",
+  "url": "https://carnewschina.com/2026/11/27/avatr-t09-production-model-debuts-at-guangzhou-auto-show-slated-for-2026-launch/",
+  "img_url": "https://carnewschina.com/wp-content/uploads/2026/11/e59bbee78987-171_webhook_1500x900_q85_1795755912.jpg"
+ },
+ {
+  "tag": "Interaction",
+  "t": "Auto Guangzhou: Countryman keeps the circle",
+  "en": "The third-generation MINI Countryman made its China debut at Auto Guangzhou, for a 2027 on-sale date. A 240 mm circular OLED still sits in the middle of the dash, now running MINI OS 9, and folds the cluster, entertainment and driver-assist into one disc. Under the circle, a row of paddle switches starts the car, picks a gear and changes drive modes, with a firm click. Eight modes retune the interface; Nomad shifts the graphics and the cabin mood for going outdoors.",
+  "blurb": "A 240 mm circular OLED runs MINI OS 9, with start, gear and mode paddles under the disc",
+  "zh": "第三代MINI COUNTRYMAN在广州车展完成中国首秀，计划2027年上市。仪表台正中仍是直径240毫米的圆形OLED，运行MINI OS 9，把仪表、娱乐和驾驶辅助收进同一块圆屏。圆屏下方一排拨杆负责启动、换挡和驾驶模式，手感干脆。八种模式会改界面，其中游牧模式把图形和座舱气氛切到户外。",
+  "ko": "3세대 미니 컨트리맨이 광저우 모터쇼에서 중국 첫선을 보였다. 국내 판매는 2027년이다. 대시 한가운데 지름 240mm 원형 OLED가 그대로 있고, 이제 MINI OS 9를 돌려 계기판과 엔터테인먼트, 주행 보조를 한 원에 담는다. 원 아래 일렬의 패들 스위치로 시동, 기어, 주행 모드를 고르며 클릭이 분명하다. 모드 8가지가 인터페이스를 바꾸고, 유목 모드는 그래픽과 실내 분위기를 야외에 맞춘다.",
+  "src": "Sina Auto",
+  "url": "https://auto.sina.com.cn/newcar/2026-11-27/detail-inkaesnc3130780.shtml",
+  "img_url": "https://n.sinaimg.cn/auto/transform/384/w710h474/20261127/9f13-5f4b4d03e1b3bbd1ab3177300c1c944e.png"
+ },
+ {
+  "tag": "Cockpit",
+  "t": "Auto Guangzhou: the GLC offers two screen plans",
+  "en": "Mercedes-Benz put the electric GLC on sale at Auto Guangzhou, in Haoya, Huiyin and Xingbo trims. The cabin is offered two ways: a split super screen of a 10.3-inch cluster plus 14-inch centre and 14-inch passenger displays, or a single 39.1-inch MBUX panoramic pane, the widest screen Mercedes has fitted. Both run MB.OS on a Snapdragon 8295. The choice is the story: three separate sheets, or one unbroken slab.",
+  "blurb": "The electric GLC is sold with a split 10.3+14+14 screen, or one 39.1-inch MBUX pane",
+  "zh": "梅赛德斯-奔驰纯电GLC在广州车展上市，提供皓雅、晖银、星铂三个版本。座舱有两套屏幕方案：一套是10.3英寸仪表加14英寸中控和14英寸副驾的分体超级屏，另一套是39.1英寸MBUX全景一体巨幕，也是奔驰目前用过的最大车载屏。两套都跑MB.OS，芯片是骁龙8295。真正的看点是选择本身：三块分开的屏，还是一块不断开的玻璃。",
+  "ko": "메르세데스-벤츠가 광저우 모터쇼에서 순수 전기 GLC를 출시했다. 하오야, 후이인, 싱보 트림이다. 실내 화면은 두 가지다. 10.3인치 계기판과 14인치 센터, 14인치 조수석으로 나뉜 슈퍼 스크린, 또는 벤츠가 지금까지 넣은 가장 넓은 39.1인치 MBUX 파노라마 단일 패널. 둘 다 스냅드래곤 8295 위의 MB.OS로 돌아간다. 이야기의 핵심은 선택 자체다. 세 장의 화면이냐, 이음새 없는 한 장의 유리냐.",
+  "src": "Autohome",
+  "url": "https://www.autohome.com.cn/news/202611/1318706.html",
+  "img_url": "https://car3.autoimg.cn/cardfs/product/g34/M01/62/5D/620x0_1_autohomecar__ChxpV2oEZjWANC7dAFSN-ipRNy8709.jpg"
+ },
+ {
+  "tag": "Cockpit",
+  "t": "Auto Guangzhou: NX7, a 55-inch sheet of glass",
+  "en": "Dongfeng Nissan put the NX7 on sale at Auto Guangzhou on 27 November. The official brief puts a 17.3-inch centre screen and a 55-inch AR-HUD in the cabin, running on a Qualcomm Snapdragon 8295P. It is framed as a family plug-in hybrid, but the interface idea is the HUD taking a wide band of the windscreen while the centre display stays a single floating slab. No second passenger screen is mentioned in the launch note.",
+  "blurb": "The NX7 launch cabin is a 17.3-inch centre screen plus a 55-inch AR-HUD, on a Snapdragon 8295P",
+  "zh": "东风日产NX7于11月27日在广州车展正式上市。官方把座舱写成17.3英寸中控屏加55英寸AR-HUD，芯片是高通骁龙8295P。车是给家庭的插混SUV，但界面上的做法是抬头显示占住前风挡的宽幅，中控仍是一块悬浮屏。上市稿里没有提到副驾第二块屏。",
+  "ko": "둥펑 닛산이 11월 27일 광저우 모터쇼에서 NX7을 출시했다. 공식 발표는 실내에 17.3인치 센터 스크린과 55인치 AR-HUD를 넣고, 칩은 퀄컴 스냅드래곤 8295P라고 적었다. 가족용 플러그인 하이브리드로 소개되지만, 인터페이스의 포인트는 HUD가 앞유리 너비를 쓰고 센터는 떠 있는 한 장의 화면으로 남는다는 점이다. 출시문에는 조수석 두 번째 화면이 나오지 않는다.",
+  "src": "Nissan",
+  "url": "https://www.nissan.com.cn/all-news/all-pressrelease/6052",
+  "img_url": "https://resource.nissan.com.cn/upload/image/202611/d2bef0a4380648a1a6c5c25b1dbd07a6.jpg"
  }
 ]
