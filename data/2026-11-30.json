@@ -218,7 +218,9 @@
   "ko": "아바타 T09 양산 모델이 광저우 모터쇼 전시장에 올랐다. 실내 중심은 오르내리는 Vortex다. 360도 이음새 없는 이중 곡면 안에 독립 제어 RGB-LED 118개가 들어 있고, 6층 24포인트 앰비언트 조명과 맞물려 환영, 배웅, 음악 리듬, 후방 접근 경고를 빛으로 보여 준다. 계기판은 10.25인치이고, 양옆에 17.2인치 3.4K 화면이 있으며, 센터 콘솔 아래 NFC로 스마트폰을 붙인다.",
   "src": "CarNewsChina",
   "url": "https://carnewschina.com/2026/11/27/avatr-t09-production-model-debuts-at-guangzhou-auto-show-slated-for-2026-launch/",
-  "img_url": "https://carnewschina.com/wp-content/uploads/2026/11/e59bbee78987-171_webhook_1500x900_q85_1795755912.jpg"
+  "img_url": "https://carnewschina.com/wp-content/uploads/2026/11/e59bbee78987-171_webhook_1500x900_q85_1795755912.jpg",
+  "img": "assets/2026-11-30-17.jpg",
+  "img_src": "https://carnewschina.com/wp-content/uploads/2026/11/e59bbee78987-171_webhook_1500x900_q85_1795755912.jpg"
  },
  {
   "tag": "Interaction",
@@ -229,7 +231,9 @@
   "ko": "3세대 미니 컨트리맨이 광저우 모터쇼에서 중국 첫선을 보였다. 국내 판매는 2027년이다. 대시 한가운데 지름 240mm 원형 OLED가 그대로 있고, 이제 MINI OS 9를 돌려 계기판과 엔터테인먼트, 주행 보조를 한 원에 담는다. 원 아래 일렬의 패들 스위치로 시동, 기어, 주행 모드를 고르며 클릭이 분명하다. 모드 8가지가 인터페이스를 바꾸고, 유목 모드는 그래픽과 실내 분위기를 야외에 맞춘다.",
   "src": "Sina Auto",
   "url": "https://auto.sina.com.cn/newcar/2026-11-27/detail-inkaesnc3130780.shtml",
-  "img_url": "https://n.sinaimg.cn/auto/transform/384/w710h474/20261127/9f13-5f4b4d03e1b3bbd1ab3177300c1c944e.png"
+  "img_url": "https://n.sinaimg.cn/auto/transform/384/w710h474/20261127/9f13-5f4b4d03e1b3bbd1ab3177300c1c944e.png",
+  "img": "assets/2026-11-30-18.png",
+  "img_src": "https://n.sinaimg.cn/auto/transform/384/w710h474/20261127/9f13-5f4b4d03e1b3bbd1ab3177300c1c944e.png"
  },
  {
   "tag": "Cockpit",
@@ -240,7 +244,9 @@
   "ko": "메르세데스-벤츠가 광저우 모터쇼에서 순수 전기 GLC를 출시했다. 하오야, 후이인, 싱보 트림이다. 실내 화면은 두 가지다. 10.3인치 계기판과 14인치 센터, 14인치 조수석으로 나뉜 슈퍼 스크린, 또는 벤츠가 지금까지 넣은 가장 넓은 39.1인치 MBUX 파노라마 단일 패널. 둘 다 스냅드래곤 8295 위의 MB.OS로 돌아간다. 이야기의 핵심은 선택 자체다. 세 장의 화면이냐, 이음새 없는 한 장의 유리냐.",
   "src": "Autohome",
   "url": "https://www.autohome.com.cn/news/202611/1318706.html",
-  "img_url": "https://car3.autoimg.cn/cardfs/product/g34/M01/62/5D/620x0_1_autohomecar__ChxpV2oEZjWANC7dAFSN-ipRNy8709.jpg"
+  "img_url": "https://car3.autoimg.cn/cardfs/product/g34/M01/62/5D/620x0_1_autohomecar__ChxpV2oEZjWANC7dAFSN-ipRNy8709.jpg",
+  "img": "assets/2026-11-30-19.jpg",
+  "img_src": "https://car3.autoimg.cn/cardfs/product/g34/M01/62/5D/620x0_1_autohomecar__ChxpV2oEZjWANC7dAFSN-ipRNy8709.jpg"
  },
  {
   "tag": "Cockpit",
@@ -251,6 +257,8 @@
   "ko": "둥펑 닛산이 11월 27일 광저우 모터쇼에서 NX7을 출시했다. 공식 발표는 실내에 17.3인치 센터 스크린과 55인치 AR-HUD를 넣고, 칩은 퀄컴 스냅드래곤 8295P라고 적었다. 가족용 플러그인 하이브리드로 소개되지만, 인터페이스의 포인트는 HUD가 앞유리 너비를 쓰고 센터는 떠 있는 한 장의 화면으로 남는다는 점이다. 출시문에는 조수석 두 번째 화면이 나오지 않는다.",
   "src": "Nissan",
   "url": "https://www.nissan.com.cn/all-news/all-pressrelease/6052",
-  "img_url": "https://resource.nissan.com.cn/upload/image/202611/d2bef0a4380648a1a6c5c25b1dbd07a6.jpg"
+  "img_url": "https://resource.nissan.com.cn/upload/image/202611/d2bef0a4380648a1a6c5c25b1dbd07a6.jpg",
+  "img": "assets/2026-11-30-20.jpg",
+  "img_src": "https://resource.nissan.com.cn/upload/image/202611/d2bef0a4380648a1a6c5c25b1dbd07a6.jpg"
  }
 ]
