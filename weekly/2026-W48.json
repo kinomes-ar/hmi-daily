@@ -1,0 +1,89 @@
+{
+ "week": "2026-W48",
+ "from": "2026-11-23",
+ "to": "2026-11-27",
+ "title": {
+  "en": "Ads leave the home, the road looks filmed, sand follows the tilt",
+  "zh": "广告离开主屏，路看起来像拍的，沙子跟着倾斜走",
+  "ko": "광고가 홈을 떠나고, 길은 촬영처럼 보이며, 모래는 기울기를 따른다"
+ },
+ "intro": {
+  "en": "The week opened on a Xiaomi Android TV home with the ads taken out, and closed on a phone full of sand. Between them Tesla's Reality View replaced the driving wireframe with a photoreal road you can tap, and Antibody opened Blade Runner 2099 inside a chemical airlock. Safe Sand, anywhere from 100,000 to 460,000 grains that slide when the phone tilts, is the picture that ends the five days. No story took a heart. None was marked not for me. What repeats is an interface with almost no chrome: a bookmark that turns still diagrams into motion, nine Audi keys on a tray, a cluster stood on its end, and a woodcut that recuts itself when the sun moves.",
+  "zh": "这一周从一台广告被拿掉的小米安卓电视主屏开始，停在一部装满沙子的手机上。中间特斯拉的Reality View把驾驶线框换成一条可以点的实拍感道路，Antibody把《银翼杀手2099》的片头放进一道化学气闸。Safe Sand里有十万到四十六万颗沙，手机一斜就滑，这是五天结束时的那张图。没有故事得到红心。也没有故事被标成不想看。反复出现的是几乎没有边框的界面：书签一拖，静图就动；奥迪九颗键在托盘上；一块仪表立起来；木刻在太阳一移时重新刻过。",
+  "ko": "이번 주는 광고가 빠진 샤오미 안드로이드 TV 홈에서 시작해, 모래로 찬 휴대폰에서 끝난다. 그 사이 테슬라의 리얼리티 뷰는 주행 와이어프레임을 탭할 수 있는 실사 같은 도로로 바꿨고, 안티바디는 블레이드 러너 2099의 타이틀을 화학 에어록 안에 두었다. 세이프 샌드는 10만 개에서 46만 개의 알갱이가 기기를 기울이면 미끄러지고, 그 그림이 닷새를 닫는다. 하트를 받은 이야기는 없다. 마음에 안 든다고 표시된 것도 없다. 반복되는 것은 프레임이 거의 없는 인터페이스다. 책갈피를 끌면 정지 그림이 움직이고, 아우디의 키 아홉은 트레이 위에 있으며, 클러스터는 세로로 서고, 목판은 해가 움직이면 다시 새겨진다."
+ },
+ "cats": [
+  {
+   "tag": "Cockpit",
+   "en": "Four cabins, none hearted. Honda's Avancier leaves the first-row panel bare: no switches, climate on one centre display, the shifter on the column. LG's UltraView puts two pictures on one windshield, a far AR-HUD for speed and navigation and a nearer Hover screen for climate. Audi's tray holds nine physical keys under the glass. Stowed, the screen draws a twin of those keys; extended, the twin goes and a palm rest appears. Geely's Galaxy M8 drops the panoramic glass and the HUD. One 15.4-inch screen runs Flyme Auto 2.",
+   "zh": "四个座舱，没有红心。本田Avancier把前排面板留空：没有开关，空调在一块中央屏上，换挡杆挪到转向柱。LG的UltraView在一块挡风玻璃上放两层画面，远处的AR-HUD给速度和导航，近处的Hover屏给空调和状态。奥迪的托盘在玻璃下面放了九颗实体键。收起时，屏幕在下沿画这些键的孪生；托盘滑出，孪生消失，掌托出现。吉利银河M8是M9的五座双胞胎，拿掉全景玻璃和HUD。一块15.4英寸悬浮屏跑Flyme Auto 2，水晶旋钮、木饰和麂皮留在中岛上。",
+   "ko": "콕핏 넷, 하트 없음. 혼다 아방시에는 1열 패널을 비운다. 스위치는 없고, 공조는 센터 디스플레이 하나이며, 시프터는 컬럼으로 옮긴다. LG 울트라뷰는 한 유리에 그림 둘을 둔다. 먼 AR-HUD는 속도와 내비, 가까운 호버 화면은 공조와 상태다. 아우디의 트레이는 유리 아래 물리 키 아홉을 둔다. 접혀 있으면 화면이 그 키의 쌍을 그리고, 나오면 쌍은 사라지고 팜레스트가 나타난다. 지리 갤럭시 M8은 M9의 5인승 쌍둥이고, 파노라마 유리와 HUD를 뺀다. 15.4인치 플로팅 스크린 하나가 플라이미 오토 2를 돌리고, 크리스털 노브와 우드, 스웨이드는 콘솔에 남는다.",
+   "items": ["2026-11-23-2", "2026-11-24-2", "2026-11-25-2", "2026-11-27-6"]
+  },
+  {
+   "tag": "Interaction",
+   "en": "Fifteen controls, none hearted. Tesla's Reality View, inside FSD v15, draws buildings and traffic from overhead, and a tap changes the plan. Safe Sand fills a phone with 100,000 to 460,000 grains that slide when it tips. There is no menu. Android Auto 18.2 puts Spotify and the dialer in a side list. Kia's LA stand uses physical dials whose screens redraw the car. The Innioasis Y2 ring slides, it does not spin. Ford's Ranger puts rail cameras inside the centre touchscreen. BMW's 11/2026.3 update makes Panoramic Vision widgets larger.",
+   "zh": "十五条控制，没有红心。特斯拉的Reality View在FSD v15里从上方画出建筑、人行横道和周围的车，点那张图就能改计划。Safe Sand把十万到四十六万颗沙铺进手机。一斜就滑。没有菜单。Android Auto 18.2把Spotify、YouTube Music和拨号放成一侧的列表，正在播放条更大。起亚在洛杉矶车展的展台用实体旋钮，屏幕上的车会跟着转动重画。Innioasis Y2的环是滑的，不转。福特Ranger把轨道引导和摄像头画面放进中央触屏。宝马11/2026.3让全景视界的小组件在黑条上变得更大。",
+   "ko": "조작 열다섯, 하트 없음. 테슬라의 리얼리티 뷰는 FSD v15 안에서 건물, 횡단보도, 주변 교통을 위에서 그리고, 그 그림을 탭하면 계획이 바뀐다. 세이프 샌드는 휴대폰을 10만 개에서 46만 개의 알갱이로 채운다. 기울이면 미끄러진다. 메뉴는 없다. 안드로이드 오토 18.2는 스포티파이, 유튜브 뮤직, 다이얼러를 옆 목록에 두고, 재생 막대를 키운다. 기아의 LA 오토쇼 부스는 물리 다이얼이고, 돌리면 화면의 차가 다시 그려진다. 이노아시스 Y2의 링은 미끄러지고, 돌지 않는다. 포드의 레인저는 레일 안내와 카메라 영상을 센터 터치스크린 안에 둔다. BMW 11/2026.3은 파노라믹 비전 위젯을 검은 띠 위에서 더 크게 만든다.",
+   "items": ["2026-11-24-1", "2026-11-27-1", "2026-11-25-5", "2026-11-24-9", "2026-11-27-9", "2026-11-26-2", "2026-11-25-7"]
+  },
+  {
+   "tag": "AI",
+   "en": "Ten tool stories, none hearted. CleanYourTV takes the ads off a Xiaomi Android TV home in about ninety minutes, and the PlayStation on another input becomes a tap. Ideogram 4.6 edits in place up to native 4K, and a recolor can land on a brand hex. Figma's agent is generally available in FigJam and Slides: a messy board becomes a spec, and a deck can start from that outline. An Anthropic Artifact gets its own toolbar icon. Canva's connector hands back an editable file, and Magic Layers splits a flat picture into text and objects. Counterpunch 0.4, in the browser, builds Arabic letters from five shared bases.",
+   "zh": "十条工具，没有红心。CleanYourTV大约九十分钟拿掉小米安卓电视主屏上的广告，另一个输入上的PlayStation变成一次点击。Ideogram 4.6就地编辑，最高原生4K，重新上色可以落到品牌的十六进制色值。Figma的代理在FigJam和Slides里全面开放：一块乱的板变成一份规格，演示可以从那份提纲开始。Anthropic的Artifact有了自己的工具栏图标。Canva的接口交回可编辑文件，Magic Layers把一张平面图拆成文字和物件。浏览器里的Counterpunch 0.4用五个共用基底来做阿拉伯字母。",
+   "ko": "도구 열, 하트 없음. 클린유어TV는 약 90분 만에 샤오미 안드로이드 TV 홈에서 광고를 빼고, 다른 입력의 플레이스테이션은 한 번의 탭이 된다. 아이디오그램 4.6은 네이티브 4K까지 그 자리에서 고치고, 리컬러는 브랜드 헥스에 떨어질 수 있다. 피그마 에이전트는 피그잼과 슬라이드에서 일반 공개다. 어수선한 보드는 스펙이 되고, 덱은 그 개요에서 시작할 수 있다. 앤트로픽의 아티팩트는 자기 툴바 아이콘을 갖는다. 캔바의 연결은 편집 가능한 파일을 돌려주고, 매직 레이어는 평면 그림을 글자와 오브젝트로 쪼갠다. 브라우저의 카운터펀치 0.4는 공유 베이스 다섯으로 아랍 글자를 만든다.",
+   "items": ["2026-11-23-1", "2026-11-23-10", "2026-11-24-6", "2026-11-25-6", "2026-11-27-4", "2026-11-26-3"]
+  },
+  {
+   "tag": "Micromobility",
+   "en": "Four rider screens, none hearted. Bajaj's updated Pulsar RS200 replaces a bonded colour LCD with a 5-inch TFT, and Google Maps mirrors onto it. At IMOS in Tangerang, the Suzuki Burgman Street gets a 4.2-inch colour TFT, the first Ride Connect+ screen on a Suzuki scooter in Indonesia, with navigation, calls and the weather from the phone. The Kove 350 Rally stands a 6.75-inch display on its end, portrait, with Off-Road, Sport and a third mode. Honda's Hornet 2.0 meter is a colour TFT with two themes and three brightness levels, so gear and distance-to-empty sit in one glance.",
+   "zh": "四块骑行屏幕，没有红心。改款巴贾吉Pulsar RS200用一块5英寸TFT换掉粘结的彩色LCD，谷歌地图镜像上去。在坦格朗的IMOS上，铃木Burgman Street得到一块4.2英寸彩色TFT，这是印尼铃木踏板上第一块Ride Connect+屏幕，导航、来电和天气从手机来。Kove 350 Rally把一块6.75英寸屏立起来，竖放，有越野、运动和第三种模式。本田Hornet 2.0的仪表是彩色TFT，两种主题、三档亮度，挡位和剩余里程放在一眼能看到的地方。",
+   "ko": "라이더 화면 넷, 하트 없음. 바자지의 업데이트된 펄서 RS200은 붙박이 컬러 LCD를 5인치 TFT로 바꾸고, 구글 지도가 그 위로 미러링된다. 탕에랑 IMOS에서 스즈키 버그만 스트리트는 4.2인치 컬러 TFT를 받는다. 인도네시아 스즈키 스쿠터의 첫 라이드 커넥트+ 화면이고, 내비, 통화, 날씨는 휴대폰에서 온다. 코브 350 랠리는 6.75인치 디스플레이를 세로로 세우고, 오프로드, 스포츠, 세 번째 모드가 있다. 혼다 호넷 2.0의 미터는 테마 둘, 밝기 세 단계의 컬러 TFT라, 기어와 잔여 거리가 한눈에 앉는다.",
+   "items": ["2026-11-23-14", "2026-11-24-10", "2026-11-25-14", "2026-11-26-14"]
+  },
+  {
+   "tag": "Visual",
+   "en": "Twenty-one graphic stories, none hearted. SomeOne splits the Co-op clover into five Membershapes. Johnson Banks builds RIBA from four capitals whose shapes are the openings. Base Design keeps Visa's wingtip on a lone V and draws Visa Sans, with Displaay, from the wordmark's 12-degree angle. The Soulbreaker Codex looks like a parts catalogue until a bookmark turns the stills into motion. Fractura adds weight inside one strap, 56 to 140 units, and the outer box never grows. Camille Walala covers a platform in more than 30,000 tiles. Pedro Leal's Crua is a brutalist serif in 60 styles.",
+   "zh": "二十一条图形，没有红心。SomeOne把Co-op的三叶草拆成五块Membershapes，Co-op Headline从那些曲线里画出来。Johnson Banks用四个大写做RIBA，形状是开口，不是画出来的符号。Base Design把Visa的翼尖留在单独的V上，并和Displaay一起按字标12度的倾角画了Visa Sans。《Soulbreaker Codex》先看起来像零件目录，书签一拖，静帧就变成动画。Fractura把重量加在一条带子的内侧，56到140单位，外框不长大。Camille Walala用三万多块手工瓷砖盖住维勒班的站台。Pedro Leal的Crua是一套粗野主义衬线，一共60种样式。",
+   "ko": "그래픽 스물하나, 하트 없음. 섬원은 코옵의 클로버를 멤버셰이프 다섯으로 나누고, 코옵 헤드라인은 그 곡선에서 그린다. 존슨 뱅크스는 RIBA를 네 개의 대문자로 만들고, 형태는 그려진 심벌이 아니라 열린 구멍이다. 베이스 디자인은 비자 날개를 홀로 선 V에 남기고, 디스플라아이와 함께 워드마크의 12도 각으로 비자 산스를 그린다. 소울브레이커 코덱스는 부품 카탈로그처럼 보이다가, 책갈피가 정지 그림을 움직임으로 바꾼다. 프락투라는 끈 하나의 안쪽에 무게를 더하고, 56에서 140유닛이며, 바깥 상자는 커지지 않는다. 카미유 왈랄라는 빌뢰르반 플랫폼을 3만 장이 넘는 손수 타일로 덮는다. 페드로 레알의 크루아는 60스타일의 브루탈리스트 세리프다.",
+   "items": ["2026-11-23-4", "2026-11-23-7", "2026-11-25-4", "2026-11-27-3", "2026-11-27-7", "2026-11-26-6", "2026-11-27-11"]
+  },
+  {
+   "tag": "Motion",
+   "en": "Nine films, none hearted. Antibody opens Blade Runner 2099 as a chemical airlock: degraded analog video, DNA imaging, spectral colour, and Leopold Ross's score, with the illustrated story left out. Panic steps Yelp's new blocks at 12 frames a second. FOREAL bends the Galaxy Z Fold8 in two weeks, and the joke is Apple's late iPhone Duo. Ripplet's witch in The Tower moves on twos, against a world at 30. ManvsMachine sends a spare explorer ship through Hood Summit. Wix's Studio Two cuts from black to white, hard, not a fade. FrameScale floats the Cloud9 chair so NanoSOFT looks weightless.",
+   "zh": "九条片子，没有红心。Antibody把《银翼杀手2099》开成一道化学气闸：劣化的模拟视频、DNA成像、光谱色，加上Leopold Ross的配乐，插画叙事被留在外面。Panic让Yelp的新方块以每秒12帧走。FOREAL两周内折起Galaxy Z Fold8，笑话是苹果迟到的iPhone Duo。Ripplet的《The Tower》里，女巫按二格走，世界是30帧。ManvsMachine让一艘很空的探索船穿过Hood Summit。Wix的Studio Two从黑切到白，是硬切，不是淡入。FrameScale把Cloud9椅子浮起来，让NanoSOFT看起来没有重量。",
+   "ko": "필름 아홉, 하트 없음. 안티바디는 블레이드 러너 2099를 화학 에어록으로 연다. 열화된 아날로그 비디오, DNA 이미징, 스펙트럼 색, 레오폴드 로스의 음악이고, 삽화 서사는 밖에 둔다. 패닉은 옐프의 새 블록을 초당 12프레임으로 걷게 한다. 포리얼은 2주 만에 갤럭시 Z 폴드8을 접고, 농담은 늦은 애플 아이폰 듀오다. 리플렛의 더 타워에서 마녀는 2격으로 움직이고, 세계는 30이다. 맨브스머신은 여백이 많은 탐험선을 후드 서밋으로 보낸다. 윅스의 스튜디오 투는 검정에서 흰색으로 하드 컷이고, 페이드가 아니다. 프레임스케일은 클라우드9 의자를 띄워 나노소프트를 무게 없이 보이게 한다.",
+   "items": ["2026-11-26-1", "2026-11-26-4", "2026-11-27-2", "2026-11-24-3", "2026-11-24-7", "2026-11-25-3", "2026-11-23-3"]
+  },
+  {
+   "tag": "Realtime",
+   "en": "Eleven real-time pieces, none hearted. Tiny Brutalism is a black-and-white concrete diorama you can walk inside, rain on the towers. Tamás Rolfesz's woodcut is one Eevee material: move the sun and the print recuts, with no UVs. Will Hoskin's rally dust starts as groomed hair, and the car is shaded like molded plastic in Karma. A VRChat shader turns a hand into a galaxy, a window or glass with a universe inside. Santiago Forero's Caribbean alley is a kit of walls, lines aimed at a cathedral. Cozy Town cheats roof sizes so one camera holds the street.",
+   "zh": "十一条实时，没有红心。Tiny Brutalism是一座可以走进去的黑白混凝土模型，塔上有雨，作者是Jimjum的Mati Ernst。Tamás Rolfesz的木刻是一份Eevee材质：太阳一移，印版就重新刻过，不需要UV。Will Hoskin的拉力赛模型用梳理过的毛发做尘土，让棉花看起来像被扯开，再用Karma把车涂成注塑玩具。一个VRChat着色器把手变成星系，要么是一扇窗，要么是里面有宇宙的玻璃。Santiago Forero的加勒比小巷是一套可以互换的墙，引导线指向一座教堂。Cozy Town为了一个机位去改屋顶的尺寸，让插画的街道成立。",
+   "ko": "리얼타임 열하나, 하트 없음. 타이니 브루탈리즘은 걸어 들어갈 수 있는 흑백 콘크리트 디오라마다. 탑 위에 비가 있고, 짐줌의 마티 에른스트가 만들었다. 타마시 롤페스의 목판은 이브이 머티리얼 하나다. 해를 옮기면 판이 다시 새겨지고, UV는 없다. 윌 호스킨의 랠리 디오라마는 먼지를 그룸 헤어로 만들어 솜이 뜯긴 것처럼 보이게 한 뒤, 카르마에서 차를 사출 플라스틱처럼 칠한다. VR챗 셰이더는 손을 은하로 바꾼다. 창이거나, 안에 우주가 있는 유리다. 산티아고 포레로의 카리브 골목은 바꿔 끼우는 벽 키트이고, 유도선은 대성당을 향한다. 코지 타운은 카메라 하나가 삽화 거리를 품도록 지붕 크기를 속인다.",
+   "items": ["2026-11-25-1", "2026-11-26-5", "2026-11-27-5", "2026-11-24-5", "2026-11-23-5", "2026-11-27-12"]
+  },
+  {
+   "tag": "Design",
+   "en": "One design story, and it was not hearted. nendo and AREP's TGV INOUI is in service, and a river organises the whole graphic system. Broken white and grey circles sit on a warm grey shell. Bordeaux doors mark the entrances so they read against the body. Inside, one horizontal colour split runs across seats and walls, darker toward the floor. Headrests, lamps, coat hooks and grips share a pebble shape. Holes cut to save weight read as bubbles. The interview is about that gradient and those repeated parts, not a new train. The cabin gets quieter as the eye drops, which is the graphic doing the job of a material.",
+   "zh": "一条设计，没有红心。nendo和AREP的TGV INOUI已经投入运营，一条河组织了整套图形。暖灰车身上是碎开的白圈和灰圈。波尔多色的门和车身拉开对比，方便找到上车的位置。舱内一条水平分色穿过座椅和墙面，越靠近地板越深。头枕、灯、衣钩和扶手共用一种鹅卵石外形。为了减重开的孔，读起来像水泡。访谈谈的是这条渐变和这些重复的零件，不是一列新车。视线往下走，舱就更安静，图形在做材料的事。",
+   "ko": "디자인 한 건, 하트는 없다. 넨도와 AREP의 TGV INOUI는 이미 운행 중이고, 강이 그래픽 시스템 전체를 조직한다. 따뜻한 회색 차체 위에 깨진 흰 원과 회색 원이 놓인다. 보르도색 문은 차체와 대비되어 승차 위치를 읽히게 한다. 실내에서는 하나의 수평 색 분할이 좌석과 벽을 가로지르고, 바닥 쪽으로 갈수록 짙어진다. 헤드레스트, 조명, 코트 훅, 손잡이는 하나의 조약돌 형태를 나눈다. 무게를 줄이려 뚫은 구멍은 거품으로 읽힌다. 인터뷰는 그 그라데이션과 반복되는 부품에 대한 것이고, 새 열차가 아니다. 눈이 내려갈수록 실내는 더 조용해지고, 그래픽이 재료의 일을 한다.",
+   "items": ["2026-11-27-10"]
+  },
+  {
+   "tag": "Industrial",
+   "en": "Five objects, none hearted. Teenage Engineering's EP/BC-1 leaves the disc spinning on top, and a numpad punches a track into an 18-character red display. Strange Inventions writes the minute in iron dust, then wipes it. NINM Lab's Too is a clear player at 138 by 138 by 32 mm, and an 84.2-gram puck sticks on so the disc stays visible. BLASÉ hides a face behind a grille; tap the body and the eyes show. Pocket Obscura is a six-gram cube: lift a tab, light hits paper, lower it and the exposure ends.",
+   "zh": "五件物品，没有红心。Teenage Engineering的EP/BC-1让碟在顶上转，数字键盘把曲目打进一块18字符的红色显示。Strange Inventions用玻璃下的磁铁在铁粉里写下分钟，下一分钟再擦掉。NINM Lab的Too是一台透明CD机，按光盘盒的尺寸，138×138×32毫米，一只84.2克的音箱吸在一个角上，碟一直看得见。BLASÉ把一张脸藏在浅色格栅后面，拍一下机身，眼睛才出现。Pocket Obscura是一只大约六克的方块：掀开挡片，光打在纸上，放下，曝光结束。",
+   "ko": "사물 다섯, 하트 없음. 틴에이지 엔지니어링의 EP/BC-1은 디스크를 위에서 돌게 두고, 넘패드는 트랙을 18자의 빨간 디스플레이에 찍는다. 스트레인지 인벤션은 유리 아래 자석으로 철가루에 분을 쓰고, 다음 분에 지운다. NINM 랩의 투는 주얼 케이스 크기의 투명 CD 플레이어다. 138×138×32mm. 84.2그램 퍽이 한 모서리에 붙어 디스크가 계속 보인다. 블라제는 옅은 그릴 뒤에 얼굴을 숨기고, 본체를 두드리면 눈이 나타난다. 포켓 옵스큐라는 약 6그램의 큐브다. 탭을 들면 빛이 종이에 닿고, 내리면 노출이 끝난다.",
+   "items": ["2026-11-24-16", "2026-11-26-15", "2026-11-27-16", "2026-11-23-15", "2026-11-25-15"]
+  }
+ ],
+ "top": [],
+ "feedback": {
+  "skipped": [],
+  "actions": {
+   "en": "This week drew no hearts and no skips, so nothing in the five editions told us which kind of story to repeat or drop. The three-week window is just as thin: \"2 reaction(s) in the window (< 5): not enough signal, base quotas apply.\" Next week stays on the base mix: HMI 4, Micromobility 1, AI 2, Visual 6, Realtime 2, Product 1. No source is favoured, and none is deprioritised.",
+   "zh": "这一周没有红心，也没有“不想看”，五期里没有任何信号说明该多做或少做哪一类。三周窗口同样很薄：“2 reaction(s) in the window (< 5): not enough signal, base quotas apply.”下周维持基础配比：HMI 4、微出行 1、AI 2、视觉 6、实时 2、产品 1。没有来源被优先，也没有来源被降权。",
+   "ko": "이번 주는 하트도 스킵도 없어서, 다섯 판 어디에도 어떤 이야기를 더 하거나 덜 할지 말이 없다. 3주 창도 마찬가지로 얇다. “2 reaction(s) in the window (< 5): not enough signal, base quotas apply.” 다음 주는 기본 배분이다. HMI 4, 마이크로모빌리티 1, AI 2, 비주얼 6, 리얼타임 2, 제품 1. 우선하는 출처도, 뒤로 미는 출처도 없다."
+  }
+ }
+}
