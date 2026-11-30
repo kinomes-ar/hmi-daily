@@ -220,7 +220,8 @@
   "url": "https://carnewschina.com/2026/11/27/avatr-t09-production-model-debuts-at-guangzhou-auto-show-slated-for-2026-launch/",
   "img_url": "https://carnewschina.com/wp-content/uploads/2026/11/e59bbee78987-171_webhook_1500x900_q85_1795755912.jpg",
   "img": "assets/2026-11-30-17.jpg",
-  "img_src": "https://carnewschina.com/wp-content/uploads/2026/11/e59bbee78987-171_webhook_1500x900_q85_1795755912.jpg"
+  "img_src": "https://carnewschina.com/wp-content/uploads/2026/11/e59bbee78987-171_webhook_1500x900_q85_1795755912.jpg",
+  "show": {"en": "Auto Guangzhou 2026", "zh": "2026广州车展", "ko": "2026 광저우 모터쇼"}
  },
  {
   "tag": "Interaction",
@@ -233,7 +234,8 @@
   "url": "https://auto.sina.com.cn/newcar/2026-11-27/detail-inkaesnc3130780.shtml",
   "img_url": "https://n.sinaimg.cn/auto/transform/384/w710h474/20261127/9f13-5f4b4d03e1b3bbd1ab3177300c1c944e.png",
   "img": "assets/2026-11-30-18.png",
-  "img_src": "https://n.sinaimg.cn/auto/transform/384/w710h474/20261127/9f13-5f4b4d03e1b3bbd1ab3177300c1c944e.png"
+  "img_src": "https://n.sinaimg.cn/auto/transform/384/w710h474/20261127/9f13-5f4b4d03e1b3bbd1ab3177300c1c944e.png",
+  "show": {"en": "Auto Guangzhou 2026", "zh": "2026广州车展", "ko": "2026 광저우 모터쇼"}
  },
  {
   "tag": "Cockpit",
@@ -246,7 +248,8 @@
   "url": "https://www.autohome.com.cn/news/202611/1318706.html",
   "img_url": "https://car3.autoimg.cn/cardfs/product/g34/M01/62/5D/620x0_1_autohomecar__ChxpV2oEZjWANC7dAFSN-ipRNy8709.jpg",
   "img": "assets/2026-11-30-19.jpg",
-  "img_src": "https://car3.autoimg.cn/cardfs/product/g34/M01/62/5D/620x0_1_autohomecar__ChxpV2oEZjWANC7dAFSN-ipRNy8709.jpg"
+  "img_src": "https://car3.autoimg.cn/cardfs/product/g34/M01/62/5D/620x0_1_autohomecar__ChxpV2oEZjWANC7dAFSN-ipRNy8709.jpg",
+  "show": {"en": "Auto Guangzhou 2026", "zh": "2026广州车展", "ko": "2026 광저우 모터쇼"}
  },
  {
   "tag": "Cockpit",
@@ -259,6 +262,7 @@
   "url": "https://www.nissan.com.cn/all-news/all-pressrelease/6052",
   "img_url": "https://resource.nissan.com.cn/upload/image/202611/d2bef0a4380648a1a6c5c25b1dbd07a6.jpg",
   "img": "assets/2026-11-30-20.jpg",
-  "img_src": "https://resource.nissan.com.cn/upload/image/202611/d2bef0a4380648a1a6c5c25b1dbd07a6.jpg"
+  "img_src": "https://resource.nissan.com.cn/upload/image/202611/d2bef0a4380648a1a6c5c25b1dbd07a6.jpg",
+  "show": {"en": "Auto Guangzhou 2026", "zh": "2026广州车展", "ko": "2026 광저우 모터쇼"}
  }
 ]

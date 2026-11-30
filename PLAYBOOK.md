@@ -27,7 +27,8 @@ today's file is on the site. Keep this order:
    Creative Boom, It's Nice That, designboom, 80 Level, Yanko, then cockpit sources.
    CarNewsChina is a check, not a default: open it only to see whether a Chinese
    automaker actually shipped a new interface idea.
-2. **Write** `data/<today>.json` (target 16 stories, never fewer than 12) as soon as
+2. **Write** `data/<today>.json` (target 16 stories, never fewer than 12, plus any `show`
+   stories) as soon as
    you have a valid set. Do not keep browsing after the file validates.
 3. **Validate** with `python3 check_edition.py data/<today>.json` and fix every ERROR.
 4. **Build** with `python3 build.py standalone`, then **commit and**
@@ -85,6 +86,21 @@ motorcycle.com, electrek, designboom, brand newsrooms); this may use part of the
 fetch budget. Name the show in the title so readers see they are from the show, and
 keep `tag` as one of the beats below.
 
+**Trade-show special section (permanent).** During any major motor or mobility
+trade show — Auto Guangzhou, Auto Shanghai, Auto Beijing, IAA, EICMA, CES,
+Geneva and other motor shows, Eurobike, and the same kind of fair — research it
+first, as the paragraph above says. When the day is rich, aim for 4–6 show
+stories (fewer only when there are not that many relevant HMI / cockpit /
+interior / UX / design launches). On each of those stories set `show` to
+`"<Show name> <year>"` (for example `"Auto Guangzhou 2026"`). The edition page
+lifts every story with `show` into a highlighted section under the lead, grouped
+by that name, and does not repeat them in the regular list. `tag` stays one of
+the normal beats. To localize the section header, `show` may instead be
+`{"en":"Auto Guangzhou 2026","zh":"2026广州车展","ko":"2026 광저우 모터쇼"}`;
+stories that share the same `en` name share one section. Show stories are extra:
+they do not replace the 16-story mix and they do not count toward the quota.
+Keep the show name in the title as well.
+
 **Temporary: Auto Guangzhou 2026 (through 2026-12-10 Asia/Shanghai, then ignore this block).**
 The 24th Guangzhou International Auto Show (广州车展 / Auto Guangzhou) runs **27 Nov–6 Dec
 2026** at the Canton Fair Complex (media day 27 Nov; professional days 28–29 Nov; public
@@ -107,7 +123,8 @@ designboom, carscoops, electrek, cardesignnews, and the official show site
 Aim for several show stories per edition in this window (target 4–6 when the day is rich;
 never fewer than 3 on a weekday if relevant HMI / cockpit / interior / UX / design
 launches exist). Name `广州车展` or `Auto Guangzhou` in the title so readers can see they
-are from the show. Keep `tag` as one of the normal beats. Skip generic price/range
+are from the show. Keep `tag` as one of the normal beats. Set `show` (the permanent
+rule above) so they land in the special section. Skip generic price/range
 launches with no design or interface angle.
 
 During this window only, a Chinese automaker story may lead or be a Feishu pick when it
@@ -154,7 +171,8 @@ figures, executive moves); pricing-only or regulation/policy-only stories; recal
 releases with no design substance; anything older than ~3 days unless it is an evergreen
 deep-dive feature; stories already covered in a previous edition (Section 3).
 
-**Balance per edition (16 stories) — set by the team's reactions.** Readers can heart a story
+**Balance per edition (16 stories) — set by the team's reactions.** Stories with
+`show` are extra and do not count toward this mix. Readers can heart a story
 or mark it "not for me" (eye icon). Before researching, run
 
 ```
@@ -263,7 +281,8 @@ No hype adjectives, no "revolutionary". Do not moralise. Never mention "our team
 
 ## 5. Data file schema — `data/YYYY-MM-DD.json`
 
-A JSON array of exactly 16 objects, in publication order, `ensure_ascii=False`, indent 1:
+A JSON array of story objects in publication order, `ensure_ascii=False`, indent 1.
+Target 16 regular stories (never fewer than 12). Stories with `show` are additional:
 
 ```json
 [
@@ -284,6 +303,10 @@ A JSON array of exactly 16 objects, in publication order, `ensure_ascii=False`, 
 
 * `tag` ∈ `Cockpit | Interaction | AI | Design | Visual | Motion | Realtime | Industrial | Micromobility`
   (exact spelling, capitalised).
+* `show` (optional) — set on a story from a major motor or mobility trade show.
+  A string `"<Show name> <year>"`, or `{"en","zh","ko"}` with `en` required.
+  Those stories render in the special section under the lead and are not repeated
+  in the regular list. Same `en` name = one section. They are extra on top of the 16.
 * `pick` — set `"pick": true` on **exactly five** stories: the ones with the most visual and
   brand appeal, the kind the team screenshots and forwards — beautiful UI or graphic work,
   game art and real-time demos, famous brands and studios (Apple, Porsche, Pentagram, Nike,

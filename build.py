@@ -200,6 +200,79 @@ html[data-filter] article{text-align:left}
   .col.side .tagrow{margin:0 0 10px; display:inline-flex; justify-content:flex-start}
 }
 
+/* ---- trade-show special: directly under the lead, before the rest of the paper ---- */
+.daytop{
+  display:grid; grid-template-columns:1.62fr 1fr; align-items:start;
+  grid-template-areas:"lead companion" "show show";
+}
+.daytop .col.lead{grid-area:lead}
+.daytop .col.mid{grid-area:companion}
+.daytop .showstack{grid-area:show; min-width:0}
+.daytop.solo{grid-template-columns:1fr; grid-template-areas:"lead" "show"}
+.showband{
+  margin:8px 0 10px; padding:18px 18px 6px;
+  background:var(--ink); color:var(--ground); border-radius:6px;
+}
+.showtitle{
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px; margin:0;
+  font-family:"Archivo Black",Impact,sans-serif;
+  font-size:clamp(22px,2.6vw,34px); line-height:1.05; letter-spacing:-.02em;
+  text-transform:uppercase;
+}
+.showmark{color:var(--red)}
+.showdot{color:var(--red)}
+.showname{min-width:0; overflow-wrap:anywhere}
+.showtitle .lk{display:none}
+.showtitle .lk.en{display:inline}
+html[data-lang="zh"] .showtitle .lk{display:none}
+html[data-lang="zh"] .showtitle .lk.zh{display:inline}
+html[data-lang="ko"] .showtitle .lk{display:none}
+html[data-lang="ko"] .showtitle .lk.ko{display:inline}
+.showcards{
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:18px 16px; margin-top:16px;
+}
+.showband article{min-width:0; padding-bottom:14px}
+.showband .ph{border-radius:4px}
+.showband .hl{
+  font-size:clamp(17px,1.4vw,22px); line-height:1.14; color:var(--ground);
+  overflow-wrap:break-word;
+}
+.showband .tx{color:var(--ground); opacity:.84; max-width:none; overflow-wrap:break-word}
+.showband .tag{color:var(--ground); border-color:currentColor}
+.showband .adate{color:var(--ground); opacity:.62}
+.showband .heart,.showband .skip{color:var(--ground)}
+.showband .skip{opacity:.72}
+.showband .skip:hover,.showband .skip[aria-pressed="true"]{color:var(--ground); opacity:1}
+.showband .heart:hover,.showband .heart[aria-pressed="true"]{color:var(--red)}
+.ph-show{aspect-ratio:3/2}
+html:not([data-lang="zh"]):not([data-lang="ko"]) .showband .tx.en,
+html[data-lang="zh"] .showband .tx.zh,
+html[data-lang="ko"] .showband .tx.ko{
+  display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:4; overflow:hidden;
+}
+@media (max-width:980px){
+  .showcards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:660px){
+  .day.has-show{columns:auto}
+  .day.has-show .daytop{display:flex; flex-direction:column}
+  .day.has-show .col.lead{column-span:none; padding:18px 0 4px}
+  .day.has-show .col.mid{display:block; text-align:left; border-left:0; padding:0}
+  .day.has-show .col.mid > article{
+    display:block; text-align:left; border-top:1px solid var(--ink); border-left:0;
+    padding:14px 0 22px; margin:0;
+  }
+  .showband{margin:4px 0 8px; padding:16px 14px 4px}
+  .showcards{grid-template-columns:minmax(0,1fr)}
+  .showtitle{font-size:26px}
+}
+html[data-filter] .daytop,
+html[data-filter] .showstack,
+html[data-filter] .showband,
+html[data-filter] .showcards{display:contents}
+html[data-filter] .showtitle{display:none}
+
 /* ---- photos ---- */
 .ph{margin:0 0 14px; overflow:hidden; background:var(--shade)}
 .ph img{width:100%; height:100%; object-fit:cover}
@@ -607,30 +680,121 @@ def items_index(days):
     return out
 
 
+def show_labels(it):
+    """(group key, {en,zh,ko}) when the story belongs in the special section."""
+    raw = it.get("show")
+    if isinstance(raw, str) and raw.strip():
+        name = raw.strip()
+        return name, {"en": name, "zh": name, "ko": name}
+    if isinstance(raw, dict):
+        en = raw.get("en")
+        if isinstance(en, str) and en.strip():
+            en = en.strip()
+            def pick(k):
+                v = raw.get(k)
+                return v.strip() if isinstance(v, str) and v.strip() else en
+            return en, {"en": en, "zh": pick("zh"), "ko": pick("ko")}
+    return None
+
+
+def _lk(lang, text):
+    return '<span class="lk %s">%s</span>' % (lang, esc(text))
+
+
+def render_showband(d, labels, pairs):
+    title = (
+        '<h2 class="showtitle">'
+        '<span class="showmark">\U0001f697 %s</span>'
+        '<span class="showdot" aria-hidden="true">&middot;</span>'
+        '<span class="showname">%s</span>'
+        '</h2>'
+    ) % (
+        _lk("en", "Special") + _lk("zh", "特别策划") + _lk("ko", "스페셜"),
+        "".join(_lk(k, labels[k]) for k in ("en", "zh", "ko")),
+    )
+    cards = "".join(
+        article(it, "show", date=d, iid=item_id(d, i)) for i, it in pairs)
+    return ('<section class="showband" aria-label="%s">%s<div class="showcards">%s</div></section>'
+            % (esc(labels["en"]), title, cards))
+
+
+def render_show_stack(d, items):
+    """Group show stories in first-seen order. Ids stay the original array index."""
+    groups, seen = [], {}
+    for i, it in enumerate(items):
+        parsed = show_labels(it)
+        if not parsed:
+            continue
+        key, labels = parsed
+        if key not in seen:
+            seen[key] = {"labels": labels, "items": []}
+            groups.append(seen[key])
+        seen[key]["items"].append((i, it))
+    return "".join(render_showband(d, g["labels"], g["items"]) for g in groups)
+
+
+def render_newspaper(d, pairs):
+    """The regular paper. `pairs` is (original index, story) so hearts keep their ids."""
+    def A(n, kind, photo_on=True):
+        if n >= len(pairs):
+            return ""
+        i, it = pairs[n]
+        return article(it, kind, photo_on=photo_on, date=d, iid=item_id(d, i))
+    if not pairs:
+        return ""
+    lead = A(0, "lead")
+    duo = ""
+    if len(pairs) > 2:
+        duo = '<div class="duo">%s%s</div>' % (A(1, "duo"), A(2, "duotx", False))
+    elif len(pairs) > 1:
+        duo = '<div class="duo">%s</div>' % A(1, "duo")
+    mid = "".join(A(i, "mid") for i in range(3, min(5, len(pairs))))
+    side = "".join(A(i, "side") for i in range(5, min(8, len(pairs))))
+    foot_html = "".join(A(i, "foot") for i in range(8, len(pairs)))
+    foot = ('<div class="rest">%s</div>' % foot_html) if foot_html else ""
+    band = ('<div class="band">'
+            '<div class="col lead">{lead}{duo}</div>'
+            '<div class="col mid">{mid}</div>'
+            '<div class="col side">{side}</div>'
+            '</div>').format(lead=lead, duo=duo, mid=mid, side=side)
+    return band + foot
+
+
 def render_days(days):
     body = []
     for d, items in days:
-        y, m, dd = (int(x) for x in d.split("-"))
-        lead = article(items[0], "lead", date=d, iid=item_id(d, 0)) if items else ""
-        duo = ""
-        if len(items) > 2:
-            duo = ('<div class="duo">%s%s</div>' %
-                   (article(items[1], "duo", date=d, iid=item_id(d, 1)),
-                    article(items[2], "duotx", photo_on=False, date=d, iid=item_id(d, 2))))
-        mid = "".join(article(it, "mid", date=d, iid=item_id(d, i)) for i, it in enumerate(items) if 3 <= i < 5)
-        side = "".join(article(it, "side", date=d, iid=item_id(d, i)) for i, it in enumerate(items) if 5 <= i < 8)
-        foot = ""
-        if items[8:]:
-            foot = '<div class="rest">%s</div>' % "".join(
-                article(it, "foot", date=d, iid=item_id(d, i)) for i, it in enumerate(items) if i >= 8)
-        band = ('<div class="band">'
-                '<div class="col lead">{lead}{duo}</div>'
-                '<div class="col mid">{mid}</div>'
-                '<div class="col side">{side}</div>'
-                '</div>').format(lead=lead, duo=duo, mid=mid, side=side)
+        show_html = render_show_stack(d, items)
+        if not show_html:
+            body.append(
+                '<section class="day" id="d{d}">{paper}</section>'.format(
+                    d=d, paper=render_newspaper(d, list(enumerate(items))))
+            )
+            continue
+        regular = [(i, it) for i, it in enumerate(items) if not show_labels(it)]
+        if not regular:
+            body.append(
+                '<section class="day has-show" id="d{d}"><div class="showstack">{shows}</div></section>'.format(
+                    d=d, shows=show_html)
+            )
+            continue
+        hero = article(regular[0][1], "lead", date=d, iid=item_id(d, regular[0][0]))
+        companion = ""
+        tail = regular[1:]
+        if len(regular) > 1:
+            i, it = regular[1]
+            companion = article(it, "mid", date=d, iid=item_id(d, i))
+            tail = regular[2:]
+        solo = " solo" if not companion else ""
+        top = (
+            '<div class="daytop{solo}">'
+            '<div class="col lead">{hero}</div>'
+            '<div class="showstack">{shows}</div>'
+            '<div class="col mid">{companion}</div>'
+            '</div>'
+        ).format(solo=solo, hero=hero, shows=show_html, companion=companion)
         body.append(
-            '<section class="day" id="d{d}">{band}{foot}</section>'.format(
-                d=d, band=band, foot=foot)
+            '<section class="day has-show" id="d{d}">{top}{paper}</section>'.format(
+                d=d, top=top, paper=render_newspaper(d, tail))
         )
     return "".join(body)
 

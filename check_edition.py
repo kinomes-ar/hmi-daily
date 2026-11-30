@@ -38,6 +38,39 @@ def words(s):
     return set(w for w in re.findall(r"[a-z0-9]+", s.lower()) if len(w) > 3)
 
 
+def show_field(it):
+    """English show name, '' if the story is not in a show, None if `show` is invalid.
+
+    A string is the display name in every language. An object may also carry
+    zh/ko so the special section header can follow the language switch.
+    """
+    if not isinstance(it, dict) or "show" not in it or it["show"] in (None, ""):
+        return ""
+    s = it["show"]
+    if isinstance(s, str):
+        name = s.strip()
+        if not name or len(name) > 80:
+            return None
+        return name
+    if isinstance(s, dict):
+        en = s.get("en")
+        if not isinstance(en, str) or not en.strip() or len(en.strip()) > 80:
+            return None
+        if any(k not in ("en", "zh", "ko") for k in s):
+            return None
+        for k in ("zh", "ko"):
+            if k not in s:
+                continue
+            if not isinstance(s[k], str) or not s[k].strip() or len(s[k].strip()) > 80:
+                return None
+        if "zh" in s and not re.search(r"[一-鿿]", s["zh"]):
+            return None
+        if "ko" in s and not re.search(r"[가-힣]", s["ko"]):
+            return None
+        return en.strip()
+    return None
+
+
 def main(path):
     errs, warns = [], []
     try:
@@ -47,7 +80,16 @@ def main(path):
     if not isinstance(items, list):
         print("ERROR top level must be a JSON array"); return 1
     n = len(items)
-    if n < 12:
+    n_show = sum(1 for it in items if show_field(it))
+    n_base = n - n_show
+    # Show stories are extra on top of the 16. They must not fail the edition,
+    # and they must not trip the "target 16" warn when the regular mix is intact.
+    if n_show:
+        if n_base < 12:
+            errs.append("only %d regular stories (need 12; show stories are extra)" % n_base)
+        elif n_base != 16:
+            warns.append("%d regular stories (target 16) plus %d show" % (n_base, n_show))
+    elif n < 12:
         errs.append("only %d stories (need 16)" % n)
     elif n != 16:
         warns.append("%d stories (target 16)" % n)
@@ -69,6 +111,8 @@ def main(path):
         if it["tag"] not in TAGS:
             errs.append("%s bad tag %r" % (p, it["tag"]))
         tags.append(it["tag"])
+        if "show" in it and show_field(it) is None:
+            errs.append("%s bad show — use \"<Show name> <year>\" or {en, zh, ko}" % p)
         b = it.get("blurb", "")
         if not b:
             warns.append("%s missing blurb (one-line EN takeaway for the chat card)" % p)
@@ -133,8 +177,10 @@ def main(path):
         rows = feedback.stories(feedback.editions(before=date)[-feedback.WINDOW:], hearts, skips)
         q, _notes = feedback.quotas(rows)
         have = {g: 0 for g in q}
-        for t in tags:
-            have[feedback.group_of(t)] += 1
+        for it in items:
+            if not isinstance(it, dict) or show_field(it) or it.get("tag") not in TAGS:
+                continue
+            have[feedback.group_of(it["tag"])] += 1
         for g in q:
             if abs(have[g] - q[g]) > 1:
                 warns.append("quota: %s has %d stories, feedback.py asked for %d (run: python3 feedback.py --brief)" % (g, have[g], q[g]))
