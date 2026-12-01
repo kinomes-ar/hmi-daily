@@ -9,7 +9,9 @@
   "ko": "짐 스토튼은 올 베터의 그림, 애니메이션, 음악을 혼자 만들었다. 시작은 방해로 가득 찬 방에서 일하는 인물의 짧은 움짤이었고, 건물 벽에 영상을 던지는 폴란드 키노뮤럴에 보냈다. 축제가 더 긴 작품을 원해, 움짤 약 20개를 만들고 전환으로 이었다. 러닝타임은 2분 55초다. 방 안의 어떤 컷도 한 장면으로 가라앉지 않는다.",
   "src": "STASH",
   "url": "https://www.stashmedia.tv/jim-stoten-is-feeling-all-better-thanks-for-asking/",
-  "video": "https://www.stashmedia.tv/jim-stoten-is-feeling-all-better-thanks-for-asking/"
+  "video": "https://www.stashmedia.tv/jim-stoten-is-feeling-all-better-thanks-for-asking/",
+  "img": "assets/2026-12-01-1.jpg",
+  "img_src": "http://www.stashmedia.tv/wp-content/uploads/Jim-Stoten-All-Better-animated-short-film-_-STASH-MAGAZINE6.jpg"
  },
  {
   "tag": "Cockpit",
@@ -26,7 +28,9 @@
    "en": "Auto Guangzhou 2026",
    "zh": "2026广州车展",
    "ko": "2026 광저우 모터쇼"
-  }
+  },
+  "img": "assets/2026-12-01-2.jpg",
+  "img_src": "https://carnewschina.com/wp-content/uploads/2026/11/212_a-scaled_webhook_1500x900_q85_1795966390.jpg"
  },
  {
   "tag": "Interaction",
@@ -41,7 +45,9 @@
    "en": "Auto Guangzhou 2026",
    "zh": "2026广州车展",
    "ko": "2026 광저우 모터쇼"
-  }
+  },
+  "img": "assets/2026-12-01-3.png",
+  "img_src": "https://z.autoimg.cn/zixun/www/img/opg_400_400.png"
  },
  {
   "tag": "Cockpit",
@@ -56,7 +62,9 @@
    "en": "Auto Guangzhou 2026",
    "zh": "2026广州车展",
    "ko": "2026 광저우 모터쇼"
-  }
+  },
+  "img": "assets/2026-12-01-4.png",
+  "img_src": "https://z.autoimg.cn/zixun/www/img/opg_400_400.png"
  },
  {
   "tag": "Interaction",
@@ -66,7 +74,9 @@
   "zh": "TRIMUI Brick Hammer Pro U保住了Game Boy的轮廓，却给摇杆单独一排。方向键和ABXY仍紧贴在3.95英寸、1024×768的屏幕下方。摇杆更低，在小按键和扬声器格栅之上，按下还能当按键。霍尔传感器读取位移。系统从Linux换成Android 15，芯片是骁龙G2 Gen 1，内存6GB。USB-C可以把1080p、60Hz送到电视上。",
   "ko": "트림유아이 브릭 해머 프로 U는 게임보이 실루엣을 유지한 채 스틱에 한 줄을 내준다. 디패드와 ABXY는 3.95인치, 1024×768 화면 바로 아래에 남는다. 스틱은 더 아래, 작은 키와 스피커 그릴 위에 있고, 눌러 버튼이 된다. 홀 센서가 움직임을 읽는다. 리눅스 대신 안드로이드 15이고, 스냅드래곤 G2 Gen 1에 메모리 6GB다. USB-C는 1080p, 60Hz를 텔레비전으로 보낸다.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/11/30/trimui-brick-hammer-pro-u-pairs-game-boy-looks-with-dual-sticks/"
+  "url": "https://www.yankodesign.com/2026/11/30/trimui-brick-hammer-pro-u-pairs-game-boy-looks-with-dual-sticks/",
+  "img": "assets/2026-12-01-5.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/11/trimui-brick-hammer-pro-u-pairs-game-boy-looks-with-dual-sticks/trimui-brick-hammer-pro-u-03.jpg"
  },
  {
   "tag": "AI",
@@ -77,7 +87,9 @@
   "zh": "Reza Gholipour的XIR-O是一台铝制现场录音机，按习作建模，界面由Alidoost做。波形下方是滚花旋钮、播放圆键和录音圆键。橙色的AI键在右侧边上，不挡录音键。选择器铺开Whisper Large、Medium、Small、Turbo，以及GPT-4o和Claude 3 Haiku的方块。录音画面把模型标签放在时间码旁边，正在用的脑子看起来像一档齿轮。",
   "ko": "레자 골리푸르의 XIR-O는 알루미늄 필드 레코더로, 습작으로 모델링했고 인터페이스는 알리두스트가 맡았다. 파형 아래에는 널링 로터리, 재생 원반, 녹음 원반이 있다. 주황 AI 키는 오른쪽 가장자리에 있어 녹음 키와 겹치지 않는다. 선택기는 위스퍼 라지, 미디엄, 스몰, 터보와 GPT-4o, 클로드 3 하이쿠를 타일로 깐다. 녹음 화면은 모델 태그를 타임코드 옆에 두어, 쓰이는 두뇌를 기어처럼 읽게 한다.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/11/30/if-teenage-engineering-made-a-dictaphone-meet-the-xir-o-ai-field-recorder/"
+  "url": "https://www.yankodesign.com/2026/11/30/if-teenage-engineering-made-a-dictaphone-meet-the-xir-o-ai-field-recorder/",
+  "img": "assets/2026-12-01-6.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/11/auto-draft/xiro_ai_field_recorder_1.jpeg"
  },
  {
   "tag": "Realtime",
@@ -89,7 +101,9 @@
   "ko": "오다이 아부자이드의 벽화는 서브스턴스 3D와 언리얼에서 평평한데도 장소처럼 움직인다. 깊이 맵과 왼쪽에서 오른쪽으로 가는 그라데이션을 양자화해, 테세라 하나마다 값 하나만 갖게 하니 해가 타일을 반으로 가르지 않는다. 여우 플립북은 같은 깊이로 가려진 뒤 벽과 함께 빛을 받는다. 꽃은 부드러운 원이 아니라 인스턴스다. 샘플 약 30개 중, 플레이어가 그 영역의 약 20퍼센트를 덮으면 꽃 전체가 나타난다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/making-an-animated-mosaic-mural-using-substance-3d-unreal-engine",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51226/images/6b0b35b5247e9/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51226/images/6b0b35b5247e9/contain_1200x630.jpg",
+  "img": "assets/2026-12-01-7.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51226/images/6b0b35b5247e9/contain_1200x630.jpg"
  },
  {
   "tag": "Visual",
@@ -100,7 +114,9 @@
   "zh": "Foundry Lineu由The Foundry Types的Stuart de Rozario和David Quay设计，把车站信息屏和点阵招牌的光做成一款展示字体。它落在7×6的网格上。样式可以堆叠咬合，图案和颜色能叠层。四个字重各有斜体，另有箭头、心形和www连字。发布战役由Studio Up North制作。Jamie Kelly把这些字母追溯到曼彻斯特皮卡迪利站的看板。",
   "ko": "파운드리 리뉴는 더 파운드리 타입스의 스튜어트 드 로자리오와 데이비드 퀘이가 철도 안내판과 도트매트릭스 사인의 빛을 디스플레이 글자로 만든 것이다. 7×6 그리드 위에 앉는다. 스타일은 쌓이고 맞물려, 패턴과 색을 겹칠 수 있다. 네 가지 굵기에 각각 이탤릭이 있고, 화살표와 하트, www 리가처가 있다. 런칭 캠페인은 스튜디오 업 노스가 했다. 제이미 켈리는 이 글자를 맨체스터 피카딜리 역 전광판까지 거슬러 올린다.",
   "src": "Creative Boom",
-  "url": "https://www.creativeboom.com/news/best-new-typefaces-november-2026/"
+  "url": "https://www.creativeboom.com/news/best-new-typefaces-november-2026/",
+  "img": "assets/2026-12-01-8.webp",
+  "img_src": "https://media.creativeboom.com/1496feeb-8c26-4f75-b95a-5c422a86d6ee/conversions/6d915878e205046d4809fb7edbcb2a76b761139f-medium.webp"
  },
  {
   "tag": "Visual",
@@ -110,7 +126,9 @@
   "zh": "DNCO为自然历史博物馆做的导视，把建筑分成Endpoint划定的五个色区，地图用简化平面，而不是真实的建筑图纸。吊牌、方向牌和展厅名用博物馆旧展柜的做法来框：黄铜边、深色金属。与Standard 8合作的方向牌可以插入临展信息。面板是可拆的蜂窝板，馆内团队换展时不用重印整条路线。",
   "ko": "DNCO가 자연사박물관에 만든 웨이파인딩은 엔트포인트가 나눈 다섯 색 구역으로 건물을 쪼개고, 실제 건축 도면 대신 단순화한 평면을 그린다. 천장 사인, 방향 보드, 전시실 이름은 박물관의 옛 진열장처럼 황동 테두리와 어두운 금속으로 프레임된다. 스탠더드 8과 함께한 방향 패널은 임시 전시 삽입면을 받는다. 표면은 떼어 내는 허니콤이라, 내부 팀이 동선을 다시 인쇄하지 않고 전시실만 바꿀 수 있다.",
   "src": "Creative Boom",
-  "url": "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages/"
+  "url": "https://www.creativeboom.com/news/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages/",
+  "img": "assets/2026-12-01-9.webp",
+  "img_src": "https://media.creativeboom.com/c2e311a7-114b-4d3b-8677-0dc5d3a1e3e2/conversions/ee388764cee839f38445259008ee7c24b2f39edd-medium.webp"
  },
  {
   "tag": "Interaction",
@@ -120,7 +138,9 @@
   "zh": "亚马逊的Quick Docs、Quick Sheets和Quick Slides是让人和智能体共用同一页的办公文件。智能体有自己的光标，你能看见它正在改哪里，它也可以在文件里留下或回复评论。Word、Excel和PowerPoint可以导入再导出。Docs的预览在十二月。Sheets和Slides跟在2027年一月。原生机应用计划给惠普设备。",
   "ko": "아마존의 퀵 독스, 퀵 시트, 퀵 슬라이드는 사람과 에이전트가 같은 페이지를 쓰도록 만든 사무 파일이다. 에이전트에게 자기 커서가 있어 어디서 일하는지 보이고, 파일 안에 댓글을 남기거나 답할 수 있다. 워드, 엑셀, 파워포인트 파일은 가져오고 내보낼 수 있다. 독스 프리뷰는 12월이다. 시트와 슬라이드는 2027년 1월에 뒤따른다. 네이티브 앱은 HP 기기에 계획되어 있다.",
   "src": "The Verge",
-  "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+  "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+  "img": "assets/2026-12-01-10.jpg",
+  "img_src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
  },
  {
   "tag": "Interaction",
@@ -131,7 +151,9 @@
   "ko": "앰버닉 RG 47G1은 피카 옐로, 레트로 퍼플, 블랙의 세로형 휴대기기다. 노랑과 보라는 스파클링 글라스 앞면이다. 4.7인치 4:3 패널이 120Hz로 돌고, 디패드와 페이스 버튼은 아날로그 스틱 두 개 위에 있다. 스틱은 홀 효과이고, 각각 제조사가 1600만 색이라 적은 RGB 링을 두른다. 칩은 가로형 RG 55G1과 같은 스냅드래곤 G1 Gen 2이고, 배터리는 5500mAh에 팬이 있다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/11/30/anbernic-rg-47g1-brings-pokemon-game-boy-color-nostalgia-to-a-snapdragon-powered-handheld/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/11/anbernic-rg-47g1-brings-pokemon-game-boy-color-nostalgia-to-a-snapdragon-powered-handheld/Anbernic-RG-47G1-Gaming-Handheld-3.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/11/anbernic-rg-47g1-brings-pokemon-game-boy-color-nostalgia-to-a-snapdragon-powered-handheld/Anbernic-RG-47G1-Gaming-Handheld-3.jpg",
+  "img": "assets/2026-12-01-11.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/11/anbernic-rg-47g1-brings-pokemon-game-boy-color-nostalgia-to-a-snapdragon-powered-handheld/Anbernic-RG-47G1-Gaming-Handheld-3.jpg"
  },
  {
   "tag": "Visual",
@@ -141,7 +163,9 @@
   "zh": "Handsome Frank与Mister Studio的Mike Sullivan、开发者William Bocchinelli重做了网站。任务是把面孔、过程和一件作品的故事放在完成图前面。菜单里的一只眼睛会跟着光标。Explore可以按题材、按颜色或两者一起搜档案，品牌色板能找到已经在这些色里工作的人。统计显示大约七成访问来自桌面，版式按那块屏幕来排。",
   "ko": "핸섬 프랭크는 미스터 스튜디오의 마이크 설리번, 개발자 윌리엄 보키넬리와 사이트를 다시 만들었다. 브리프는 완성된 그림만이 아니라 얼굴, 과정, 작업의 이야기다. 메뉴 속 눈이 커서를 따라간다. 익스플로어는 주제, 색, 또는 둘 다로 아카이브를 찾게 해, 브랜드 팔레트로 그 색을 이미 쓰는 사람을 고를 수 있다. 분석상 방문의 약 70퍼센트가 데스크톱이고, 레이아웃은 그 화면에 맞춘다.",
   "src": "Creative Boom",
-  "url": "https://www.creativeboom.com/news/new-handsome-frank-website/"
+  "url": "https://www.creativeboom.com/news/new-handsome-frank-website/",
+  "img": "assets/2026-12-01-12.webp",
+  "img_src": "https://media.creativeboom.com/90cd042b-a10c-4524-bc87-d39cd008494d/conversions/21922b3872f93677f9c3c9a25c990a8aed55abf1-medium.webp"
  },
  {
   "tag": "AI",
@@ -151,7 +175,9 @@
   "zh": "METATAILOR 3.0在11月30日推出，把衣服套到角色上并写出蒙皮权重。新的刚性笔刷涂那些不该折叠的部分：扣具、包、甲片。胸甲和肩甲可以各自保持硬，中间的带子仍然会弯。这些权重随资产导出。命令行和MCP让智能体说一声要一套消防员服装，再把结果送进Unreal场景。",
   "ko": "11월 30일에 나온 메타테일러 3.0은 옷을 캐릭터에 맞추고 스킨 웨이트를 쓴다. 새 강성 브러시는 접히면 안 되는 부분을 칠한다. 버클, 가방, 갑옷이다. 가슴판과 어깨 가드는 각자 단단히 남고, 그 사이 끈은 여전히 굽는다. 그 웨이트는 에셋과 함께 내보낸다. 명령줄과 MCP로 에이전트가 소방관 의상을 청하고 결과를 언리얼 씬으로 보낼 수 있다.",
   "src": "80 Level",
-  "url": "https://80.lv/articles/metatailor-3-0-wants-to-make-skin-weighting-3d-clothes-a-thing-of-the-past"
+  "url": "https://80.lv/articles/metatailor-3-0-wants-to-make-skin-weighting-3d-clothes-a-thing-of-the-past",
+  "img": "assets/2026-12-01-13.png",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51224/images/6b0dec64197de/contain_1200x630.png"
  },
  {
   "tag": "Micromobility",
@@ -162,7 +188,9 @@
   "ko": "CPMC N6는 핸들바에 다는 6인치, 1440×720 터치스크린이고, 혼다 레벨 500에서 써 봤다. 무선 카플레이와 안드로이드 오토가 그 위에서 돈다. 독에는 접점 18개가 아홉 개씩 두 줄이고, 키를 돌려야 해제 탭이 화면을 놓아 준다. 케이블은 독에 남는다. 인라인 어댑터는 USB의 5볼트를 받아 9볼트, 1.5암페어를 낸다. 선택인 밸브캡 센서가 타이어 공기압을 더한다. 제조사는 패널을 800니트로 적는다.",
   "src": "YugaMoto",
   "url": "https://moto.yugatech.com/motorcycle/cpmc-n6-hands-on-first-impression/",
-  "img_url": "https://moto.yugatech.com/wp-content/uploads/2026/11/cpmc-n6-apple-carplay.jpg"
+  "img_url": "https://moto.yugatech.com/wp-content/uploads/2026/11/cpmc-n6-apple-carplay.jpg",
+  "img": "assets/2026-12-01-14.jpg",
+  "img_src": "https://moto.yugatech.com/wp-content/uploads/2026/11/cpmc-n6-apple-carplay.jpg"
  },
  {
   "tag": "Visual",
@@ -172,7 +200,9 @@
   "zh": "James Wood在赫里福德郡酒厂内部画出Rosemaund的识别，而不是交给外面的机构。字标坐在建筑山墙屋顶的轮廓里，高低字母跟着柱子和玻璃。玫瑰徽章落在桶端和瓶塞上。酒标用苹果废料做成。色彩取当地土壤的红，以及田野和果园的绿。礼盒外面是绿的，里面是红的。",
   "ko": "제임스 우드는 로지먼드의 아이덴티티를 외부 에이전시가 아니라 헤리퍼드셔 증류장 안에서 그렸다. 워드마크는 건물 박공 지붕의 윤곽 안에 앉고, 크고 작은 글자는 기둥과 유리를 따른다. 장미 문장은 캐스크 끝과 마개에 찍힌다. 라벨은 사과 부산물로 만든다. 팔레트는 그곳 흙의 빨강과 들판, 과수원의 초록을 가져온다. 프레젠테이션 상자는 겉이 초록이고 안이 빨갛다.",
   "src": "Creative Boom",
-  "url": "https://www.creativeboom.com/news/rosemaund-a-single-malt-brand-backed-by-guy-ritchie-leans-into-a-landmark-year-for-english-whisky/"
+  "url": "https://www.creativeboom.com/news/rosemaund-a-single-malt-brand-backed-by-guy-ritchie-leans-into-a-landmark-year-for-english-whisky/",
+  "img": "assets/2026-12-01-15.webp",
+  "img_src": "https://media.creativeboom.com/0987e1e6-6da3-4beb-9a86-90e4e3f3a221/conversions/6c1cfd4d2e25515a85a18249a60ab6bba207e3f5-medium.webp"
  },
  {
   "tag": "Visual",
@@ -183,7 +213,9 @@
   "ko": "아그네야 쿨카르니의 올리오 북엔드는 한 줄의 앞 가장자리에 좁은 따뜻한 띠를 두고, 그 빛을 책등 쪽으로 보낸다. 정면에서 검은 하우징은 괄호 한 쌍처럼 읽힌다. T자 발이 책 아래로 들어가, 책 무게가 조명을 붙잡고 하우징이 무거운 균형추가 될 필요가 없다. 프로토타입은 여전히 선반 아래에 코드를 드러낸다. 2026년 비넬리 임팩트 전시에 뽑혔다. 어두운 칸에서 빨간 1984는 책장 전체를 밝히지 않아도 제목이 읽힌다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/11/30/olio-bookends-light-up-book-spines-without-a-separate-lamp/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/11/olio-bookends-light-up-book-spines-without-a-separate-lamp/olio-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/11/olio-bookends-light-up-book-spines-without-a-separate-lamp/olio-01.jpg",
+  "img": "assets/2026-12-01-16.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/11/olio-bookends-light-up-book-spines-without-a-separate-lamp/olio-01.jpg"
  },
  {
   "tag": "Industrial",
@@ -193,7 +225,9 @@
   "zh": "Heirloom与Verne Robotics把Ardan做成一台不借人脸、也不借双腿的工作机器人。外壳是圆的，机械收在里面，配色是淡粉、黄和赤陶。人用做事来教它：相机和手持夹具录下一次提起、分拣、放下。共享模型再把这些带到整支机队。同一套圆角语言延续到手推车、工具箱、架子和箱子上。",
   "ko": "헤리룸과 베른 로보틱스는 아르단을 얼굴이나 다리를 빌리지 않는 작업 로봇으로 잡았다. 껍질은 둥글고, 기계는 안에 있으며, 팔레트는 연분홍, 노랑, 테라코타다. 사람은 일을 해서 가르친다. 카메라와 핸드헬드 그리퍼가 들어 올리고, 나누고, 놓는 동작을 기록한다. 공유 모델이 그것을 나머지 함대로 옮긴다. 같은 둥근 언어가 카트, 공구함, 선반, 통으로 이어진다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/technology/ardan-colorful-little-robot-workplace-automation-friendlier-look-heirloom-verne-robotics/"
+  "url": "https://www.designboom.com/technology/ardan-colorful-little-robot-workplace-automation-friendlier-look-heirloom-verne-robotics/",
+  "img": "assets/2026-12-01-17.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/11/ardan-robot-humanoid-looks-soft-shapes-human-automation-heirloom-verne-robotics-designboom-1200.jpg"
  },
  {
   "tag": "Industrial",
@@ -204,7 +238,9 @@
   "ko": "마아니트 싱의 토글-1은 그릴 옆에 서리 낀 아크릴 상자의 빨간 키를 두어, 손님이 손이 닿게 한다. 네모 세 개는 모드, 볼륨 다운, 볼륨 업이다. 화살표는 재생, 일시정지, 건너뛰기다. 전원 스위치는 옆에서 튀어나온다. 전자 장치, 기판, 배터리, 드라이버는 제브로닉스 젭 카운티에서 왔고, 그 원래 버튼은 손잡이 아래의 낮은 검은 키다. 흰 그릴은 기울고, 혼은 빨강에 가운데가 파랑이며, 파란 블록과 초록 블록이 밑을 받친다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/11/30/togl-1-speaker-concept-refuses-to-hide-its-red-buttons/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/11/togl-1-speaker-concept-refuses-to-hide-its-red-buttons/togl-1-02.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/11/togl-1-speaker-concept-refuses-to-hide-its-red-buttons/togl-1-02.jpg",
+  "img": "assets/2026-12-01-18.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/11/togl-1-speaker-concept-refuses-to-hide-its-red-buttons/togl-1-02.jpg"
  },
  {
   "tag": "Realtime",
@@ -214,6 +250,8 @@
   "zh": "SIGGRAPH Asia 2026今天在吉隆坡开幕，一直到12月4日。80 Level列出的Real-Time Live节目里有LightShift，用扩散渲染器在不重拍的情况下给一帧重新打光；还有可提示的AI相机，以及几秒内做出可交互三维资产的Tripo Live。今天第一场电子剧场放映会现场投票选出观众奖。《The Panic Inside》已经是最佳作品。",
   "ko": "시그래프 아시아 2026이 오늘 쿠알라룸푸르에서 열려 12월 4일까지 이어진다. 80 레벨이 적은 리얼타임 라이브 프로그램에는 새 촬영 없이 한 프레임의 조명을 다시 잡는 확산 렌더러 라이트시프트, 프롬프트할 수 있는 AI 카메라, 몇 초 만에 상호작용 3D 에셋을 만드는 트리포 라이브가 있다. 오늘 첫 일렉트로닉 시어터 상영은 관객상을 현장 투표로 정한다. 더 패닉 인사이드는 이미 베스트 인 쇼다.",
   "src": "80 Level",
-  "url": "https://80.lv/articles/siggraph-asia-2026-makes-its-malaysian-debut-this-december"
+  "url": "https://80.lv/articles/siggraph-asia-2026-makes-its-malaysian-debut-this-december",
+  "img": "assets/2026-12-01-19.png",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51207/images/6b09453c28fca/contain_1200x630.png"
  }
 ]
