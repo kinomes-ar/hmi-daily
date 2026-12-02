@@ -9,7 +9,9 @@
   "ko": "팬톤 14-4812 아쿠아 스플래시는 2027년 올해의 색이다. 모카 무스와 클라우드 댄서 다음에 온 청록이고, 3년 만의 첫 채도 있는 선택이다. 화면에서는 어두운 바탕 위의 초점색으로 두고, 인쇄에서는 반사 금속과 GF 스미스의 한정 컬러플랜 종이를 가리킨다. 포브스가 물은 디자이너 55명 중 22명이 초록을 원했다. 12월 3일 마이애미 루벨 미술관에서 공개된다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/news/pantones-colour-of-the-year-for-2027/",
-  "img_url": "https://media.creativeboom.com/e3cb9282-314c-4ee2-a12c-604e0f88ff45/conversions/a5bc605b165bd15bd13c9d1cc97814ac99a2d25b-medium.webp"
+  "img_url": "https://media.creativeboom.com/e3cb9282-314c-4ee2-a12c-604e0f88ff45/conversions/a5bc605b165bd15bd13c9d1cc97814ac99a2d25b-medium.webp",
+  "img": "assets/2026-12-02-1.webp",
+  "img_src": "https://media.creativeboom.com/e3cb9282-314c-4ee2-a12c-604e0f88ff45/conversions/a5bc605b165bd15bd13c9d1cc97814ac99a2d25b-medium.webp"
  },
  {
   "tag": "Visual",
@@ -21,7 +23,9 @@
   "ko": "어 로어 슈프림은 파에나 비치 모래에 반쯤 묻혀 있다. 높이 27피트, 너비 44피트. 거울 조각 약 7,000개가 바닷바람에 따로 움직이고, 가까이 서면 대륙의 윤곽이 보인다. 크리스토퍼 조슈아 벤턴은 구체 안에 스피커를 넣었다. 소리는 해적 라디오, 리틀 하바나의 귀로 레슨, 레코드 가게를 포함한 36회 넘는 현장 채집에서 온다. 12월 1일부터 6일까지 해변에서 무료다. 박자는 바람이 맡는다.",
   "src": "designboom",
   "url": "https://www.designboom.com/art/7000-flickering-mirrors-giant-disco-ball-miami-beach-faena-christopher-joshua-benton/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/a-lore-supreme-christopher-joshua-benton-faena-miami-art-week-disco-ball-designboom-FB.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/a-lore-supreme-christopher-joshua-benton-faena-miami-art-week-disco-ball-designboom-FB.jpg",
+  "img": "assets/2026-12-02-2.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/a-lore-supreme-christopher-joshua-benton-faena-miami-art-week-disco-ball-designboom-FB.jpg"
  },
  {
   "tag": "Cockpit",
@@ -33,7 +37,9 @@
   "ko": "창안 네보 X 콘셉트는 태국 모터쇼 프리뷰에서 앞 사이드미러 아래에 화면을 달았다. 티저에서는 날씨와 바깥 기온이 나오고, 스틸에서는 충전 상태가 나온다. 1열과 2열 시트는 180도 돈다. 센터 화면은 평평하게 접혀, 돌아앉은 앞좌석이 뒷사람을 마주할 자리를 만든다. 스티어링 휠은 들어간다. 디자인은 클라우스 지시오라가 이끌었다. 2+2+2 콘셉트다.",
   "src": "CarNewsChina",
   "url": "https://carnewschina.com/2026/12/01/changan-reveals-nevo-x-concept-suv-with-retractable-steering-wheel-and-rotatable-seats/",
-  "img_url": "https://carnewschina.com/wp-content/uploads/2026/12/changan_nevo_x-1500x844.jpg"
+  "img_url": "https://carnewschina.com/wp-content/uploads/2026/12/changan_nevo_x-1500x844.jpg",
+  "img": "assets/2026-12-02-3.jpg",
+  "img_src": "https://carnewschina.com/wp-content/uploads/2026/12/changan_nevo_x-1500x844.jpg"
  },
  {
   "tag": "Motion",
@@ -46,7 +52,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/futuredeluxe-helps-lovable-shape-the-world/",
   "video": "https://www.stashmedia.tv/futuredeluxe-helps-lovable-shape-the-world/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Lovable-AI-Shape-the-World-brand-film-by-FutureDeluxe-_-STASH-MAGAZINE7-640x360.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Lovable-AI-Shape-the-World-brand-film-by-FutureDeluxe-_-STASH-MAGAZINE7-640x360.jpg",
+  "img": "assets/2026-12-02-4.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Lovable-AI-Shape-the-World-brand-film-by-FutureDeluxe-_-STASH-MAGAZINE7-640x360.jpg"
  },
  {
   "tag": "Realtime",
@@ -57,7 +65,9 @@
   "ko": "카즈 창이 유니티 URP로 만든 전체 화면 홀로그램은 메시 자체의 UV를 쓰지 않는다. 월드 노멀의 외적으로 두 방향을 만들고, 월드 위치를 그 위에 투영한다. 그 좌표가 점 마스크와 움직이는 선을 구동한다. 가장자리는 노멀 하나, 화면 색 하나, 두 검사에서 오고 각각 임계값이 있다. 밀도, 속도, 회전, 선 두께는 실시간 파라미터다. 광택은 글로벌 볼륨의 블룸이 맡는다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51218/images/6b09934cbcfa0/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51218/images/6b09934cbcfa0/contain_1200x630.jpg",
+  "img": "assets/2026-12-02-5.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51218/images/6b09934cbcfa0/contain_1200x630.jpg"
  },
  {
   "tag": "AI",
@@ -67,7 +77,9 @@
   "zh": "11月30日起，Figma的Enterprise工作区可以发布技能，不再只限于组织或团队。技能就是一套存下来的问法，让智能体重复做同一件事。同一条发布路径也覆盖FigJam、Slides和Make的模板。意义是部门库：这个动作跟这层楼已经在打开的文件放在一起，而不是某个人的草稿里。正在向Enterprise计划推出。",
   "ko": "11월 30일부터 피그마 엔터프라이즈 워크스페이스는 조직이나 팀뿐 아니라 스킬을 게시할 수 있다. 스킬은 에이전트에게 반복 작업을 시키는, 저장해 둔 부탁이다. 같은 경로로 FigJam, 슬라이드, Make 템플릿도 올린다. 요점은 부서 라이브러리다. 그 동작이 한 사람의 초안이 아니라, 그 층이 이미 여는 파일 옆에 산다. 엔터프라이즈 플랜에 배포 중이다.",
   "src": "Figma",
-  "url": "https://www.figma.com/release-notes/?title=publish-templates-and-skills-to-a-workspace"
+  "url": "https://www.figma.com/release-notes/?title=publish-templates-and-skills-to-a-workspace",
+  "img": "assets/2026-12-02-6.png",
+  "img_src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
  },
  {
   "tag": "Motion",
@@ -79,7 +91,9 @@
   "ko": "노마 바가 그리고 알레 픽셀이 애니메이션한 필름이다. 더치 엉클을 통해 업사이드 푸즈를 위해 만들었다. 주제는 농장이 아니라 동물 세포에서 기른 닭이다. 바의 화면은 그의 스틸과 같다. 한 형태가 프레임에서 다음 형태를 잘라 내어, 과학을 실루엣으로 읽게 한다. 그의 새 모션은 드물다. 스태시 페이지에서 재생된다.",
   "src": "STASH",
   "url": "https://www.stashmedia.tv/noma-bar-ale-pixel-cultivate-the-upside-of-chicken/",
-  "video": "https://www.stashmedia.tv/noma-bar-ale-pixel-cultivate-the-upside-of-chicken/"
+  "video": "https://www.stashmedia.tv/noma-bar-ale-pixel-cultivate-the-upside-of-chicken/",
+  "img": "assets/2026-12-02-7.jpg",
+  "img_src": "http://www.stashmedia.tv/wp-content/uploads/UPSIDE-Foods-Cultivated-Chicken-Brand-Film-by-Noma-Bar-STASH-MAGAZINE2.jpg"
  },
  {
   "tag": "Visual",
@@ -90,7 +104,9 @@
   "ko": "린웨이쥔은 디자이너 셰리나와 함께 휴대전화 말풍선을 중국의 세 땅에 새겼다. 넌장의 검은 농토, 후룬베이얼의 눈, 싼야 자오터우링의 빈 해변이다. 자국은 손과 기계로 내고, 사람이 아이콘 안에 설 만큼 크다. 영상은 그 한 사람을 빈 사이트와 함께 보여 준다. 제목은 외로운 화면 거주자이고, 다른 외진 땅으로 이어질 예정이다.",
   "src": "designboom",
   "url": "https://www.designboom.com/art/black-soil-snow-plains-beaches-giant-speech-bubbles-remote-chinese-landscapes-lonely-screen-dweller-lin-weijun/",
-  "img_url": "https://www.designboom.com/twitterimages/dbsub/451479/2026-11-25/earth-art-the-lonely-screen-dweller-1-6b073559b2315.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/dbsub/451479/2026-11-25/earth-art-the-lonely-screen-dweller-1-6b073559b2315.jpg",
+  "img": "assets/2026-12-02-8.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/dbsub/451479/2026-11-25/earth-art-the-lonely-screen-dweller-1-6b073559b2315.jpg"
  },
  {
   "tag": "Visual",
@@ -101,7 +117,9 @@
   "ko": "가이아 알라리는 그림을 그리기 전에 의학을 공부했다. 쥐의 자궁 조직 슬라이드, 구멍을 두른 분홍과 보라의 고리는 아직도 그림과 애니메이션에 남는다. 뉴욕타임스 매거진의 grief bot 기사에서 그녀는 손으로 그린 일기를 유지했다. 그 이야기의 나머지 반은, 아버지가 봇에 넣은 기록 사진으로 만든 3D 형상이다. 숯, 색연필, 오일 파스텔은 그녀가 원하던 선에서 벗어나도 된다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/inspiration/traditional-illustrator-gaia-alari-loses-control-of-her-pencils-and-pastels-to-create-uniquely-intimate-artwork/",
-  "img_url": "https://media.creativeboom.com/d51b084c-7e2c-43c0-81e7-f9b6777c6706/conversions/d5c684be9b61ad24de6d56a5b7122df3211f38c0-medium.webp"
+  "img_url": "https://media.creativeboom.com/d51b084c-7e2c-43c0-81e7-f9b6777c6706/conversions/d5c684be9b61ad24de6d56a5b7122df3211f38c0-medium.webp",
+  "img": "assets/2026-12-02-9.webp",
+  "img_src": "https://media.creativeboom.com/d51b084c-7e2c-43c0-81e7-f9b6777c6706/conversions/d5c684be9b61ad24de6d56a5b7122df3211f38c0-medium.webp"
  },
  {
   "tag": "Interaction",
@@ -111,7 +129,9 @@
   "zh": "GlowHint是一把可折叠键盘，上面有一块12.8英寸触控屏，分辨率3840×1600，60Hz，十点触控。SD卡和microSD卡直接插在键盘上。剪辑软件允许的话，片段条下移到按键旁边，显示器继续放画面。转轴可以打开到180度放平。合上时铝合金机身大约0.84英寸，屏幕朝里。一路USB-C把视频送进来。键盘里有两只扬声器，用来听一版粗剪。",
   "ko": "글로힌트는 접히는 키보드이고, 12.8인치 터치스크린이 3840×1600, 60Hz, 10점 터치다. SD 카드와 마이크로SD 카드가 키보드로 들어간다. 편집 앱이 허용하면 클립 줄은 키 옆으로 내려오고, 모니터는 그림을 유지한다. 힌지는 180도로 평평하게 열린다. 접으면 알루미늄 몸체는 약 0.84인치이고 화면은 안쪽이다. USB-C 하나가 영상을 들인다. 거친 재생을 위해 스피커 두 개가 본체에 있다.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/11/30/glowhints-folding-keyboard-gives-your-editing-timeline-its-own-screen/"
+  "url": "https://www.yankodesign.com/2026/11/30/glowhints-folding-keyboard-gives-your-editing-timeline-its-own-screen/",
+  "img": "assets/2026-12-02-10.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/11/glowhints-folding-keyboard-gives-your-editing-timeline-its-own-screen/GlowHint.jpg"
  },
  {
   "tag": "Realtime",
@@ -122,7 +142,9 @@
   "ko": "일리야 스토고프는 마르타 폴락의 인라이튼을 언리얼에서 다시 만들었다. 빛이 없는 들판에서 스스로 빛이 되는 버섯 나무다. 모델은 약 12만 삼각형이고 전부 나나이트용이라, 카메라가 붙어도 줄기가 읽힌다. 잎은 메시 세 개를 반복하고, 버텍스 컬러로 반복을 깨며, 콘셉트에서 빛이 식물 안에서 나오므로 서브서피스 맵을 썼다. 씬에는 디렉셔널 라이트가 없다. 나머지는 림 라이트와 안개가 한다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51245/images/6b0ea02429fd7/contain_1200x630.jpeg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51245/images/6b0ea02429fd7/contain_1200x630.jpeg",
+  "img": "assets/2026-12-02-11.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51245/images/6b0ea02429fd7/contain_1200x630.jpeg"
  },
  {
   "tag": "Design",
@@ -133,7 +155,9 @@
   "ko": "MSCHF의 온 휠스는 모노블럭 의자, 스툴, 테이블 아래에 강철 캐스터를 단다. 앙리 마소네의 1972년 공정은 그 의자를 2분 안에 찍었다. 바퀴는 잔디 위에서는 쓸모없고 부스 안에서는 쓸모 있다. 디자인 마이애미는 12월 6일까지이고, 관객은 앉아 굴리라는 요청을 받는다. 한 세트의 사진은 케이시 네이스탯을, 역시 1972년의 나카긴 캡슐 안에 의자와 함께 둔다. 각 디자인은 100개 에디션이다. 파트너는 베이직 스페이스다.",
   "src": "designboom",
   "url": "https://www.designboom.com/design/mschf-iconic-monobloc-chair-swivel-wheels-design-miami/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/mschf-on-wheels-monobloc-chair-design-miami-art-week-designboom-FB2.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/mschf-on-wheels-monobloc-chair-design-miami-art-week-designboom-FB2.jpg",
+  "img": "assets/2026-12-02-12.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/mschf-on-wheels-monobloc-chair-design-miami-art-week-designboom-FB2.jpg"
  },
  {
   "tag": "Industrial",
@@ -143,7 +167,9 @@
   "zh": "Johanna Jelinek为宜家设计的KULTURELL是一根镀铬管。侧放能滑进KALLAX格子，余量不到半英寸。立起来是一个S。拱下有一颗琥珀色LED，两档色温，1500K和2000K。Spotify Tap是一颗键：第一次按继续播放，第二次开一个新列表。它可以跟其他宜家音箱串联，但只有单声道。没有电池，只有一根2米线。欧洲售价69.99欧元。20瓦功放，90Hz到20kHz。",
   "ko": "요한나 옐리네크가 이케아를 위해 만든 쿨투렐은 크롬 튜브다. 옆으로 누이면 칼락스 칸에 들어가고, 남는 틈은 반 인치가 안 된다. 세우면 S다. 아치 아래 앰버 LED는 1500K와 2000K 두 단계다. 스포티파이 탭은 키 하나다. 한 번 누르면 이어 듣고, 두 번 누르면 새 믹스가 시작된다. 다른 이케아 스피커와는 모노로만 묶인다. 배터리는 없고 2미터 코드만 있다. 유럽 가격은 69.99유로. 20와트 앰프, 90Hz에서 20kHz.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/01/ikea-made-a-bauhaus-chair-into-a-bluetooth-speaker-and-it-fits-in-a-kallax-cube/"
+  "url": "https://www.yankodesign.com/2026/12/01/ikea-made-a-bauhaus-chair-into-a-bluetooth-speaker-and-it-fits-in-a-kallax-cube/",
+  "img": "assets/2026-12-02-13.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/auto-draft/ikea_kulturell_speaker_1.jpg"
  },
  {
   "tag": "Interaction",
@@ -154,7 +180,9 @@
   "ko": "아그네야 쿨카르니의 촛불 랜턴은 불꽃 아래에 주방 타이머를 숨긴다. 손잡이를 돌리면 눈금은 5분마다 있고, 최대는 한 시간이다. 손잡이는 스스로 0을 향해 돌아가서, 남은 시간은 받침을 보면 된다. 위쪽의 돌출 탭을 돌리면 겹친 날이 카메라 조리개처럼 닫히며 심지로 가는 공기를 끊는다. 새 초가 필요하면 자석이 고리를 가른다. 배터리는 없다. 메타프로젝트 16의 프로토타입이지, 선반 위의 제품이 아니다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/01/a-candle-lanterns-hidden-timer-tells-you-to-snuff-the-flame/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/11/a-candle-lanterns-hidden-timer-tells-you-to-snuff-the-flame/candle-lantern-05.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/11/a-candle-lanterns-hidden-timer-tells-you-to-snuff-the-flame/candle-lantern-05.jpg",
+  "img": "assets/2026-12-02-14.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/11/a-candle-lanterns-hidden-timer-tells-you-to-snuff-the-flame/candle-lantern-05.jpg"
  },
  {
   "tag": "Interaction",
@@ -164,7 +192,9 @@
   "zh": "Oku是反着戴的。灰绳把一只哑光白椭圆挂在肩胛之间，传感器在那里读姿态变化。设置时，用你能忍受的挺直姿势静止八秒，那个姿势就是参照。iPhone会在你动的时候显示读数。有用的是事后：先是按小时的条，再是画成网格的一周，这样一通下午的电话可以跟站着过的一天比较。需要iOS 17。没有订阅。",
   "ko": "오쿠는 뒤로 건다. 회색 줄이 무광 흰색 타원을 견갑 사이에 두고, 센서는 거기서 자세 변화를 읽는다. 설정은 견딜 수 있는 곧은 자세로 8초를 멈추라고 하고, 그 포즈가 기준이다. 아이폰은 움직이는 동안 수치를 보여 준다. 쓸모 있는 화면은 나중이다. 시간별 막대, 그다음 격자로 그린 한 주. 그래서 오후 통화 한 통을 서서 보낸 하루와 비교할 수 있다. iOS 17이 필요하다. 구독은 없다.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/01/oku-turns-a-backward-necklace-into-a-posture-tracker/"
+  "url": "https://www.yankodesign.com/2026/12/01/oku-turns-a-backward-necklace-into-a-posture-tracker/",
+  "img": "assets/2026-12-02-15.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/11/oku-turns-a-backward-necklace-into-a-posture-tracker/okusense-oku-posture-wearable-device-08.jpg"
  },
  {
   "tag": "Visual",
@@ -174,7 +204,9 @@
   "zh": "Thibault Drutel在站台上站三十分钟或四十五分钟，不上车。三脚架放在车站线条相交的地方。他等一段空的站台，也等一列火车经过，然后拍下这个仍在运转的房间更安静的版本。系列《Symmetric Subway》从布鲁塞尔开始，之后拍了欧洲和乌兹别克斯坦的车站，包括索非亚的Zapaden Park。主题是几何和颜色，不是时刻表。",
   "ko": "티보 드뤼텔은 승강장에 30분이나 45분을 서고 열차에는 타지 않는다. 삼각대는 역의 선이 만나는 자리에 둔다. 빈 구간과 움직이는 열차를 기다린 뒤, 여전히 제 일을 하는 방의 더 조용한 버전을 찍는다. 시메트릭 서브웨이는 브뤼셀에서 시작했고, 이후 유럽과 우즈베키스탄의 역, 소피아의 자파덴 파크까지 담았다. 주제는 시간표가 아니라 기하와 색이다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/architecture/thibault-drutel-place-movement-photography-symmetric-subway-guest-essay/"
+  "url": "https://www.designboom.com/architecture/thibault-drutel-place-movement-photography-symmetric-subway-guest-essay/",
+  "img": "assets/2026-12-02-16.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/11/thibault-drutel-place-movement-photography-guest-essay-designboom-1200.jpg"
  },
  {
   "tag": "Cockpit",
@@ -190,7 +222,9 @@
    "en": "Auto Guangzhou 2026",
    "zh": "2026广州车展",
    "ko": "2026 광저우 모터쇼"
-  }
+  },
+  "img": "assets/2026-12-02-17.jpg",
+  "img_src": "https://carnewschina.com/wp-content/uploads/2026/11/yangwang_altior-2-1500x844.jpg"
  },
  {
   "tag": "Interaction",
@@ -206,7 +240,9 @@
    "en": "Auto Guangzhou 2026",
    "zh": "2026广州车展",
    "ko": "2026 광저우 모터쇼"
-  }
+  },
+  "img": "assets/2026-12-02-18.jpg",
+  "img_src": "https://www.carscoops.com/img/gallery/hyundai-just-slapped-a-palisade-face-on-a-minivan-you-cant-buy/l-intro-1796120594.jpg"
  },
  {
   "tag": "Design",
@@ -222,6 +258,8 @@
    "en": "Auto Guangzhou 2026",
    "zh": "2026广州车展",
    "ko": "2026 광저우 모터쇼"
-  }
+  },
+  "img": "assets/2026-12-02-19.jpg",
+  "img_src": "https://www.hyundaimotorgroup.com/image/upload/asset_library/MDA00000000000088164/bd8a9076300d43bba91c0bad3f271622.jpg"
  }
 ]
