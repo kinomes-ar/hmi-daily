@@ -8,7 +8,9 @@
   "zh": "《沙丘3》里伊勒琅的扑翼机是一辆跑车，不是军舰。Patrice Vermette在阿布扎比沙丘上试过各种颜色，留下来的是1981年保时捷911的那种颜色。车身参考莲花Esprit，那辆会变成潜艇的车。片里有两架新扑翼机：Manta，和这架Cicada。它们仍吊在吊车上。翅膀是实拍的。这层漆是沙漠试拍后留下的汽车色。",
   "ko": "듄 파트 3에서 이룰란의 오니솝터는 군함이 아니라 스포츠카다. 파트리스 베르메트는 아부다비 사막에서 색을 카메라로 시험했고, 남은 색은 1981년 포르쉐 911의 색이다. 차체는 잠수함으로 변하던 로터스 에스프리에서 왔다. 영화의 새 오니솝터는 만타와 이 시카다, 둘이다. 여전히 크레인에 매달려 난다. 날개는 실물이고, 도장은 사막을 견딘 자동차 색이다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/design/oscar-winning-production-designer-patrice-vermette-dune-part-three/"
+  "url": "https://www.designboom.com/design/oscar-winning-production-designer-patrice-vermette-dune-part-three/",
+  "img": "assets/2026-12-07-1.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/patrice-vermette-dune3-designboom-09.jpg"
  },
  {
   "tag": "Interaction",
@@ -20,7 +22,9 @@
   "ko": "그것을 보고, 손가락을 귀에 댄 뒤 말한다. 인애니메이트의 카메라가 제스처를 읽으므로 웨이크 워드는 없다. 템포는 둥근 화면 위에 실제 바늘을 둔다. 포모도로, 회의, 또는 골든아워까지의 카운트다운이고, 바늘은 여전히 시간으로 읽힌다. 파이오니어는 256×48 진공 형광 띠로, 옛 카 스테레오의 인광이며, 예보나 작업 완료 알림을 띄운다. 세션의 바늘은 분당 토큰을 가리키고, 버튼 셋은 각자 색 라벨을 가진다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/05/5-ai-desk-gadgets-you-can-reprogram-without-code/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/5-ai-desk-gadgets-you-can-reprogram-without-code/promptable-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/5-ai-desk-gadgets-you-can-reprogram-without-code/promptable-01.jpg",
+  "img": "assets/2026-12-07-2.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/5-ai-desk-gadgets-you-can-reprogram-without-code/promptable-01.jpg"
  },
  {
   "tag": "Motion",
@@ -33,7 +37,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/",
   "video": "https://www.stashmedia.tv/dad-design-bridge-and-partners-prove-creativity-is-alive/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/DAD-Branding-and-2027-Awards-Jury-Announcement-by-Design-Bridge-and-Partners-_-STASH-MAGAZINE8-640x360.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/DAD-Branding-and-2027-Awards-Jury-Announcement-by-Design-Bridge-and-Partners-_-STASH-MAGAZINE8-640x360.jpg",
+  "img": "assets/2026-12-07-3.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/DAD-Branding-and-2027-Awards-Jury-Announcement-by-Design-Bridge-and-Partners-_-STASH-MAGAZINE8-640x360.jpg"
  },
  {
   "tag": "AI",
@@ -44,7 +50,9 @@
   "ko": "최대 50MB의 MP4를 이제 피그마 에이전트 채팅에 붙일 수 있다. 12월 4일이다. 디자인을 만들거나 고칠 때 시각 참고로 쓰고, 피그마 모션의 참고로도 쓴다. 오디오는 읽지 않는다. 원본은 편집할 수 없고, 클립을 캔버스에 놓을 수도 없다. 파일에 이미 놓인 영상도 에이전트는 보지 못한다. 누군가 채팅에 붙여야 한다. 모션은 여전히 만들어야 하고, 클립은 그것이 보는 자료일 뿐이다.",
   "src": "Figma",
   "url": "https://www.figma.com/release-notes/?title=attach-videos-to-the-figma-agent",
-  "img_url": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
+  "img_url": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format",
+  "img": "assets/2026-12-07-4.png",
+  "img_src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
  },
  {
   "tag": "Realtime",
@@ -57,7 +65,9 @@
   "src": "Marvel",
   "url": "https://www.marvel.com/articles/games/marvels-iron-man-reveal-trailer-announcement-2027",
   "video": "https://www.youtube.com/watch?v=deRSjAu9Ouw",
-  "img_url": "https://i.ytimg.com/vi/deRSjAu9Ouw/maxresdefault.jpg"
+  "img_url": "https://i.ytimg.com/vi/deRSjAu9Ouw/maxresdefault.jpg",
+  "img": "assets/2026-12-07-5.jpg",
+  "img_src": "https://i.ytimg.com/vi/deRSjAu9Ouw/maxresdefault.jpg"
  },
  {
   "tag": "Motion",
@@ -68,7 +78,9 @@
   "ko": "뭄바이의 스튜디오 뫼비우스는 하우스 오브 말호트라를 위해, 칼날이 실제로 쓰이는 방식을 그려 브랜드 필름을 만들었다. 니쿤지 파텔은 손그림 간판, 이발소 실내, 아르데코, 빽빽한 데시 맥시멀리즘에서 가져온다. 애니메이션은 프레임 단위 셀이고, 그 위에 동시대 모션이 올라가며, 몇 달이 걸렸다. 브랜드를 이끄는 로한 말호트라가 내레이션을 한다. 첫 면도, 면접, 공개 석상. 칼날은 소품이고, 간판 화공의 손이 그래픽 시스템이다. 스태시에서 재생된다.",
   "src": "STASH",
   "url": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/",
-  "video": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/"
+  "video": "https://www.stashmedia.tv/studio-moebius-sharpens-the-look-for-house-of-malhotra/",
+  "img": "assets/2026-12-07-6.jpg",
+  "img_src": "http://www.stashmedia.tv/wp-content/uploads/House-of-Malhotra-animated-brand-film-by-Studio-Moebius-STASH-MAGAZINE6.jpg"
  },
  {
   "tag": "Cockpit",
@@ -79,7 +91,9 @@
   "ko": "중국 사양의 팡청바오 샤크는 10.25인치 클러스터, 돌아가는 12.8인치 화면, 헤드업 디스플레이를 둔다. 그 유리 아래 버튼은 남고, 기어 셀렉터는 전자식이지만 기계식 레버처럼 생겼다. 적재함 소켓은 공구에 최대 6kW를 공급한다. 앞뒤 더블 위시본이, 대부분 픽업이 아직 쓰는 리프 스프링을 대신한다. 화면은 돌아간다. 보지 않고 손이 찾는 것은 그 레버다.",
   "src": "CarNewsChina",
   "url": "https://carnewschina.com/2026/12/02/byd-brings-shark-pickup-home-fang-cheng-bao-shark-launches-in-china-at-32400-usd/",
-  "img_url": "https://carnewschina.com/wp-content/uploads/2026/12/e59bbee78987-7-e1796214831373_webhook_1500x900_q85_1796215550.jpg"
+  "img_url": "https://carnewschina.com/wp-content/uploads/2026/12/e59bbee78987-7-e1796214831373_webhook_1500x900_q85_1796215550.jpg",
+  "img": "assets/2026-12-07-7.jpg",
+  "img_src": "https://carnewschina.com/wp-content/uploads/2026/12/e59bbee78987-7-e1796214831373_webhook_1500x900_q85_1796215550.jpg"
  },
  {
   "tag": "Interaction",
@@ -90,7 +104,9 @@
   "ko": "작은 조이스틱이 초침이다. 누베오의 콘솔 오토매틱 아타리 7800에서 그것은 1분에 한 바퀴를 돈다. 강철 케이스는 지름 42mm, 두께 16mm다. 전 세계 500개. 아케이드 앰버, 픽셀 페리도트, 이벤트 호라이즌, 그리고 아타리 사이트에서만 파는 파란 제니스 제로. 무지개는 분 눈금이 있을 자리에 있어서, 시침과 분침은 평범하게 남는다. 케이스백 너머 검은 로터에 기념 문구와 두 번째 색 띠가 있다. 손목이 태엽을 감고, 그 그림이 함께 움직인다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/06/nubeos-limited-edition-atari-7800-watch-turns-a-joystick-into-a-seconds-hand/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/auto-draft/nubeo_atari_watch_1.jpeg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/auto-draft/nubeo_atari_watch_1.jpeg",
+  "img": "assets/2026-12-07-8.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/auto-draft/nubeo_atari_watch_1.jpeg"
  },
  {
   "tag": "Interaction",
@@ -101,7 +117,9 @@
   "ko": "스피커 그릴이 있을 자리에 밀봉된 자성유체 챔버가 있다. 오디오 신호가 전자석을 구동하고, 비트가 검은 액체를 뾰족한 왕관으로 끌어당긴다. 취안펑 리가 소베노문드를 위해 만든 베놈 볼은 다리 셋으로 7.7인치이고, 30와트이며, 12월 3일 119달러에 올라 있었다. 마이크 모드는 책상 건너 스테레오를 듣고, 재생을 빼앗지 않는다. 창에는 색 LED가 있다. 쓸모 있는 설정은 색을 하나로 잠가 가시가 읽히게 하는 것이다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/04/a-bluetooth-speaker-turns-bass-into-black-spikes-without-a-screen/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/a-bluetooth-speaker-turns-bass-into-black-spikes-without-a-screen/venom-ball-0.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/a-bluetooth-speaker-turns-bass-into-black-spikes-without-a-screen/venom-ball-0.jpg",
+  "img": "assets/2026-12-07-9.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/a-bluetooth-speaker-turns-bass-into-black-spikes-without-a-screen/venom-ball-0.jpg"
  },
  {
   "tag": "Visual",
@@ -111,7 +129,9 @@
   "zh": "Hamish Makgill为Weekend Type重画了Central Avenue。这套2009年Colophon为伯明翰展览做的字，从来没有小写。Central Avenue Next是三种样式：小写、镂空和阴影。大写C、S、G的开口异常地开。它们夹在大写里没问题，一小写就撑破字距，所以整套重画，不是打补丁。镂空一开始是要水切割进一张圆形钢凳的字母。阴影是同一副骨架的第三张画。",
   "ko": "해미시 맥길은 위켄드 타입을 위해 센트럴 애비뉴를 다시 그렸다. 2009년 콜로폰이 버밍엄 전시를 위해 만든 이 글자에는 소문자가 없었다. 넥스트는 소문자, 스텐실, 그림자, 세 스타일이다. 대문자 C, S, G는 개구가 유난히 열려 있다. 대문자 사이에서는 괜찮았고, 소문자가 오자 자간이 깨져 전체를 다시 그렸다. 스텐실은 원형 강철 벤치에 워터컷할 글자에서 시작했다. 그림자는 같은 골격의 세 번째 그림이다.",
   "src": "It's Nice That",
-  "url": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226"
+  "url": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
+  "img": "assets/2026-12-07-10.jpg",
+  "img_src": "https://m.itsnicethat.com/original_images/26_0027_WKTY_CentralAvenue_Static-15_muNABET.jpg?class=w1440"
  },
  {
   "tag": "Visual",
@@ -122,7 +142,9 @@
   "ko": "로지텍 MX 마스터 4 크리에이터 에디션은 숫자가 날짜인 자를 인쇄한다. 04:27은 세계 디자인의 날, 08:19는 세계 사진의 날, 04:21은 세계 창의성의 날이다. Special Edition은 모서리 핸들 있는 선택 상자 안에, 아직 선택된 듯 놓인다. 왼쪽 버튼 호 안에 빨간 커서와 앵커가 숨는다. 위고 부르기뇽은 곡면 셸에 선을 그린 뒤 대부분을 지웠다. 모니터에서 읽히던 표시가 손안에서는 작아진다. 회색 둘, 빨강 하나. 119.99달러.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/06/logitechs-mx-master-4-creator-edition-has-a-secret-calendar-printed-on-it/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/auto-draft/mx_master_4_creator_edition_1.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/auto-draft/mx_master_4_creator_edition_1.jpg",
+  "img": "assets/2026-12-07-11.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/auto-draft/mx_master_4_creator_edition_1.jpg"
  },
  {
   "tag": "Visual",
@@ -133,7 +155,9 @@
   "zh": "Felipe Pantone的CHROMADYNAMICA 167是保时捷机盖上的颜料和UHS清漆，约132乘130乘10厘米。12月4日到6日，伦敦The Bomb Factory，34位艺术家在法拉利、劳斯莱斯、奥迪和奔驰的旧零件上工作。Pascal Möhlmann在木画架上，把一个人形画过两片法拉利F12翼子板。机盖就是画布。落日色带是Pantone刷在墙上的那种光学条纹。",
   "ko": "펠리페 판토네의 CHROMADYNAMICA 167은 포르쉐 보닛 위의 물감과 UHS 래커다. 약 132×130×10cm. 12월 4일부터 6일, 런던 더 밤 팩토리에서 작가 34명이 페라리, 롤스로이스, 아우디, 메르세데스 폐부품 위에 작업한다. 파스칼 묄만은 나무 이젤 위에서 페라리 F12 윙 두 장에 걸쳐 인물을 그린다. 보닛이 캔버스다. 노을 띠는 판토네가 벽에 올리는 광학 줄무늬다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/art/rolls-royce-becomes-canvas-gumball-3000-foundation-vehicles-for-change-2026/"
+  "url": "https://www.designboom.com/art/rolls-royce-becomes-canvas-gumball-3000-foundation-vehicles-for-change-2026/",
+  "img": "assets/2026-12-07-12.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/vehicles-for-change-26-designboom-23.jpg"
  },
  {
   "tag": "Micromobility",
@@ -144,7 +168,9 @@
   "ko": "버러 마켓 밖에서 이것은 밴으로 읽힌다. 높은 유리, 둥근 램프, 흰 상자. 라이더가 쥔 것은 핸들바다. 미니멀의 사륜은 길이 10피트 미만, 너비 3피트 남짓, 적재 약 88세제곱피트, 탑재량 약 660파운드다. 페달은 발전기를 돌리고 모터가 뒷바퀴를 구동한다. 팩 둘이 상자 아래에서 빠지고, 하나가 도는 동안 다른 하나를 충전한다. 로열 메일은 이미 노선에 쓴다. 숀 히니는 이긴 지점이 부품을 지운 것이라고 했다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/06/a-cargo-bike-can-haul-660-pounds-without-the-bulk-of-a-van/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/a-cargo-bike-can-haul-660-pounds-without-the-bulk-of-a-van/pedal-4-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/a-cargo-bike-can-haul-660-pounds-without-the-bulk-of-a-van/pedal-4-01.jpg",
+  "img": "assets/2026-12-07-13.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/a-cargo-bike-can-haul-660-pounds-without-the-bulk-of-a-van/pedal-4-01.jpg"
  },
  {
   "tag": "AI",
@@ -154,7 +180,9 @@
   "zh": "一颗按钮可以通过视觉检查，变量绑定却已经丢了。边框或标签的颜色变成写死的十六进制，原来那里该是一个token。TJ Pitre 12月3日的笔记说，如果主按钮和选中的导航项共用一个色值，绑定又没了，代理分不清它们。他列出代理真正需要的五层：token、组件、组合方式、产品规则，以及工程怎么实现。如果同一种改正反复出现，缺的是那条规则。",
   "ko": "버튼은 시각 검사를 통과하고도 변수 바인딩을 잃을 수 있다. 테두리나 라벨 색이, 토큰이 있어야 할 자리에 하드코드된 헥스가 된다. 12월 3일 TJ 피트의 글은, 기본 동작과 선택된 내비 항목이 헥스를 공유하고 바인딩이 없으면 에이전트가 둘을 구분하지 못한다고 한다. 그가 든 다섯 층은 토큰, 컴포넌트, 조합, 제품 정책, 그리고 엔지니어링이 그것을 만드는 방식이다. 같은 수정이 반복되면, 없던 것은 규칙이다.",
   "src": "Figma",
-  "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/"
+  "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+  "img": "assets/2026-12-07-14.png",
+  "img_src": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
  },
  {
   "tag": "Realtime",
@@ -164,7 +192,9 @@
   "zh": "Richard Gysler的Richie's Nuts是636个电影可用网格：309种紧固件，38种设计，从螺丝到垫圈，M3到M10，按CAD的真实公制尺寸建模。每颗有精细、简单和只留头部三档，轴心在头下面，所以能贴平。放置工具可以点一颗到表面上，刷出一排，或沿着每条选中的边放下。螺纹保持真实螺距。Maya 2022及更新版本，Blender 4.2及更新版本。一盒螺栓变成一支笔。",
   "ko": "리처드 기슬러의 리치스 너츠는 영화용 메시 636개다. 패스너 309종, 디자인 38종, 나사부터 와셔까지, M3에서 M10까지, CAD의 실제 미터 치수로 모델링했다. 각각 디테일, 심플, 헤드 온리가 있고, 피벗은 머리 아래에 있어 면에 붙는다. 배치 도구는 표면에 하나를 클릭하고, 한 줄을 칠하고, 선택된 모든 가장자리를 따라 놓는다. 나사산은 실제 피치를 유지한다. 마야 2022 이상, 블렌더 4.2 이상. 볼트 상자가 브러시가 된다.",
   "src": "80 Level",
-  "url": "https://80.lv/articles/give-your-models-more-detail-with-this-extensive-fastener-library"
+  "url": "https://80.lv/articles/give-your-models-more-detail-with-this-extensive-fastener-library",
+  "img": "assets/2026-12-07-15.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51319/images/6b1303deb5ea0/contain_1200x630.jpg"
  },
  {
   "tag": "Visual",
@@ -174,7 +204,9 @@
   "zh": "在迈阿密海滩艺术巴塞尔，Sumakshi Singh用线重建拆掉的建筑。一扇窗悬在地板上方，从框上斜出去的线读成一束阳光。这一件就挂了八小时。旋转楼梯留下栏杆，没有踏步。她在水溶布上刺绣，再把布溶掉，撑住形状的是针脚。那栋房子在新德里Link Road 33号，祖父母在印巴分治后盖的。迈阿密海滩买下了后门，Pichla Darwaza II。",
   "ko": "아트 바젤 마이애미 비치에서 수막시 싱은 철거된 건축을 실로 다시 세운다. 창은 바닥 위에 매달리고, 프레임에서 대각으로 나간 실은 햇살로 읽힌다. 그 한 점을 거는 데 여덟 시간이 걸렸다. 나선 계단은 난간을 남기고 디딤은 없다. 그녀는 수용성 천에 자수하고 천을 녹여, 형태를 붙드는 것이 땀이 되게 한다. 집은 뉴델리 링크 로드 33번지, 분할 이후 조부모가 지은 집이다. 마이애미 비치는 뒷문, 피칠라 다르와자 II를 샀다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/art/sumakshi-singh-architecture-thread-lace-art-basel-miami-beach/"
+  "url": "https://www.designboom.com/art/sumakshi-singh-architecture-thread-lace-art-basel-miami-beach/",
+  "img": "assets/2026-12-07-16.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/subodh-kerkar-lace-weaving-art-basel-miami-beach-2026-designboom-FB.jpg"
  },
  {
   "tag": "Cockpit",
@@ -186,7 +218,13 @@
   "src": "CarNewsChina",
   "url": "https://carnewschina.com/2026/11/27/china-made-mercedes-benz-vle-revealed-with-rear-wheel-steering/",
   "img_url": "https://carnewschina.com/wp-content/uploads/2026/11/mercedes-benz_vle_auto_show-4-1500x844.jpg",
-  "show": {"en": "Auto Guangzhou 2026", "zh": "2026广州车展", "ko": "2026 광저우 모터쇼"}
+  "show": {
+   "en": "Auto Guangzhou 2026",
+   "zh": "2026广州车展",
+   "ko": "2026 광저우 모터쇼"
+  },
+  "img": "assets/2026-12-07-17.jpg",
+  "img_src": "https://carnewschina.com/wp-content/uploads/2026/11/mercedes-benz_vle_auto_show-4-1500x844.jpg"
  },
  {
   "tag": "Interaction",
@@ -197,7 +235,13 @@
   "ko": "업데이트된 뷰익 즈징 스자에서, 공중의 손 하나가 2열 슬라이딩 도어를 연다. 전원이 꺼져도 바깥 핸들은 그 문을 기계식으로 연다. 2열에서는 음성과 제스처가 함께 시트를 옮기고, 열선, 통풍, 마사지를 켜며, 천장 화면을 깨운다. 스티어링은 투톤이다. 앞에는 10.25인치 클러스터, 50인치 증강현실 헤드업, 16.3인치 패널 둘이 남는다. 문은 메뉴를 기다리지 않는다.",
   "src": "Autohome",
   "url": "https://www.autohome.com.cn/news/202612/1318871.html",
-  "show": {"en": "Auto Guangzhou 2026", "zh": "2026广州车展", "ko": "2026 광저우 모터쇼"}
+  "show": {
+   "en": "Auto Guangzhou 2026",
+   "zh": "2026广州车展",
+   "ko": "2026 광저우 모터쇼"
+  },
+  "img": "assets/2026-12-07-18.png",
+  "img_src": "https://z.autoimg.cn/zixun/www/img/opg_400_400.png"
  },
  {
   "tag": "Cockpit",
@@ -208,6 +252,12 @@
   "ko": "전기 이징 X9는 17.2인치 화웨이 나비날개 화면 둘을 둔다. 앞좌석 각자에게 하나다. 75인치 증강현실 헤드업도 있다. 하모니스페이스 6이 다음 샤오이를 돌린다. 상위 트림은 뒷좌석을 위해 접히는 21.4인치 화면을 더할 수 있다. 화웨이 사운드 스피커는 스물하나. 날개가 레이아웃이다. 운전자와 동승은 한 유리의 조각이 아니라, 각자 온전한 패널을 갖는다.",
   "src": "CarNewsChina",
   "url": "https://carnewschina.com/2026/11/27/dongfengs-epicland-x9-bev-version-launched-in-china-102-kwh-lfp-battery-starting-at-41800-usd/",
-  "show": {"en": "Auto Guangzhou 2026", "zh": "2026广州车展", "ko": "2026 광저우 모터쇼"}
+  "show": {
+   "en": "Auto Guangzhou 2026",
+   "zh": "2026广州车展",
+   "ko": "2026 광저우 모터쇼"
+  },
+  "img": "assets/2026-12-07-19.jpg",
+  "img_src": "https://carnewschina.com/wp-content/uploads/2026/11/e59bbee78987-175_webhook_1500x900_q85_1795758628.jpg"
  }
 ]
