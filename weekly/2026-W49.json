@@ -1,0 +1,89 @@
+{
+ "week": "2026-W49",
+ "from": "2026-11-30",
+ "to": "2026-12-04",
+ "title": {
+  "en": "A yoke under glass, a needle carrying LEDs, aqua after white",
+  "zh": "玻璃下的一把轭，针上带着灯，白色之后是水蓝",
+  "ko": "유리 아래의 요크, LED를 단 바늘, 흰색 다음의 아쿠아"
+ },
+ "intro": {
+  "en": "The week opened on a gloss-black Ninebot with a white-and-black yoke and a violet orb, and closed on a metal pointer whose microLEDs change with the mode. Between them Pantone left the neutrals: Aqua Splash, the first saturated Colour of the Year in three years, and Danil Krivoruchko grew one coral from 682 photographed objects. Guangzhou ran the whole five days. The controls that repeated were not wider glass. They were keys that click, keys that appear, a point-and-speak gesture, and two different wheels on one Tang. No story took a heart. None was marked not for me. What the five days share is a control you can find without reading a menu: a crown that scrolls, a zipper that dims, a needle you can see move.",
+  "zh": "这一周从一台亮黑的九号开始，白黑轭，一颗紫色玻璃球，停在一根金属指针上，指针自己的microLED会跟着模式变色。中间Pantone离开了中性色：Aqua Splash，三年里第一种饱和的年度色。Danil Krivoruchko用682件拍下来的物件长出一株珊瑚。广州车展贯穿了这五天。反复出现的控制不是更宽的玻璃，而是会响的键、会出现的键、指一下再说话，以及同一台唐上的两种方向盘。没有故事得到红心。也没有故事被标成不想看。这五天共用的是一种不用读菜单就能找到的控制：表冠负责滚动，拉链负责调光，一根针你能看见它在动。",
+  "ko": "이번 주는 광택 검정의 나인봇에서 시작했다. 흰검은 요크와 보라 유리 구. 끝은 금속 바늘이고, 바늘의 마이크로LED가 모드에 따라 색을 바꾼다. 그 사이 팬톤은 중성색을 떠났다. 아쿠아 스플래시, 3년 만의 첫 채도 있는 올해의 색. 다닐 크리보루치코는 촬영한 물건 682개로 산호 하나를 길렀다. 광저우 모터쇼는 닷새 내내 이어졌다. 반복된 조작은 더 넓은 유리가 아니다. 클릭하는 키, 나타나는 키, 가리킨 뒤 말하는 동작, 그리고 한 탕 위의 휠 둘이다. 하트를 받은 이야기는 없다. 마음에 안 든다고 표시된 것도 없다. 닷새가 공유하는 것은 메뉴를 읽지 않고 찾는 조작이다. 크라운이 스크롤하고, 지퍼가 빛을 낮추며, 바늘은 움직이는 것이 보인다."
+ },
+ "cats": [
+  {
+   "tag": "Cockpit",
+   "en": "Twelve cabins, none hearted. Ninebot's Emax is a gloss-black model: a white-and-black yoke, a violet glass orb, thumb buttons, and a rotary called a new UX button. AUMOVIO puts microLEDs in a metal pointer on a digital dial, so the needle can take a mode's colour. A raised ridge splits an etched climate band, and a full-width ePaper draws power only when the picture changes. Changan's Nevo X folds the centre screen flat so a rotated seat has room. Audi's Q9 sends navigation into the headrest speakers. The new Tang offers two wheels, a two-tone three-spoke or a single-colour oval, and a 35.4-inch ring set forward of the cluster.",
+   "zh": "十二个座舱，没有红心。九号Emax是一台全尺寸亮黑模型：白黑轭，一颗紫色玻璃球，拇指键，一只被叫做新UX按钮的旋钮，上面有顶棚。AUMOVIO把microLED放进数字表盘上的金属指针。指针可以换成模式的颜色。一条凸起的棱分开蚀刻过的空调带，全宽电子纸只在换画面时耗电。长安Nevo X把中控屏折平，给转过来的座椅留地方。奥迪Q9把导航送进头枕扬声器，并让座椅跟着曲子震。新唐给两种方向盘，双色三辐或单色椭圆，另有一块35.4英寸的环，比仪表更靠前。本田国产冠道用摄像头换掉后视镜。",
+   "ko": "콕핏 열둘, 하트 없음. 나인봇 이맥스는 실물 크기의 광택 검정 모델이다. 흰검은 요크, 보라 유리 구, 엄지 버튼, 새 UX 버튼이라 불리는 로터리, 그리고 캐노피. AUMOVIO는 디지털 다이얼 위 금속 바늘 안에 마이크로LED를 넣는다. 바늘은 모드의 색을 띨 수 있다. 돋아난 능선이 식각된 공조 띠를 나누고, 전폭 전자종이는 그림이 바뀔 때만 전력을 쓴다. 창안 네보 X는 센터 스크린을 평평하게 접어, 돌아간 시트에 자리를 준다. 아우디 Q9는 내비를 헤드레스트 스피커로 보내고, 시트는 트랙에 맞춰 흔들린다. 새 탕은 휠이 둘이다. 투톤 3스포크 또는 단색 타원, 그리고 클러스터보다 앞에 놓인 35.4인치 링. 혼다의 중국 아방시에는 미러를 카메라로 바꾼다.",
+   "items": ["2026-11-30-1", "2026-12-04-1", "2026-12-02-3", "2026-12-01-4", "2026-12-04-18", "2026-12-03-16"]
+  },
+  {
+   "tag": "Interaction",
+   "en": "Twenty-one controls, none hearted. AITO's new M7 lets you point, then speak: the finger picks the window or the lamp. The 212 T10 keeps clicky keys, split into climate and off-road. Mercedes-Benz G 400 puts off-road into one key. Dingyao's metal keys are tuned for a heavier click. Lexus hides keys that light their icon as you approach, then click. Snap's Specs ship in colour with no puck: four infrared cameras watch the hands, and a frame LED shows when the camera records. Noise's ALT crown sits at four o'clock and scrolls a 1.32-inch AMOLED without covering it. Amazon Quick leaves a cursor where the agent was working.",
+   "zh": "二十一条控制，没有红心。问界新M7可以先指再说话：手指选中车窗或灯，话负责剩下的事。212 T10留着会响的键，按空调和越野分开。奔驰G 400把越野收成一颗键，机盖上有摄像头。鼎曜的金属键被调成更重的一响。雷克萨斯把键藏起来，靠近时图标先亮，然后才咔哒一声。Snap的Specs出了彩色，没有主机：四颗红外摄像头看手，边框上的LED表示1200万像素摄像头正在录。Noise的ALT表冠在四点钟方向，滚动1.32英寸AMOLED时不会挡住屏幕。亚马逊Quick在代理刚才工作的地方留下一个光标。",
+   "ko": "조작 스물하나, 하트 없음. 아이토 새 M7은 가리킨 뒤 말한다. 손가락이 창문이나 등을 고르고, 말이 나머지를 한다. 212 T10은 클릭이 있는 키를 공조와 오프로드로 나눈다. 메르세데스-벤츠 G 400은 오프로드를 키 하나에 두고, 후드에 카메라가 있다. 딩야오의 금속 키는 더 무거운 클릭에 맞춰져 있다. 렉서스는 키를 숨긴다. 다가가면 아이콘이 먼저 켜지고, 그다음 클릭한다. 스냅의 스펙스는 색으로 나오고 퍽은 없다. 적외선 카메라 넷이 손을 보고, 프레임 LED는 1200만 화소 카메라가 녹화 중임을 보여 준다. 노이즈 ALT의 크라운은 4시 방향에서 1.32인치 AMOLED를 가리지 않고 스크롤한다. 아마존 퀵은 에이전트가 일하던 자리에 커서를 남긴다.",
+   "items": ["2026-12-04-17", "2026-12-01-2", "2026-12-03-15", "2026-12-02-17", "2026-12-04-19", "2026-12-04-6", "2026-12-04-10", "2026-12-01-10"]
+  },
+  {
+   "tag": "AI",
+   "en": "Eight tool stories, none hearted. A radio concept keeps dials and an e-ink face, and it does not use a wake word. XIR-O puts one orange key on the edge of a field recorder. Figma opens a live canvas inside ChatGPT: teammates' edits appear as they happen, and the type still moves by hand. Margin is a writing device whose thumbwheel asks Claude, and there is no accept button. A workspace can publish a skill onto the floor for the whole team. A column on Motionographer says a model will offer a hundred takes and never choose the cut. The choice stays with the person at the desk.",
+   "zh": "八条工具，没有红心。一个收音机概念留着旋钮和电子墨水屏，不用唤醒词。XIR-O在一台现场录音机的边缘放一颗橙色键。Figma在ChatGPT里打开一块正在编辑的画布：同事的改动发生时就出现，字仍要手移。Margin是一只写作设备，拇指轮去问Claude，没有接受按钮。工作区可以把一项技能发布到整个团队的地板上。Motionographer的一篇专栏说，模型会给出一百个方案，却从不选定那一刀。选择仍在桌前的人手里。",
+   "ko": "도구 여덟, 하트 없음. 라디오 콘셉트는 다이얼과 전자잉크 면을 남기고, 웨이크 워드를 쓰지 않는다. XIR-O는 필드 레코더 가장자리에 주황 키 하나를 둔다. 피그마는 챗GPT 안에 살아있는 캔버스를 연다. 팀원의 수정은 일어나는 대로 보이고, 글자는 여전히 손으로 움직인다. 마진은 엄지 휠이 클로드에게 묻는 글쓰기 장치이고, 수락 버튼은 없다. 워크스페이스는 스킬을 팀 전체의 바닥에 게시할 수 있다. 모션오그래퍼의 칼럼은, 모델이 백 가지를 내놓고도 컷을 고르지 않는다고 한다. 선택은 책상 앞의 사람에게 남는다.",
+   "items": ["2026-11-30-6", "2026-12-01-6", "2026-12-04-3", "2026-12-03-4", "2026-12-02-6", "2026-12-04-12"]
+  },
+  {
+   "tag": "Micromobility",
+   "en": "Two rider screens, none hearted. Bajaj's Dominar 400 spy carries a 5-inch TFT, and it is the brand's first tyre-pressure display on that bike. The screen is small, and the new mark is the pressure, not another map. CPMC's N6 puts the display on a piece you can take with you when you leave the scooter. The rest of the week had no fresh rider interface. Pulsar's ride-by-wire and five modes were already in the book from 23 November, so they stayed out. A 5-inch glass and a screen that leaves with the rider were the only two.",
+   "zh": "两块骑行屏幕，没有红心。巴贾吉Dominar 400的谍照看一块5英寸TFT，这是这个牌子在这台车上第一次给胎压。屏幕不大，新的标记是气压，不是又一块地图。CPMC的N6把显示放在一块你离开踏板时可以带走的零件上。这一周其余时间没有新的骑行界面。Pulsar的线控油门和五种模式11月23日已经写过，所以没有再写。一块5英寸玻璃，和一块会跟着骑手离开的屏，只有这两块。",
+   "ko": "라이더 화면 둘, 하트 없음. 바자지 도미나르 400 스파이샷은 5인치 TFT를 달고, 그 바이크에서 이 브랜드의 첫 타이어 공기압 표시다. 유리는 작고, 새 표시는 압력이지 또 하나의 지도가 아니다. CPMC N6은 스쿠터를 떠날 때 가져갈 수 있는 부품에 디스플레이를 둔다. 나머지 주에는 새 라이더 인터페이스가 없었다. 펄서의 라이드 바이 와이어와 모드 다섯은 11월 23일에 이미 실려 있어 빼 두었다. 5인치 유리와, 라이더와 함께 떠나는 화면, 그 둘뿐이다.",
+   "items": ["2026-11-30-13", "2026-12-01-14"]
+  },
+  {
+   "tag": "Visual",
+   "en": "Twenty-one graphic stories, none hearted. Pantone 14-4812 Aqua Splash is the first saturated Colour of the Year in three years, after Mocha Mousse and Cloud Dancer. Christopher Joshua Benton's A Lore Supreme hangs about 7,000 mirrors in the wind on Miami Beach. Life relaunches with 248 pages and no ads. Lola Dupré twists a house into a ribbon with paper and scissors. Backslanted is a type note on italics that lean the other way. Lineu locks letters to a 7 by 6 grid. Spotify's Sessions builds hats and boba out of listening data. The Natural History Museum's wayfinding uses brass frames in five colours.",
+   "zh": "二十一条图形，没有红心。Pantone 14-4812 Aqua Splash是三年里第一种饱和的年度色，前面是Mocha Mousse和Cloud Dancer。在屏幕上，它被建议当作深色底上的焦点色。Christopher Joshua Benton的A Lore Supreme在迈阿密海滩把大约7000面镜子挂在风里。《Life》重新出版，248页，没有广告。Lola Dupré用纸和剪刀把一栋房子拧成一条带子。Hamish Makgill谈Backslanted，是一次字体深读：斜体朝另一边倾。Lineu把字母锁在7乘6的网格上。Spotify的Sessions用收听数据做出帽子和珍珠奶茶。自然历史博物馆的导视用黄铜框，五种颜色。",
+   "ko": "그래픽 스물하나, 하트 없음. 팬톤 14-4812 아쿠아 스플래시는 모카 무스와 클라우드 댄서 이후, 3년 만의 첫 채도 있는 올해의 색이다. 화면에서는 어두운 바탕 위의 초점색으로 제안된다. 크리스토퍼 조슈아 벤턴의 어 로어 슈프림은 마이애미 비치의 바람에 거울 약 7000장을 건다. 라이프는 248페이지, 광고 없이 다시 나온다. 롤라 뒤프레는 종이와 가위로 집을 리본처럼 비튼다. 해미시 맥길의 백슬랜티드 노트는 서체 깊이 읽기다. 이탤릭이 반대쪽으로 기운다. 리네우는 글자를 7×6 그리드에 잠근다. 스포티파이 세션은 청취 데이터로 모자와 버블티를 만든다. 자연사 박물관의 웨이파인딩은 황동 프레임, 색 다섯이다.",
+   "items": ["2026-12-02-1", "2026-12-02-2", "2026-12-03-2", "2026-12-04-4", "2026-11-30-11", "2026-12-01-8", "2026-11-30-3", "2026-12-01-9"]
+  },
+  {
+   "tag": "Motion",
+   "en": "Ten films, none hearted. Jim Stoten's All Better stitches about twenty gifs into two minutes and fifty-five seconds. He drew it and scored it. Danil Krivoruchko's Borrowed Matter grows one coral from 682 photographed objects, twelve countries as layers, sizes on a log scale, in Houdini. Polyester drops drawn characters into a Kensington Market street the studio shot. FutureDeluxe takes Lovable from fluid colour into geometry. Noma Bar draws the chicken for UPSIDE. Trizz sends a golf swing through the club for TaylorMade. Styleframe turns the AMG ONE into a Club Black bottle. Visual Tense opens the iPhone 17 Pro camera as a personal film.",
+   "zh": "十条片子，没有红心。Jim Stoten的All Better把大约二十张gif缝成两分五十五秒。他自己画，自己配乐，在Kinomural的墙投上放。Danil Krivoruchko的Borrowed Matter用682件拍下来的物件长出一株珊瑚，十二个国家是层，尺寸走对数，在Houdini里。Polyester把画出来的角色放进工作室实拍的肯辛顿市场街道。FutureDeluxe让Lovable从流动的颜色走到几何。Noma Bar为UPSIDE画那只鸡。Trizz让一记高尔夫挥杆的能量穿过球杆，给TaylorMade。Styleframe把AMG ONE变成一瓶Club Black。Visual Tense把iPhone 17 Pro的相机打开，当成一部个人片子。",
+   "ko": "필름 열, 하트 없음. 짐 스토튼의 올 베터는 약 스무 장의 gif를 2분 55초로 잇는다. 그가 그리고 음악을 붙였고, 키노뮤럴 벽 투사로 재생된다. 다닐 크리보루치코의 보로우드 매터는 촬영한 물건 682개로 산호 하나를 기른다. 12개국이 층이고, 크기는 로그 스케일, 후디니다. 폴리에스터는 스튜디오가 실제로 찍은 켄싱턴 마켓 거리에 그린 캐릭터를 떨어뜨린다. 퓨처디럭스는 러버블을 흐르는 색에서 기하로 보낸다. 노마 바는 UPSIDE를 위해 닭을 그린다. 트리즈는 골프 스윙의 에너지를 클럽을 통해 테일러메이드로 보낸다. 스타일프레임은 AMG ONE을 클럽 블랙 병으로 바꾼다. 비주얼 텐스는 아이폰 17 프로의 카메라를 개인 필름처럼 연다.",
+   "items": ["2026-12-01-1", "2026-12-03-1", "2026-12-04-2", "2026-12-02-4", "2026-12-02-7", "2026-11-30-2", "2026-11-30-7", "2026-12-03-6"]
+  },
+  {
+   "tag": "Realtime",
+   "en": "Ten real-time pieces, none hearted. YMA's The Chase shades a car at speed with painterly streaks, index of refraction 1.9. A Cyberpunk 2077 door opens for the player and can be driven. A mosaic mural in Substance and Unreal gives each tile one light value. A Unity hologram draws its lines from the surface, not from a texture stuck on later. Octoputs is a drag-and-drop movement kit: drop a module, then forty modifiers. SHAPER puts procedural lights in the browser. A face picker clicks a face with no rig. LightShift, from SIGGRAPH Asia, relights a frame while it plays.",
+   "zh": "十条实时，没有红心。YMA的The Chase用画家式的拖影给一辆高速的车上色，折射率是1.9。一扇《赛博朋克2077》的车门，被做成梦想中的车，会为玩家打开，并且可以开。Substance和Unreal里的一幅马赛克壁画，每块砖只有一个亮度。Unity里的全息图，线是从表面自己画出来的，不是事后贴上去的贴图。Octoputs是一套拖放的运动工具：放下一个模块，然后是四十个修改器。SHAPER把程序化的光放在浏览器里。一个人脸选择器点一张脸，下面没有绑定。SIGGRAPH Asia上的LightShift，在画面还在播的时候重新打光。",
+   "ko": "리얼타임 열, 하트 없음. YMA의 더 체이스는 빠른 차를 회화적인 줄로 칠하고, 굴절률은 1.9다. 사이버펑크 2077의 문은 꿈의 차로 만들어져, 플레이어를 위해 열리고, 운전할 수 있다. 서브스턴스와 언리얼의 모자이크 벽화는 타일마다 밝기 값 하나다. 유니티 홀로그램은 선을 표면 자체에서 그린다. 나중에 붙인 텍스처가 아니다. 옥토풋은 드래그 앤 드롭 무브먼트 키트다. 모듈을 놓고, 수정자 마흔이 따른다. 셰이퍼는 절차적 조명을 브라우저에 둔다. 페이스 피커는 릭 없이 얼굴을 클릭한다. 시그래프 아시아의 라이트시프트는 프레임이 재생되는 동안 다시 조명한다.",
+   "items": ["2026-12-03-3", "2026-12-04-5", "2026-12-01-7", "2026-12-02-5", "2026-12-04-11", "2026-12-03-8", "2026-11-30-12", "2026-12-01-19"]
+  },
+  {
+   "tag": "Design",
+   "en": "Five design stories, none hearted. Yatreda cuts a salvaged Ethiopian taxi in half and makes it a double-sided cinema at Art Basel Miami Beach. Hyundai's EARTH concept at Guangzhou puts a map of Beijing into the trim, next to an Air Hug gesture. MSCHF puts casters on the monobloc so the chair can be ridden. Objects of Common Interest set marble spheres in Miami that a person can turn. PLP cuts a bow into the glass of NYK's new Tokyo headquarters. The taxi and the marble are the pictures. The map in the trim is the one a cabin designer would steal.",
+   "zh": "五条设计，没有红心。Yatreda把一辆回收的埃塞俄比亚出租车切成两半，在迈阿密海滩艺术巴塞尔做成一台双面电影院。现代的EARTH概念在广州车展把一张北京地图放进饰板，座舱里还有一个Air Hug的手势。MSCHF给单体椅装上脚轮，于是椅子可以骑。Objects of Common Interest在迈阿密放了可以转动的大理石球。PLP在日本邮船东京新总部的玻璃上切出一道船首，给一家船公司做海运立面。出租车和大理石是那两张图。饰板里的地图，是座舱设计师会拿走的那一个。",
+   "ko": "디자인 다섯, 하트 없음. 야트레다는 수거한 에티오피아 택시를 반으로 잘라, 아트 바젤 마이애미 비치에서 양면 영화관으로 만든다. 현대의 EARTH 콘셉트는 광저우에서 베이징 지도를 트림에 넣고, 실내에는 에어 허그 제스처가 있다. MSCHF는 모노블럭에 캐스터를 달아 의자를 탈 수 있게 한다. 오브젝츠 오브 커먼 인터레스트는 마이애미에 사람이 돌릴 수 있는 대리석 구를 둔다. PLP는 NYK 도쿄 새 본부의 유리에 선수(船首)를 잘라, 해운사의 파사드를 만든다. 택시와 대리석이 그림이다. 트림 속의 지도가, 콕핏 디자이너가 가져갈 하나다.",
+   "items": ["2026-12-04-7", "2026-12-02-19", "2026-12-02-12", "2026-12-03-13", "2026-12-03-14"]
+  },
+  {
+   "tag": "Industrial",
+   "en": "Five objects, none hearted. A kilim lamp uses a zipper as the dimmer: the wool is the shade and the fastener is the control. Sip Sec lets the day drain down the side of a bowl. Ardan is a small workplace robot with no eyes and a pink shell. Togl-1 turns its red keys toward the room instead of hiding them on the back. IKEA's KULTURELL is a Bauhaus chair made into a Bluetooth speaker, and the tube fits a Kallax cube. The zipper belongs next to a crown and a needle. The control is already an object in the material.",
+   "zh": "五件物品，没有红心。一盏基里姆灯用拉链当调光器，羊毛是灯罩，扣具是控制。Sip Sec让一天沿着碗的侧面流下去。Ardan是一台没有眼睛的小型工作机器人，粉色外壳，做得像一件你会留下的东西。Togl-1把红色的键朝向房间，而不是藏在背面。宜家的KULTURELL把一把包豪斯椅子做成蓝牙音箱，管子放得进一个Kallax方格。拉链是该放在表冠和指针旁边的那一个：控制本来就是材料里的一件东西。",
+   "ko": "사물 다섯, 하트 없음. 킬림 램프는 지퍼를 디머로 쓴다. 울이 갓이고, 파스너가 조작이다. 십 섹은 하루가 그릇 옆면을 따라 흘러내리게 한다. 아르단은 눈이 없는 작은 작업 로봇이고, 분홍 껍질이며, 남겨 두고 싶은 물건처럼 만들어졌다. 토글-1은 빨간 키를 방 쪽으로 돌리고, 뒤에 숨기지 않는다. 이케아의 쿨투렐은 바우하우스 의자를 블루투스 스피커로 만든 것이고, 관은 칼락스 칸에 들어간다. 지퍼는 크라운과 바늘 옆에 둘 하나다. 조작이 이미 재료 안의 사물이다.",
+   "items": ["2026-12-04-16", "2026-11-30-14", "2026-12-01-17", "2026-12-01-18", "2026-12-02-13"]
+  }
+ ],
+ "top": [],
+ "feedback": {
+  "skipped": [],
+  "actions": {
+   "en": "This week drew no hearts and no skips, so the five editions did not say which kind of story to repeat or to drop. The rolling window is the same: \"0 reaction(s) in the window (< 5): not enough signal, base quotas apply.\" Next week stays on the base mix: HMI 4, Micromobility 1, AI 2, Visual 6, Realtime 2, Product 1. No source is favoured, and none is deprioritised.",
+   "zh": "这一周没有红心，也没有“不想看”，五期没有说明该多做或少做哪一类。滚动窗口一样：“0 reaction(s) in the window (< 5): not enough signal, base quotas apply.”下周维持基础配比：HMI 4、微出行 1、AI 2、视觉 6、实时 2、产品 1。没有来源被优先，也没有来源被降权。",
+   "ko": "이번 주는 하트도 스킵도 없어서, 다섯 판이 어떤 이야기를 더 하거나 덜 할지 말하지 않는다. 굴리는 창도 같다. “0 reaction(s) in the window (< 5): not enough signal, base quotas apply.” 다음 주는 기본 배분이다. HMI 4, 마이크로모빌리티 1, AI 2, 비주얼 6, 리얼타임 2, 제품 1. 우선하는 출처도, 뒤로 미는 출처도 없다."
+  }
+ }
+}
