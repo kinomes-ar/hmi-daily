@@ -9,7 +9,9 @@
   "ko": "안드로이드 오토 18.3.164954에서 라이트 모드는 구글 지도만이 아니라 인터페이스 전체를 덮는다. 바, 미디어 플레이어, 전화, 유튜브 뮤직, 스포티파이가 따라가고, 컨트롤은 아래나 옆에 둘 수 있다. 빠른 설정은 지금 방해 금지와 테마, 두 타일이다. 위젯은 대시보드에 최대 여섯 개다. 카드는 위아래로 넘기고, 왼쪽으로 밀면 하나가 숨는다. 손으로 켜 본 빌드이며, 아직 배포되지 않았다.",
   "src": "Android Authority",
   "url": "https://www.androidauthority.com/android-auto-redesign-ui-first-look-apk-teardown-3743306/",
-  "img_url": "https://www.androidauthority.com/wp-content/uploads/2026/12/Android-Auo-widgets-mockup-watermarked.jpg"
+  "img_url": "https://www.androidauthority.com/wp-content/uploads/2026/12/Android-Auo-widgets-mockup-watermarked.jpg",
+  "img": "assets/2026-12-08-1.jpg",
+  "img_src": "https://www.androidauthority.com/wp-content/uploads/2026/12/Android-Auo-widgets-mockup-watermarked.jpg"
  },
  {
   "tag": "Visual",
@@ -20,7 +22,9 @@
   "zh": "巴黎圣母院南侧六座小礼拜堂换上了新窗。Claire Tabouret把每一幅画到大约七米乘四米，兰斯的Atelier Simon-Marq——工坊可追溯到1640年——把那些笔触切成玻璃。铅条就是线条，它勾出人物。颜色是电光蓝、粉、红和黄，按南侧的硬阳光调过，所以同一块玻璃一天里会变。题材是五旬节，一群人转向彼此。玻璃在12月7日装上。",
   "ko": "노트르담 남측 예배당 여섯 곳에 새 창이 들어섰다. 클레르 타부레는 각 그림을 약 7미터 곱하기 4미터로 그렸고, 1640년으로 거슬러 올라가는 랭스의 아틀리에 시몽마르크가 그 붓질을 유리로 잘랐다. 납선이 곧 드로잉이며, 인물을 따라 그린다. 팔레트는 일렉트릭 블루, 핑크, 레드, 옐로이고, 남쪽의 강한 햇빛에 맞춰 같은 창이 하루 동안 변한다. 오순절, 서로를 향해 도는 군중이다. 유리는 12월 7일에 들어갔다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/art/claire-tabouret-notre-dame-new-stained-glass-windows-paris/"
+  "url": "https://www.designboom.com/art/claire-tabouret-notre-dame-new-stained-glass-windows-paris/",
+  "img": "assets/2026-12-08-2.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/claire-tabouret-notre-dame-new-stained-glass-windows-paris-designboom-6-1.jpeg"
  },
  {
   "tag": "Motion",
@@ -32,7 +36,9 @@
   "ko": "트리즈와 무초는 사이버보안 필름을 물속에 둔다. 공격은 입자 떼와 생물 같은 형태로 떠오른다. 차분한 내레이션은 짝으로 말한다. 질서 또는 혼돈, 빛 또는 어둠, 신뢰 또는 두려움. 오리올 푸지는 위협이 물리적으로 느껴져야 보호가 읽힌다고 봤다. 스튜디오의 구글 시큐리티 필름은 평면적인 추상에 머물렀고, 이 편은 그 반대의 온도다. 사운드는 존 블랙. 스태시에서 재생된다.",
   "src": "STASH",
   "url": "https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/",
-  "video": "https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/"
+  "video": "https://www.stashmedia.tv/out-of-the-blue-trizz-navigates-order-chaos-for-oylo/",
+  "img": "assets/2026-12-08-3.jpg",
+  "img_src": "http://www.stashmedia.tv/wp-content/uploads/Oylo-cybersecurity-brand-film-by-Trizz-_-STASH-MAGAZINE8-scaled.jpg"
  },
  {
   "tag": "AI",
@@ -42,7 +48,9 @@
   "zh": "OpenAI、英伟达、微软和Notion说，一个智能体的技能、插件和说明应该能搬走。已有标准就用：模型上下文协议、AGENTS.md、Agent Skills、Agent Plugins。没有的，他们说会一起写。对设计桌来说，这是一件具体的事。在一个智能体里教过的技能，不该为下一个从头再做。日期是12月7日。还没有给出文件格式。",
   "ko": "오픈AI, 엔비디아, 마이크로소프트, 노션은 에이전트의 스킬, 플러그인, 지시가 옮겨 다녀야 한다고 적었다. 표준이 있으면 그것을 쓴다. 모델 컨텍스트 프로토콜, AGENTS.md, 에이전트 스킬, 에이전트 플러그인. 없으면 함께 만든다고 했다. 디자인 책상에서의 뜻은 구체적이다. 한 에이전트에 가르친 스킬을 다음 것 때문에 다시 짜지 않는 것. 글은 12월 7일이다. 파일 형식은 아직 없다.",
   "src": "The Verge",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+  "img": "assets/2026-12-08-4.jpg",
+  "img_src": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
  },
  {
   "tag": "Realtime",
@@ -65,7 +73,9 @@
   "zh": "FiiO BTR19是一台蓝牙解码耳放，音量放在手该找到的地方：顶角凹槽里一颗滚花旋钮。正面的圆看起来像表盘，其实是1.28英寸触摸屏，蓝牙下显示曲目和封面。耳机走3.5毫米口，或4.4毫米平衡口。一颗实体开关在蓝牙、有线手机和电脑之间选。桌面模式提高功率，但要另插USB供电。背面能吸在MagSafe上。HiFiGo在当天把复古金标成299.99美元。",
   "ko": "피오 BTR19는 블루투스 DAC이고, 볼륨은 손이 기대하는 자리에 있다. 위쪽 모서리 홈의 널링 노브다. 앞면의 원은 다이얼처럼 보이지만 1.28인치 터치스크린이고, 블루투스에서는 곡과 커버를 보여 준다. 헤드폰은 3.5mm 또는 4.4mm 밸런스에 꽂는다. 물리 스위치가 블루투스, 유선 폰, 컴퓨터를 고른다. 데스크톱 모드는 USB 전원이 꽂혀 있을 때만 출력을 올린다. 뒷면은 맥세이프에 붙는다. 레트로 골드는 299.99달러.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/07/fiio-btr19-amp-pairs-a-volume-knob-with-a-round-touchscreen/"
+  "url": "https://www.yankodesign.com/2026/12/07/fiio-btr19-amp-pairs-a-volume-knob-with-a-round-touchscreen/",
+  "img": "assets/2026-12-08-6.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/fiio-btr19-amp-pairs-a-volume-knob-with-a-round-touchscreen/fiio-btr19-dac-amp-06.jpg"
  },
  {
   "tag": "Motion",
@@ -76,7 +86,9 @@
   "ko": "플레인스 오브 욘더의 반지의 제왕 시즌 3 타이틀은 소리를 눈에 보이게 하는 사이매틱스에서, 지형을 덮치는 힘으로 밀어 간다. 카트리나 크로포드의 팀은 빨강과 검정의 점토에 전동 공구를 대고, 인쇄한 판으로 액체를 휘저으며, 공압으로 입자를 위로 쏘았다. 어떤 샷은 실사 70퍼센트, 어떤 샷은 CG 70퍼센트다. 목표는 여전히 물질처럼 느껴지는 그림이다. 글씨는 대니얼 리브, 음악은 하워드 쇼어. 스태시에서 재생한다.",
   "src": "STASH",
   "url": "https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/",
-  "video": "https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/"
+  "video": "https://www.stashmedia.tv/heres-how-plains-of-yonder-created-the-opening-titles-for-season-3-of-the-rings-of-power/",
+  "img": "assets/2026-12-08-7.jpg",
+  "img_src": "http://www.stashmedia.tv/wp-content/uploads/The-Lord-of-the-Rings-The-Rings-of-Power-opening-titles-by-Plains-Of-Yonder-_-STASH-MAGAZINE10.jpg"
  },
  {
   "tag": "Interaction",
@@ -86,7 +98,9 @@
   "zh": "KeyForge MK-01在一块USB-C小键盘上放了九颗空白键和两颗机加工铝旋钮。在配置器里，一颗旋钮向右是放大、向左是缩小，按下去让画板适配屏幕。旋钮旁的SuperKey把快捷键反过来：按住它，编组变成取消编组。单独点一下，键盘在设备里存的最多五套布局之间切换。琥珀色的灯告诉你是哪一套。轴是茶轴，可以拔下来换。不需要账号。KeyForge预计2027年1月重新有货。",
   "ko": "키포지 MK-01은 USB-C 패드에 빈 키 아홉 개와 절삭 알루미늄 노브 두 개를 둔다. 구성기에서 노브 하나는 오른쪽으로 확대, 왼쪽으로 축소이고, 누르면 아트보드가 화면에 맞는다. 노브 옆의 슈퍼키는 단축을 뒤집는다. 누르고 있으면 그룹이 그룹 해제가 된다. 그것만 탭하면 기기에 저장된 최대 다섯 레이아웃을 순환한다. 호박색 등이 어느 것인지 말한다. 스위치는 택타일 브라운이고, 빼서 바꾼다. 계정은 없다. 키포지는 2027년 1월 재입고를 예상한다.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/07/keyforges-mk-01-macropad-lets-you-skip-the-three-key-shuffle/"
+  "url": "https://www.yankodesign.com/2026/12/07/keyforges-mk-01-macropad-lets-you-skip-the-three-key-shuffle/",
+  "img": "assets/2026-12-08-8.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/keyforges-mk-01-macropad-lets-you-skip-the-three-key-shuffle/keyforge-macropad-mk-01-08.jpg"
  },
  {
   "tag": "Visual",
@@ -98,7 +112,9 @@
   "ko": "생튀르뱅은 책상에 칠리 오일을 붓고, 그 얼룩으로 카사 마차의 워드마크를 만들었다. 알렉스 오스트로프는 소스가 흐르듯 움직이는 글자를 원했고, 웅덩이는 스스로는 그리지 않았을 굽이를 냈다고 한다. 병의 작은 글자는 디스플라위의 페르펙타다. 디나모의 ABC 슈테판, 손글씨 서체가 목 실에 앉는다. 병은 짙은 글자 위의 강한 노랑이라, 적갈색 소스가 유리 너머로 보인다. 마스코트는 숟가락을 든 추파카브라다. 뚜껑 색은 맛에 따라 바뀐다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/",
-  "img_url": "https://media.creativeboom.com/52e273c1-cca8-437d-be2f-73c3bfad66af/conversions/e5293bf80047c740d8c5809924bb2f28feb5497b-medium.webp"
+  "img_url": "https://media.creativeboom.com/52e273c1-cca8-437d-be2f-73c3bfad66af/conversions/e5293bf80047c740d8c5809924bb2f28feb5497b-medium.webp",
+  "img": "assets/2026-12-08-9.webp",
+  "img_src": "https://media.creativeboom.com/52e273c1-cca8-437d-be2f-73c3bfad66af/conversions/e5293bf80047c740d8c5809924bb2f28feb5497b-medium.webp"
  },
  {
   "tag": "Micromobility",
@@ -109,7 +125,9 @@
   "ko": "인디언은 2027 파워플러스 투어링의 7인치 화면을 12.3인치 터치스크린으로 바꿨다. 뒤에는 삼성 엑시노스와 64GB가 있다. 계기는 다시 배치하는 레이아웃이고, 낮과 밤은 스스로 바뀐다. 내비게이션은 맵박스의 3D로, 경유지를 하나 이상 두고, 지도가 실시간으로 갱신되며, 교통과 날씨를 올릴 수 있다. 챌린저, 치프틴, 퍼슈트, 로드마스터가 새 파워플러스 112과 함께 이 화면을 받는다. 바이크는 이미 딜러에 있다.",
   "src": "RideApart",
   "url": "https://www.rideapart.com/news/817733/indian-2027-lineup-upgrades-and-features/",
-  "img_url": "https://cdn.motor1.com/images/mgl/VzbK3G/s1/indian-s-motorcycles-just-got-more-powerful-more-high-tech-and-even-more-american.jpg"
+  "img_url": "https://cdn.motor1.com/images/mgl/VzbK3G/s1/indian-s-motorcycles-just-got-more-powerful-more-high-tech-and-even-more-american.jpg",
+  "img": "assets/2026-12-08-10.jpg",
+  "img_src": "https://cdn.motor1.com/images/mgl/VzbK3G/s1/indian-s-motorcycles-just-got-more-powerful-more-high-tech-and-even-more-american.jpg"
  },
  {
   "tag": "Visual",
@@ -119,7 +137,9 @@
   "zh": "Creative Boom问设计师2027年会用哪套字，去年那些中性无衬线大多离开了。Söhne，一套现代Akzidenz，被点名最多。票聚在看得出手的字上：Arole、Plebeian，以及瓦伦西亚路牌画出的Calenza。ShieldFont为抵抗抓取而做。Season把无衬线和衬线混在一起。这是气氛，不是普查。",
   "ko": "크리에이티브 붐이 2027년에 실제로 쓸 활자를 물었고, 작년 목록의 중립 그로테스크는 대부분 빠졌다. 쇠네, 현대적 악치덴츠가 가장 많이 불렸다. 표는 손이 보이는 서체에 모였다. 아롤, 플레베이안, 발렌시아 도자기 명판에서 그린 칼렌차. 실드폰트는 스크래핑에 버티도록 만든 서체다. 시즌은 산세리프와 세리프를 섞고 사이에 믹스가 있다. 앳킨슨 하이퍼레저블 넥스트는 읽기 위해 이름이 나왔다. 센서스가 아니라 분위기다.",
   "src": "Creative Boom",
-  "url": "https://www.creativeboom.com/inspiration/top-50-fonts-in-2027/"
+  "url": "https://www.creativeboom.com/inspiration/top-50-fonts-in-2027/",
+  "img": "assets/2026-12-08-11.webp",
+  "img_src": "https://media.creativeboom.com/869aa6a1-2394-4a64-bedb-44fb521b939a/conversions/25b6e019510e51343163f2ac6d49445796bf02f8-medium.webp"
  },
  {
   "tag": "Interaction",
@@ -129,7 +149,9 @@
   "zh": "Purism的Librem 5 v2在一条边上放了三颗硬件切断开关，彼此独立。一颗切断蜂窝调制解调器。一颗切断Wi-Fi和蓝牙。一颗切断摄像头和麦克风，手机不必因此离线。软件权限问的是某一个应用。这颗开关一次回答所有应用。屏幕5.7英寸。4500毫安时的电池可以拿出来。有3.5毫米耳机孔。众筹价1599美元，2027年2月15日截止，交付目标是2028年4月或5月。",
   "ko": "퓨리즘의 리브럼 5 v2는 한 모서리에 하드웨어 킬 스위치 셋을 두고, 서로 의존하지 않는다. 하나는 셀룰러 모뎀, 하나는 와이파이와 블루투스, 하나는 카메라와 마이크를 자른다. 마이크를 잘라도 폰은 오프라인이 되지 않는다. 권한은 앱 하나에 묻고, 스위치는 모든 앱에 한 번에 답한다. 화면은 5.7인치, 4500mAh 배터리는 빠지며, 3.5mm 잭이 있다. 1599달러, 2027년 2월 15일 마감, 인도는 2028년 4월 또는 5월.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/07/purisms-linux-phone-has-a-removable-battery-and-three-ways-to-go-offline/"
+  "url": "https://www.yankodesign.com/2026/12/07/purisms-linux-phone-has-a-removable-battery-and-three-ways-to-go-offline/",
+  "img": "assets/2026-12-08-12.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/purisms-linux-phone-has-a-removable-battery-and-three-ways-to-go-offline/purism_l5v2_1.jpeg"
  },
  {
   "tag": "Motion",
@@ -140,7 +162,9 @@
   "ko": "아드만은 BBC 원에 크리스마스 아이덴트 셋을 만들었고, 이것은 모프가 1977년 토니 하트 옆에 앉은 지 50년이기도 하다. 월리스와 그로밋은 스트릭틀리로 간다. 숀 더 십의 비처는 앞머리까지 갖춘 채, 트레이터스인 원탁에 나타난다. 글래디에이터스도 같은 점토다. 그로밋은 스트릭틀리 컴 바킹을 넘긴다. 각 아이덴트는 약 40초이고, 더 조용한 한 시간짜리가 아이플레이어에 있다. 짧은 형식은 스티브 하딩 힐이 맡았다. 아이플레이어에서 재생된다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/news/aardmans-christmas-idents-are-the-highlight-of-the-bbcs-festive-schedule/",
-  "video": "https://www.bbc.co.uk/iplayer/episodes/m0034lgl/aardmans-very-bbc-christmas"
+  "video": "https://www.bbc.co.uk/iplayer/episodes/m0034lgl/aardmans-very-bbc-christmas",
+  "img": "assets/2026-12-08-13.webp",
+  "img_src": "https://media.creativeboom.com/61b137c9-8fba-473b-b441-83d6a0871f65/conversions/98fc7470b38c7458c7553adc5aa84aebfc97a3d6-medium.webp"
  },
  {
   "tag": "Visual",
@@ -150,7 +174,9 @@
   "zh": "Valerio Sommella给佳明做的CIAO表盘，把每个数字画成网格上的点，再把这些点随机推开一点。分钟变化时重画，或者你抬起手腕时重画。7:15看两次，那个5的弯可以不一样。固定的手写字体一旦有个折，就永远在那儿。他调过线的粗细、点的大小，以及一个点能挪多远。一双红色球鞋可以标步数。一颗歪的红心可以标心率。两个位置都可以空着。Connect IQ在12月7日把它列为免费下载。",
   "ko": "발레리오 소멜라의 가민용 차오 페이스는 각 숫자를 격자 위의 점으로 그린 뒤, 점을 무작위로 밀어 낸다. 다시 그리는 때는 분이 바뀔 때, 또는 손목을 들 때다. 7시 15분을 두 번 보면 5의 꺾임이 달라질 수 있다. 그는 선, 점, 점이 움직일 거리를 조절했다. 빨간 운동화가 걸음을, 비뚤어진 하트가 심박을 표시할 수 있고, 두 자리 모두 비울 수 있다. 커넥트 IQ는 12월 7일 무료로 올렸다.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/07/a-hidden-trick-makes-a-garmin-watch-face-look-hand-drawn/"
+  "url": "https://www.yankodesign.com/2026/12/07/a-hidden-trick-makes-a-garmin-watch-face-look-hand-drawn/",
+  "img": "assets/2026-12-08-14.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/a-hidden-trick-makes-a-garmin-watch-face-look-hand-drawn/ciao-01.jpg"
  },
  {
   "tag": "AI",
@@ -160,7 +186,9 @@
   "zh": "Creative Boom问创意总监2027年看起来怎样，答案碰到了一起。Lippincott的Brendán Murphy称之为人工智能的反面：手绘的、缝出来的、没打磨的，因为光滑的画面会变成默认，人注意到的是那条缝。Hutch & Co的Siena Hutchinson把人造的图形放在第一位，客户要的是读起来不像生成的东西。文章里没有人拿出一个新工具。说的是一张图在被选中之前必须做到什么。",
   "ko": "크리에이티브 붐이 디렉터에게 2027년을 물었고, 답이 만났다. 리핀코트의 브렌단 머피는 그것을 AI의 반대라고 부른다. 손으로 그린 것, 꿰맨 것, 다듬지 않은 것. 매끈한 그림이 기본이 되고, 사람이 알아채는 것은 솔기다. 허치 앤 코의 시에나 허친슨은 사람이 만든 그래픽을 첫째로 두고, 고객은 생성된 것으로 읽히지 않는 작업을 원한다. 글 안에서 새 도구의 이름은 없다.",
   "src": "Creative Boom",
-  "url": "https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/"
+  "url": "https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/",
+  "img": "assets/2026-12-08-15.webp",
+  "img_src": "https://media.creativeboom.com/dbeca182-286e-4f8d-aa87-36aef6beaaa7/conversions/e4c925830ea8252b3854ead40504c0d3da86e9e6-medium.webp"
  },
  {
   "tag": "Industrial",
@@ -170,7 +198,9 @@
   "zh": "Cadola的Hot Wheels Track Legends把1968年Spectraflame糖果色放到四只计时码表上：Night Drive紫、El Segundo蓝、Legendary红、Scorcher蓝。每色350只，250美元，42毫米钢壳，固定测速圈。走时是石英，计时复位有机械回弹。赛车号码在3点位子盘，画成圆形号码牌。表盘藏着紫外线图案，盒子里有手电。12月10日开售。",
   "ko": "카돌라의 핫휠 트랙 레전드는 1968년 스펙트라플레임 사탕색을 크로노그래프 넷에 올린다. 나이트 드라이브 퍼플, 엘 세군도 블루, 레전더리 레드, 스코처 블루. 색마다 350개, 250달러, 42mm 스틸 케이스와 고정 태키미터. 시각은 쿼츠이고, 크로노그래프는 기계식으로 돌아온다. 레이스 번호는 3시 서브다이얼에 라운델처럼 있다. 다이얼에 자외선 그림이 숨고, 상자에 손전등이 있다. 판매는 12월 10일.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/07/your-childhood-hot-wheels-just-became-a-250-chronograph/"
+  "url": "https://www.yankodesign.com/2026/12/07/your-childhood-hot-wheels-just-became-a-250-chronograph/",
+  "img": "assets/2026-12-08-16.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/663683/cadola_hot_wheels_1.jpg"
  },
  {
   "tag": "Interaction",
@@ -185,7 +215,9 @@
    "en": "Auto Guangzhou 2026",
    "zh": "2026广州车展",
    "ko": "2026 광저우 모터쇼"
-  }
+  },
+  "img": "assets/2026-12-08-17.jpg",
+  "img_src": "https://nfassetoss.southcn.com/__asset/a564aceb14/3de694c0a3.jpg?t=1796513325253"
  },
  {
   "tag": "Cockpit",
@@ -215,6 +247,8 @@
    "en": "Auto Guangzhou 2026",
    "zh": "2026广州车展",
    "ko": "2026 광저우 모터쇼"
-  }
+  },
+  "img": "assets/2026-12-08-19.jpg",
+  "img_src": "https://ifnews.com/images/topUrl5.jpg"
  }
 ]
