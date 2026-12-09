@@ -9,7 +9,9 @@
   "ko": "스포티파이 2026 래핑은 등고선 지도에서 시작한다. 흐르는 선은 함께 움직여야 지구가 된다. 로크업은 검은 바탕 위 이리데센트 그린, 블루, 핑크, 라일락이고, 그레인이 있다. 엘런 파이와 스티븐 코너웨이가 아이덴티티를 맡았고, 뷰코가 모션 시스템을 함께 만들었다. 앱 안에서는 코노어 맥글라플린이 이끄는 제품팀이 리브로 개인 스토리를 만들었고, 형태는 청취자의 오디오마다 다르게 움직인다. 같은 형태가 전화와 빌보드를 오간다.",
   "src": "The Brand Identity",
   "url": "https://the-brandidentity.com/project/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity",
-  "img_url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15595866.jpg"
+  "img_url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15595866.jpg",
+  "img": "assets/2026-12-09-1.jpg",
+  "img_src": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15595866.jpg"
  },
  {
   "tag": "Interaction",
@@ -21,7 +23,9 @@
   "ko": "제바스티안 크라우스는 파울 니프코의 1884년 주사 원반을 유리관 속 드럼 두 개로 접었다. 시는 한쪽, 분은 다른 쪽이다. 드럼마다 숫자가 두 자리이고 자리마다 LED가 하나라, 판 전체는 불빛 네 개다. 나선 구멍 다섯 개가 5곱하기 7 글자를 훑고, 드럼은 초당 약 40번 돈다. 구리 테이프를 두 번 두드리면 숫자가 나타난다. 마크-I는 ESP32-S3와 드론 모터를 쓰고 화면은 한 시간을 못 간다. 작업대 위의 마크-II는 반나절을 목표로 한다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/08/this-atompunk-watch-looks-like-it-fell-out-of-a-fallout-game/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/663844/atompunk_watch_1.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/663844/atompunk_watch_1.jpg",
+  "img": "assets/2026-12-09-2.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/663844/atompunk_watch_1.jpg"
  },
  {
   "tag": "Motion",
@@ -33,7 +37,9 @@
   "ko": "일로직의 빅토르 케르와 뤼카 나바로가 인터마르셰를 위해 언러브드 2를 만들었다. 로망스와 위즈를 거쳤다. 늑대는 작년에 이미 더 잘 먹는 법을 배웠으므로 이번 편은 그 식사를 반복할 수 없다. 브리프는 같았고, 한 줄이 더해졌다. 망치지 말 것. 캐릭터는 다시 비브케 라우어스다. 가족으로 꺾이는 CG 캐릭터 편이고, 스태시에서 재생된다. 속편의 일은 하나다. 사람들이 기억하는 그 캐릭터가, 아직 하지 않은 일을 해야 한다.",
   "src": "STASH",
   "url": "https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/",
-  "video": "https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/"
+  "video": "https://www.stashmedia.tv/culinary-charm-wolf-wizardry-illogics-sequel-to-intermarche-hit-is-another-classic/",
+  "img": "assets/2026-12-09-3.jpg",
+  "img_src": "http://www.stashmedia.tv/wp-content/uploads/Intermarche-Unloved-2-Christmas-ad-by-WIZZ-Illogic-_-STASH-MAGAZINE8.jpg"
  },
  {
   "tag": "AI",
@@ -54,7 +60,9 @@
   "zh": "皮克斯RenderMan 28是已经用XPU渲完《玩具总动员5》一整场的版本。镜头可在GPU工作站上打光，再送到CPU农场收尾。中断的帧从检查点接着算。采样扛得住上百万个发光体，一团点可以直接变成灯。体积的第一批像素来得更快，隔着烟调灯时有用。高斯泼溅经USD和Hydra渲染。风格化外观加上绘画式拖影、卡通，以及给泼溅上风格的办法。XPU在Windows 11和Linux。macOS仍走RIS。",
   "ko": "픽사 렌더맨 28은 토이 스토리 5 시퀀스 하나를 이미 XPU로 렌더했다. 샷은 GPU에서 라이팅하고 CPU 팜에서 마친다. 멈춘 프레임은 체크포인트에서 잇는다. 샘플러는 이미터 수백만 개를 받고, 점의 구름이 라이트가 된다. 볼륨의 첫 픽셀이 더 빨라, 연기 너머로 라이트를 고칠 때 차이가 난다. 가우시안 스플랫은 USD와 하이드라로 렌더된다. 스타일라이즈드 룩은 회화적 번짐과 툰을 더했다. XPU는 윈도우 11과 리눅스이고, 맥OS는 RIS다.",
   "src": "80 Level",
-  "url": "https://80.lv/articles/pixar-releases-renderman-28-brings-toy-story-5-rendering-to-more-vfx-pipelines"
+  "url": "https://80.lv/articles/pixar-releases-renderman-28-brings-toy-story-5-rendering-to-more-vfx-pipelines",
+  "img": "assets/2026-12-09-5.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51361/images/6b1866aa5ded2/contain_1200x630.jpg"
  },
  {
   "tag": "Motion",
@@ -66,7 +74,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/copenhagen-studio-a-for-ox-makes-storage-containers-cool/",
   "video": "https://www.stashmedia.tv/copenhagen-studio-a-for-ox-makes-storage-containers-cool/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Titan-Containers-Arctic-Store-Product-Film-by-A-for-OX-_-STASH-MAGAZINE8-640x360.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Titan-Containers-Arctic-Store-Product-Film-by-A-for-OX-_-STASH-MAGAZINE8-640x360.jpg",
+  "img": "assets/2026-12-09-6.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Titan-Containers-Arctic-Store-Product-Film-by-A-for-OX-_-STASH-MAGAZINE8-640x360.jpg"
  },
  {
   "tag": "Interaction",
@@ -76,7 +86,9 @@
   "zh": "Backbone的Neo PlayStation版夹住USB-C手机。两根摇杆同一高度、全尺寸，用TMR读位置。左摇杆下的PS键打开控制中心，不用点玻璃。背面两键在应用里指定。手机给手柄供电，第二个USB-C可充电。没有耳机孔。拿掉手机就是蓝牙手柄，约25小时。不能直接连PS5，画面靠远程游玩。99.99美元，不夹手机时宽七英寸出头。",
   "ko": "백본 네오 플레이스테이션 에디션은 USB-C 폰을 집는다. 스틱 둘은 같은 높이의 풀사이즈이고 TMR로 위치를 읽는다. 왼쪽 스틱 아래 PS 버튼이 컨트롤 센터를 연다. 뒤의 버튼 두 개는 앱에서 지정한다. 폰이 패드에 전원을 주고, 두 번째 USB-C로 충전한다. 헤드폰 잭은 없다. 폰을 빼면 약 25시간의 블루투스 패드다. PS5와 직접 붙지 않고, 그림은 리모트 플레이가 가져온다. 99.99달러, 너비는 7인치를 조금 넘는다.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/08/backbone-neo-takes-ps5-game-controls-off-the-touchscreen/"
+  "url": "https://www.yankodesign.com/2026/12/08/backbone-neo-takes-ps5-game-controls-off-the-touchscreen/",
+  "img": "assets/2026-12-09-7.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/backbone-neo-takes-ps5-game-controls-off-the-touchscreen/backbone-neo-playstation-edition-controller-01.jpg"
  },
  {
   "tag": "Visual",
@@ -87,7 +99,9 @@
   "ko": "딱정벌레 씨의 장례 그날에서 현오는 곤충 한 마리를 가운데 둔다. 빨간 머리 핀이 주위를 서고, 자연사 박물관 뒤에 그렸다. 표본 하나는 묻히기를 바랐다. 지지체는 장지다. 제소는 이틀에서 사흘, 그 뒤에야 아크릴과 먹이 붙는다. 종이가 안료를 먹으면 고칠 수 없고, 결은 오래된 텔레비전 같다. 인커밍 타이드는 소녀를 바짝 잘라 큰 눈이 거리를 없앤다. 물가까지의 길은 패널과 새와 부표뿐이고, 캡션은 없다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/inspiration/bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hyeon-os-tender-painted-worlds",
-  "img_url": "https://media.creativeboom.com/9aa62aa0-2229-4676-a03f-3f2d3e9bc8b8/conversions/1621bd79dd8d696f6d8b87ccf3b129643b18446e-medium.webp"
+  "img_url": "https://media.creativeboom.com/9aa62aa0-2229-4676-a03f-3f2d3e9bc8b8/conversions/1621bd79dd8d696f6d8b87ccf3b129643b18446e-medium.webp",
+  "img": "assets/2026-12-09-8.webp",
+  "img_src": "https://media.creativeboom.com/9aa62aa0-2229-4676-a03f-3f2d3e9bc8b8/conversions/1621bd79dd8d696f6d8b87ccf3b129643b18446e-medium.webp"
  },
  {
   "tag": "Realtime",
@@ -98,7 +112,9 @@
   "ko": "시드니의 잭 에머리는 언리얼 엔진으로 GTA 잭시티를 만들었고, 파이프라인에 오픈AI가 있다. 걸어 들어가는 포트폴리오다. 가상의 시드니를 운전한다. 나이키 빅토리 부스에서 찍은 사진은 바깥 빌보드에 올라간다. 가상의 맥도날드에서는 맥피클이 메뉴로 돌아온다. 협업한 사람들이 지나갈 때 말한다. 범죄 질주는 없다. 새 폰에서 버겁고, 한 번에 두 사람 정도다. 쓸모 있는 생각은 그 장소다. 케이스 스터디는 당신이 서 있을 수 있는 곳이다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/inspiration/jack-emery-has-turned-his-portfolio-into-a-playable-gta-inspired-city",
-  "img_url": "https://media.creativeboom.com/39ed1277-8734-4076-ad5e-d6fb91fb6295/conversions/e42594c70e3f3269cccdb183e67dd7eef6e053ec-medium.webp"
+  "img_url": "https://media.creativeboom.com/39ed1277-8734-4076-ad5e-d6fb91fb6295/conversions/e42594c70e3f3269cccdb183e67dd7eef6e053ec-medium.webp",
+  "img": "assets/2026-12-09-9.webp",
+  "img_src": "https://media.creativeboom.com/39ed1277-8734-4076-ad5e-d6fb91fb6295/conversions/e42594c70e3f3269cccdb183e67dd7eef6e053ec-medium.webp"
  },
  {
   "tag": "Interaction",
@@ -108,7 +124,9 @@
   "zh": "EHOMEWEI的TP-238PU是23.8英寸4K手绘屏，两种姿势。高底座把它支在键盘上。拿掉之后，短铰链把玻璃降到低角度，够在图纸上做记号。笔读8192级压力和倾斜。手指也能点，掌拒打算忽略手掌侧面。玻璃仍是亮面。竖屏只有装了他们的Windows或Mac软件才会跟着转。一根USB-C传视频，供电那根不传。Mini HDMI要65瓦适配器，再加一根USB线，否则笔迹回不去。日本已开预购。",
   "ko": "이홈웨이 TP-238PU는 23.8인치 4K 펜 모니터이고 자세가 둘이다. 높은 받침대는 키보드 위에 세우고, 빼면 짧은 힌지가 유리를 낮춘다. 펜은 압력 8192단계와 기울기를 읽는다. 손가락도 되고 팜 리젝션이 손바닥 옆을 무시한다. 유리는 광택이다. 세로는 전용 소프트웨어가 있을 때만 따라 돈다. USB-C 하나만 영상을 나르고, 미니 HDMI는 65W와 별도 USB가 있어야 스트로크가 돌아온다. 일본에서 예약 중이다.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/08/this-23-8-inch-4k-pen-monitor-lets-you-draw-without-reaching-up/"
+  "url": "https://www.yankodesign.com/2026/12/08/this-23-8-inch-4k-pen-monitor-lets-you-draw-without-reaching-up/",
+  "img": "assets/2026-12-09-10.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/this-23-8-inch-4k-pen-monitor-lets-you-draw-without-reaching-up/ehomewei-tp238pu-monitor-01.jpg"
  },
  {
   "tag": "Visual",
@@ -119,7 +137,9 @@
   "ko": "부시라 메타와의 리산 아스푸르는 말로 된 아랍어를 격자로 바꾼다. 흰 칸은 방언이 맞는 곳, 검은 칸은 맞지 않는 곳이다. 0.5센티미터 칸으로 짠 자수 일곱 점이 아랍 여러 나라의 녹음을 싣는다. 후세인 마리는 그 목소리들을 동에서 서로 가는 하나의 앰비언트로 접었다. 1970년에서 1990년 사이 리비아 우표 약 100장도 보관한다. 나라가 유통시킨 이미지다. 카이로의 아누트에서는 이집트 아랍어를 찍는다. 아이와 바아, 몸킨 보크라. 방언이 손에 쥐어진다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/inspiration/from-libyan-stamps-to-the-language-of-home-inside-the-archive-driven-graphic-design-of-bushra-mettawa",
-  "img_url": "https://media.creativeboom.com/2175a8c6-33de-4d5d-82ea-ff6139a2e752/conversions/4e6ee6fbaa9a8eda70078f89855bc3ff296d33bd-medium.webp"
+  "img_url": "https://media.creativeboom.com/2175a8c6-33de-4d5d-82ea-ff6139a2e752/conversions/4e6ee6fbaa9a8eda70078f89855bc3ff296d33bd-medium.webp",
+  "img": "assets/2026-12-09-11.webp",
+  "img_src": "https://media.creativeboom.com/2175a8c6-33de-4d5d-82ea-ff6139a2e752/conversions/4e6ee6fbaa9a8eda70078f89855bc3ff296d33bd-medium.webp"
  },
  {
   "tag": "Interaction",
@@ -130,7 +150,9 @@
   "ko": "유그린 파인더 프로는 충전되는 파인드 마이 태그이고, 전자잉크는 검정, 흰색, 빨강, 노랑이다. 앱에 사진이나 연락처 카드를 올린다. 버튼을 두 번 누르면 마지막 사진과 마지막 카드가 바뀐다. 전력은 그림이 바뀔 때만 쓴다. USB-C 한 번으로 최대 2년이라는 추정이다. IP68이고, 비프는 110데시벨로 적혀 있다. 안드로이드는 없다. 에어태그 분실 모드와 달리, 가방을 줍는 사람에게 호환 폰이 필요 없다. 번호가 이미 짐 위에 있다. 다른 사람도 읽는다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/08/lost-bag-ugreens-e-ink-tracker-shows-who-to-call-without-a-scan/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/lost-bag-ugreens-e-ink-tracker-shows-who-to-call-without-a-scan/finder-pro-0.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/lost-bag-ugreens-e-ink-tracker-shows-who-to-call-without-a-scan/finder-pro-0.jpg",
+  "img": "assets/2026-12-09-12.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/lost-bag-ugreens-e-ink-tracker-shows-who-to-call-without-a-scan/finder-pro-0.jpg"
  },
  {
   "tag": "Visual",
@@ -140,7 +162,9 @@
   "zh": "Fontwerk上Christoph Koeberlin的Pangea Mono守住同一套一个宽度，然后给出两套。展示版560单位，Text是600，阅读版更占地方，动作更收。小写i和大写J、Y在密的那套里出风头，在Text里放轻。w占满格子，l有空间不听话。收入的四分之一捐给雨林。机器不再要求这张格子。格子是选择。",
   "ko": "폰트베르크의 판게아 모노는 한 컷에 너비 하나를 지키다 두 벌을 낸다. 디스플레이는 560유닛, 텍스트는 600이라 읽기용 크기가 더 넓고 몸짓은 조용하다. 소문자 i와 대문자 J, Y는 촘촘한 컷에서 나서고 텍스트에서는 가라앉는다. w는 칸을 채우고 l은 말썽 피울 방이 있다. 수입의 4분의 1은 열대우림으로 간다. 기계는 더 이상 격자를 요구하지 않는다.",
   "src": "Fontwerk",
-  "url": "https://fontwerk.com/en/text/pangea-mono"
+  "url": "https://fontwerk.com/en/text/pangea-mono",
+  "img": "assets/2026-12-09-13.jpg",
+  "img_src": "https://fontwerk.com/media/pages/text/pangea-mono/4c43fc89fa-1795549825/fontwerk_pangea_mono_typeface_thumbnail.jpg"
  },
  {
   "tag": "Micromobility",
@@ -151,7 +175,9 @@
   "ko": "태국 모터 엑스포에서 혼다 WN7은 5인치 TFT의 유리를 패널에 접합해 눈부심을 줄인다. 모드는 스포츠, 스탠다드, 레인, 에콘이다. 레벨 500 E-클러치는 직사각형을 둥근 TFT와 혼다 로드싱크로 바꾼다. 내비게이션과 통화, 음악이 그 원으로 들어오고 USB-C가 차에 있다. 클러치 레버는 쓰지 않아도 되고, 시스템을 끄면 돌아온다. 하나는 햇볕에 평평하고, 하나는 원이라 보버가 보버로 남는다.",
   "src": "Motor Expo",
   "url": "https://www.motorexpo.co.th/en/news/5595",
-  "img_url": "https://www.motorexpo.co.th/data/content/1240_2026120403074983.jpg"
+  "img_url": "https://www.motorexpo.co.th/data/content/1240_2026120403074983.jpg",
+  "img": "assets/2026-12-09-14.jpg",
+  "img_src": "https://www.motorexpo.co.th/data/content/1240_2026120403074983.jpg"
  },
  {
   "tag": "Interaction",
@@ -161,7 +187,9 @@
   "zh": "CHIGEE的AIO-6 Max是6英寸车把屏，标称2300尼特，亮度跟着光线走。点火后无线CarPlay和Android Auto上来。控件打算戴手套按，外壳标称IP69K。要紧的支架锁进宝马原厂导航座。车上的Wonder Wheel仍然驱动这块屏，并能读到摩托车的实时数据。1080p、60帧、HDR的前后摄像头和胎压传感器另买。新玻璃不该再发明第二种滚动。",
   "ko": "치지 AIO-6 맥스는 6인치 바 화면이고 2300니트로 적혀 있으며, 밝기는 빛을 따라간다. 시동과 함께 무선 카플레이와 안드로이드 오토가 올라온다. 컨트롤은 장갑용이고, 케이스는 IP69K다. 중요한 마운트는 BMW 순정 내비게이션 크래들에 잠긴다. 바이크의 원더 휠이 여전히 화면을 운전하고, 실시간 텔레메트리가 따라온다. 1080p, 60프레임, HDR의 앞뒤 카메라와 타이어 공기압 센서는 별도다. 새 유리가 스크롤의 두 번째 방법을 만들 필요는 없다.",
   "src": "Superbike News",
-  "url": "https://superbike-news.co.uk/upgrade-your-ride-this-christmas-with-the-latest-smart-motorcycle-tech-from-chigee/"
+  "url": "https://superbike-news.co.uk/upgrade-your-ride-this-christmas-with-the-latest-smart-motorcycle-tech-from-chigee/",
+  "img": "assets/2026-12-09-15.jpg",
+  "img_src": "https://superbike-news.co.uk/wp-content/uploads/2025/04/Our-Purely-Subjective-Top-10-RoadsterNaked-Motorcycles-in-2025-01-696x392.jpg"
  },
  {
   "tag": "Industrial",
@@ -171,7 +199,9 @@
   "zh": "Analogue在12月9日重新接受DAC订单，90美元。它把Pocket、Super Nt或Mega Sg送到CRT。Pocket要底座，新固件才让Game Boy上显像管。转接器加上Game Gear、TurboGrafx和Lynx。线20美元：BNC、分量，或复合加S-Video。随便的HDMI主机不行，3D、Duo和Nt也不行。DAC一两天发货，线到1月初。黑色底座99美元。",
   "ko": "아날로그는 12월 9일 DAC를 다시 받는다. 90달러다. 포켓, 슈퍼 Nt, 메가 Sg를 CRT로 보낸다. 포켓에는 독이 필요하고, 새 펌웨어가 게임보이와 컬러, 어드밴스를 브라운관에 올린다. 어댑터는 게임기어, 터보그래픽스, 네오지오 포켓 컬러, 링스를 더한다. 케이블은 20달러다. 아무 HDMI나 아날로그 3D, 듀오, Nt는 안 된다. DAC는 하루나 이틀, 케이블은 1월 초, 검은 독은 99달러다.",
   "src": "The Verge",
-  "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video"
+  "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+  "img": "assets/2026-12-09-16.jpg",
+  "img_src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_wQH9PcoXd5.jpg?quality=90&strip=all&crop=0%2C12.420417023916%2C100%2C75.159165952168&w=1200"
  },
  {
   "tag": "Interaction",
@@ -202,7 +232,9 @@
   "zh": "领克900L在广州车展开预售。仪表和HUD留着，中间是一块30英寸6K屏，木质岛台上的快捷键还在。动作在驾驶员身后。第二排两张都是零重力座椅，都可以转180度。下面的滑轨是550毫米。这一排还带一块折叠屏、一张小桌板和一个冷暖箱。车长5280毫米，比900长40毫米，轴距3170毫米。品牌那个小代理Eva还在仪表台上。把座椅转过来，才是这间座舱的主意。玻璃是旗舰常见的尺寸。转动才改变这间房。",
   "ko": "링크앤코 900L은 광저우에서 사전 판매 중이다. 계기판과 HUD는 남고, 가운데는 30인치 6K다. 우드 아일랜드의 단축키는 그대로다. 2열 시트 둘 다 무중력이고, 550밀리미터 레일 위에서 180도 회전한다. 접이식 화면, 작은 테이블, 냉온장이 그 열에 있다. 길이는 5280밀리미터, 900보다 40밀리미터 길다. 에바는 대시에 남는다. 유리는 익숙한 크기다. 회전이 방을 바꾼다.",
   "src": "Autohome",
-  "url": "https://www.autohome.com.cn/news/202611/1318671.html"
+  "url": "https://www.autohome.com.cn/news/202611/1318671.html",
+  "img": "assets/2026-12-09-18.png",
+  "img_src": "https://z.autoimg.cn/zixun/www/img/opg_400_400.png"
  },
  {
   "tag": "Cockpit",
@@ -217,6 +249,8 @@
   "zh": "新款宝马7系内饰在广州车展首次出现，增加一面自己定画幅、自己定亮度的流媒体后视镜。周围是这个市场已经认识的全景iDrive：视线高度43英寸玻璃、3D抬头显示、17.9英寸中控、14.62英寸副驾屏。语音是宝马和阿里巴巴一起做的模型，另有50多项中国功能，并能接到鸿蒙。这面镜子不是又多一寸玻璃。它自己决定裁切，路还在动的时候不必去捏画面。",
   "ko": "새 BMW 7시리즈 실내는 광저우 모터쇼에서 처음 나왔고, 프레임과 밝기를 스스로 정하는 스트리밍 미러가 더해졌다. 주변은 이 시장이 아는 파노라마 iDrive다. 눈높이 43인치 유리, 3D 헤드업, 17.9인치 센터, 14.62인치 조수석. 음성은 BMW가 알리바바와 만든 모델이고, 중국용 기능이 50개가 넘으며 하모니OS에 닿는다. 거울은 유리 한 치가 더 생긴 것이 아니다. 크롭을 스스로 정해, 도로가 움직이는 동안 그림을 집지 않는다.",
   "src": "Autohome",
-  "url": "https://www.autohome.com.cn/news/202611/1318399.html"
+  "url": "https://www.autohome.com.cn/news/202611/1318399.html",
+  "img": "assets/2026-12-09-19.png",
+  "img_src": "https://z.autoimg.cn/zixun/www/img/opg_400_400.png"
  }
 ]
