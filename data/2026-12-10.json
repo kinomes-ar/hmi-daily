@@ -9,7 +9,9 @@
   "ko": "JKR의 뉴욕 필하모닉 마크는 두 줄의 굵은 압축 대문자다. NYP 디스플레이는 커머셜 타입이 1960년대 컬럼비아의 번스타인 시벨리우스 표지에서 다시 그렸다. 더 높고, 대비가 세며, 끝은 평평하고 속공간은 닫혀 화면용이다. 필름에서 New와 York이 갈라지며 커피잔, 보행 신호, 하프를 켜는 비둘기가 들어간다. 두다멜의 손은 Y에 닿는다. 흑백이 뼈대이고, 핫핑크, 노랑, 블루, 틸이 나머지를 맡는다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
-  "img_url": "https://media.creativeboom.com/df0ef554-c1e1-425f-a2cb-2fedc48df073/conversions/aa083e3ebacaa2b5b24e156dc97c9a245ea78e78-medium.webp"
+  "img_url": "https://media.creativeboom.com/df0ef554-c1e1-425f-a2cb-2fedc48df073/conversions/aa083e3ebacaa2b5b24e156dc97c9a245ea78e78-medium.webp",
+  "img": "assets/2026-12-10-1.webp",
+  "img_src": "https://media.creativeboom.com/df0ef554-c1e1-425f-a2cb-2fedc48df073/conversions/aa083e3ebacaa2b5b24e156dc97c9a245ea78e78-medium.webp"
  },
  {
   "tag": "Interaction",
@@ -21,7 +23,9 @@
   "ko": "멜렌시 미디어의 덱은 피그마, 블렌더, 프리미어, 클로드용 콘셉트 매크로 패드다. 스탠더드는 화면 키 15개, 한 변 24밀리, 피치 30밀리, 60널링 노브, 108밀리 상태 막대에 “블렌더 렌더 72%”가 뜬다. 라이트 바는 게이지처럼 차고, 손잡이에 만화 눈이 둘 있다. 몸체는 3.8도 쐐기다. 프로는 키 12개, 노브 하나 더, USB-C 세 개, 모드 스트립은 3D, 디자인, 비디오, 코드, 오디오. 색은 여섯, 하나가 버터 옐로다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/09/the-melency-deck-is-a-designers-stream-deck-built-for-figma-blender-claude-and-creative-cloud/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/draft-melency/melency_deck_1.jpeg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/draft-melency/melency_deck_1.jpeg",
+  "img": "assets/2026-12-10-2.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/draft-melency/melency_deck_1.jpeg"
  },
  {
   "tag": "Motion",
@@ -34,7 +38,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/",
   "video": "https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Sarofsky-Joao-Vaz-Oliveira-Pitch-Netflix-The-Altruists-Opening-Titles-_-STASH-MAGAZINE9-640x360.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Sarofsky-Joao-Vaz-Oliveira-Pitch-Netflix-The-Altruists-Opening-Titles-_-STASH-MAGAZINE9-640x360.jpg",
+  "img": "assets/2026-12-10-3.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Sarofsky-Joao-Vaz-Oliveira-Pitch-Netflix-The-Altruists-Opening-Titles-_-STASH-MAGAZINE9-640x360.jpg"
  },
  {
   "tag": "AI",
@@ -45,7 +51,9 @@
   "ko": "캔바의 코라가 4월 어시스턴트를 대체한다. 에이전트 하나가 프레젠테이션, 문서, 시트, 웹, 게시물, 영상을 가로지르고 글자와 색을 맞춘다. 타이핑 중 템플릿이 뜨고, 코라가 쓰면 제작자에게 돈이 간다. 여러 단계를 따르고 자리를 비워도 이어 간다. 돌아온 것은 분리된 오브젝트라 색과 서체는 편집기에서 고칠 수 있다. 미국, 캐나다, 영국, 호주, 뉴질랜드의 무료·유료에 풀린다. 운영 비용은 4월 어시스턴트의 10분의 1 미만이다.",
   "src": "The Verge",
   "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-  "img_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+  "img_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+  "img": "assets/2026-12-10-4.png",
+  "img_src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
  },
  {
   "tag": "Interaction",
@@ -56,7 +64,9 @@
   "ko": "알파 또는 알파 스킵어헤드의 엑스박스 인사이더에게 윈도우 11 다이내믹 백그라운드 앱이 온다. 아래는 정지 이미지다. 위의 오브젝트는 경로를 따라가거나 크기만 바뀐다. 그림은 기울이고, 구부리고, 왜곡하고, 타일로 깐다. 스프라이트 시트는 한 장에서 프레임을 재생하고, 알파 마스크는 흑백 그림을 패턴으로 쓴다. 파일은 네트워크로 가지 않고 USB로 시리즈 S나 X에 옮긴다. 작은 모션 도구이고, 마지막 단계는 포트에 꽂는 일이다.",
   "src": "The Verge",
   "url": "https://www.theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows",
-  "img_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1.-Dynamic-backgrounds-editor-0b78724e21f04a86abe8_a1effe.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+  "img_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1.-Dynamic-backgrounds-editor-0b78724e21f04a86abe8_a1effe.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+  "img": "assets/2026-12-10-5.png",
+  "img_src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1.-Dynamic-backgrounds-editor-0b78724e21f04a86abe8_a1effe.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
  },
  {
   "tag": "Realtime",
@@ -68,7 +78,9 @@
   "ko": "이바일로 이바노프는 메타휴먼 베이스로 2024년 안젤리나 졸리 초상을 약 3주 만에 다시 만들었다. 머리는 가이드에서 XGen 클럼프 하나로 시작한다. 이후는 rand(0,1,$id) < 0.3 ? .6 : 0이라 ID의 30퍼센트가 벗어난다. 피부 디스플레이스는 더 부드러워 하이라이트를 세게 둬도 젖어 보이지 않는다. 리그에 근육이 없어 포즈를 얼려 스태틱 메시로 두고 언리얼에서 주름을 조각했다. 벗어난 클럼프가 실시간 그룸이 가져갈 부분이다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/recreating-angelina-jolie-in-3d-with-metahuman-unreal-engine",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51373/images/6b195b5fb7cc7/contain_1200x630.jpeg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51373/images/6b195b5fb7cc7/contain_1200x630.jpeg",
+  "img": "assets/2026-12-10-6.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51373/images/6b195b5fb7cc7/contain_1200x630.jpeg"
  },
  {
   "tag": "AI",
@@ -88,7 +100,9 @@
   "zh": "Africa Creative为巴西卡夫亨氏做的Heinz Trim，是按拱心石剪的发型。嘴和下巴留空，酱没有地方可挂。胡子和鬓角画出标志。画面是一墙镶框肖像，礼帽到花衬衫，中间一块小亨氏牌。理发师Ariel拍了步骤。圣保罗一家店周末免费剪，再给Heinz Zero券。起因是Lucas Guedez的视频：乱胡子和汉堡。标志离开瓶子，坐到脸上。",
   "ko": "아프리카 크리에이티브가 브라질 크래프트 하인즈를 위해 만든 하인즈 트림은 키스톤 모양의 이발이다. 입과 턱은 비워 소스가 앉을 곳이 없다. 콧수염과 구레나룻이 로고를 그린다. 액자 초상 벽, 실크해트에서 무늬 셔츠까지, 가운데 작은 명판. 이발사 아리엘이 단계를 찍었다. 상파울루 가게가 주말 무료로 자르고 하인즈 제로 쿠폰을 줬다. 시작은 루카스 게데스의 영상, 지저분한 수염과 버거. 로고가 병을 떠나 얼굴에 앉는다.",
   "src": "Creative Boom",
-  "url": "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo/"
+  "url": "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo/",
+  "img": "assets/2026-12-10-8.webp",
+  "img_src": "https://media.creativeboom.com/aae25a0b-ce26-4a87-a002-69c89606eee6/conversions/eac84ce1288673c8a8684fd9f23cf8b4bdadafba-medium.webp"
  },
  {
   "tag": "Interaction",
@@ -99,7 +113,9 @@
   "ko": "설폰의 탁상시계는 13번째 버전이다. 픽셀 일꾼 버디가 1.8인치, 160×128 화면 위에 있고, 프레임은 납땜한 황동, 안은 ESP32-C3, 옆은 터치 패드다. 매분 그는 옛 숫자가 안 쓰는 획을 내리고 상자에서 새 획을 가져와 놓는다. 19:59 다음 분은 러시아워다. 3 위에 앉거나, 연을 날리거나, 설정한 도시에 비가 오면 우산 아래 기다린다. 날씨는 실제 데이터라 우산이 숫자 없는 예보다. 시각은 평범한 디지털. 갈아 끼우는 일이 그림이다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/09/a-tiny-worker-quietly-rebuilds-the-digits-every-minute/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/a-tiny-worker-quietly-rebuilds-the-digits-every-minute/sulphon-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/a-tiny-worker-quietly-rebuilds-the-digits-every-minute/sulphon-01.jpg",
+  "img": "assets/2026-12-10-9.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/a-tiny-worker-quietly-rebuilds-the-digits-every-minute/sulphon-01.jpg"
  },
  {
   "tag": "Realtime",
@@ -110,7 +126,9 @@
   "ko": "마티스 루드자니의 호랑이는 에란 알보헤르의 평면 캐릭터에서 시작해 마야로 조각했고, 원화가 보여 주지 않은 옆면도 포함한다. 리토포 뒤 서브스턴스가 노멀 맵에 붓질을 넣는다. 가짜 평면이 빛을 한 번에 고르게 받아 몸이 유약을 올린 도자기처럼 읽힌다. 머리 주변의 추상 형태가 평면 채색과 시차를 만든다. 최종 프레임은 아놀드이고, 색은 바쁜 셰이더가 아니라 라이트에 있다. 그림인 척하는 3D 모델이고, 장치는 노멀에 있지 툰 외곽선에 있지 않다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/check-out-this-beautiful-stylized-3d-tiger-that-looks-2d",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51377/images/6b1956e65bff7/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51377/images/6b1956e65bff7/contain_1200x630.jpg",
+  "img": "assets/2026-12-10-10.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51377/images/6b1956e65bff7/contain_1200x630.jpg"
  },
  {
   "tag": "Visual",
@@ -121,7 +139,9 @@
   "ko": "바르셀로나의 리셋 레돈은 《세브런스》의 마크 스카우트, 《샤이닝》의 잭, 백룸의 파이어릿 클라크를 자미로콰이 《버추얼 인새니티》 형광 복도에 넣는다. 이전엔 단단한 사각형, 그다음 상자. 이번 복도는 끝나 보이지 않고, 사람은 여전히 걸린 듯하다. 포토샵에서 참고 더미를 프랑켄슈타인이라 부른 뒤 설 때까지 되돌린다. 다른 GIF는 비비안 마이어의 기수에서 말을 팔미체와 불스아이로 바꾼다. 방은 바뀐다. 사람은 아니다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/news/what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-lisett-ledons-illustrations-might-have-some-answers/",
-  "img_url": "https://media.creativeboom.com/8ad5a7d4-c353-4264-9131-0a096cc7f235/conversions/8a45b59ded6a7233e21c92a02b0d8678252f7fbf-medium.webp"
+  "img_url": "https://media.creativeboom.com/8ad5a7d4-c353-4264-9131-0a096cc7f235/conversions/8a45b59ded6a7233e21c92a02b0d8678252f7fbf-medium.webp",
+  "img": "assets/2026-12-10-11.webp",
+  "img_src": "https://media.creativeboom.com/8ad5a7d4-c353-4264-9131-0a096cc7f235/conversions/8a45b59ded6a7233e21c92a02b0d8678252f7fbf-medium.webp"
  },
  {
   "tag": "Interaction",
@@ -132,7 +152,9 @@
   "ko": "피오 DM11은 둥근 알루미늄 휴대 CD 플레이어다. 발을 빼면 1인치 미만. 유리 뚜껑을 닫아도 라벨이 이쪽을 본다. 테두리 버튼이 1번 트랙을 건너뛴다. 아래 스위치는 버퍼를 잡아 흔들려도 음악이 덜 끊긴다. 블루투스, 3.5, 4.4 밸런스가 광·동축과 한 몸이다. FAT32 USB-C에 트랙을 WAV로 복사한다. 유선은 약 4시간, 셀은 문으로 빠진다. 예약 139.99달러, 블랙·블루·오렌지, 12월 16일쯤 출고.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/09/fiios-round-portable-cd-player-puts-the-spinning-disc-back-on-display/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/fiios-round-portable-cd-player-puts-the-spinning-disc-back-on-display/fiio-dm11-portable-cd-player-05.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/fiios-round-portable-cd-player-puts-the-spinning-disc-back-on-display/fiio-dm11-portable-cd-player-05.jpg",
+  "img": "assets/2026-12-10-12.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/fiios-round-portable-cd-player-puts-the-spinning-disc-back-on-display/fiio-dm11-portable-cd-player-05.jpg"
  },
  {
   "tag": "Visual",
@@ -142,7 +164,9 @@
   "zh": "Luke Stephenson拍下Basic Needs的整架货，这家伦敦批发商给报亭供口袋小商品。他抽出50件，拆开，按广告片的光来拍。针只剩针眼。创可贴在膝盖上。图钉在鞋底。橡皮筋套在他买的沃克斯豪尔Corsa挡杆上，因为街上有车把橡皮筋堆在那里。100毫米微距，连续光和日光，借来的佳能R5 II让他看着屏幕挪灯。东西仍普通。裁切让梳子像器物。",
   "ko": "루크 스티븐슨은 신문 가판대에 주머니 물건을 대는 런던 도매상 베이직 니즈의 진열대를 찍고, 50개를 꺼내 캠페인처럼 비췄다. 바늘은 바늘귀만. 반창고는 무릎 위. 압정은 운동화 밑창. 고무줄은 그가 산 복스홀 코르사 기어 스틱에 감긴다. 거리의 차가 거기에 둥지를 틀어 둔다. 100밀리 매크로, 지속광과 주광, 빌린 캐논 R5 II로 보며 빛을 옮겼다. 물건은 평범하다. 크롭이 빗을 기물로 만든다.",
   "src": "It's Nice That",
-  "url": "https://www.itsnicethat.com/articles/luke-stephenson-basic-needs-photography-project-091226"
+  "url": "https://www.itsnicethat.com/articles/luke-stephenson-basic-needs-photography-project-091226",
+  "img": "assets/2026-12-10-13.jpg",
+  "img_src": "https://m.itsnicethat.com/original_images/luke-stephenson-photography-itsnicethat-3_g8NjouX.jpg?class=w1440"
  },
  {
   "tag": "Industrial",
@@ -154,7 +178,9 @@
   "ko": "다니엘 아샴의 라이카 Q3 43 모노크롬은 작동하는 카메라고, 마감은 그가 묻어 둔 M3 같다. 바디는 옅은 시멘트 회색에 거칠고, 커버는 같은 주물로 읽힌다. 센서에 컬러 필터가 없어 로는 색으로 못 돌아온다. 프레임은 43밀리 f/2 APO-주미크론, 버튼이 크롭을 150밀리 상당까지 민다. 셔터 다이얼의 A 자리에 그의 기호가 있다. 999대, 9900달러. 같은 렌즈와 센서의 무광 블랙은 8500달러. 누르기 전에 그림자 가장자리를 찾게 된다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/09/daniel-arshams-leica-refuses-to-shoot-in-color/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/daniel-arshams-leica-refuses-to-shoot-in-color/monochrom-03.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/daniel-arshams-leica-refuses-to-shoot-in-color/monochrom-03.jpg",
+  "img": "assets/2026-12-10-14.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/daniel-arshams-leica-refuses-to-shoot-in-color/monochrom-03.jpg"
  },
  {
   "tag": "Motion",
@@ -166,7 +192,9 @@
   "src": "Motionographer",
   "url": "https://motionographer.com/quickie/nexus-studios-arsenal-state-of-mind/",
   "video": "https://motionographer.com/quickie/nexus-studios-arsenal-state-of-mind/",
-  "img_url": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/nexus-studios-arsenal-state-of-mind-1.jpg?fit=1200%2C675&quality=89&ssl=1"
+  "img_url": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/nexus-studios-arsenal-state-of-mind-1.jpg?fit=1200%2C675&quality=89&ssl=1",
+  "img": "assets/2026-12-10-15.jpg",
+  "img_src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/nexus-studios-arsenal-state-of-mind-1.jpg?fit=1200%2C675&quality=89&ssl=1"
  },
  {
   "tag": "Micromobility",
@@ -177,39 +205,59 @@
   "ko": "TVS가 새 최상위 아이큐브 ST에 안드로이드 오토를 올린다. 화면은 8인치. 구글 지도는 교통과 도착 시 남은 충전을 보여주고, 길의 충전소를 가리킨다. 제미나이가 음성을 맡는다. 음악과 메시지 답장은 같은 유리 위. 웹, 게임, 영상은 멈춰 있을 때만 돈다. 팩은 5.3킬로와트시, 주장 IDC 212킬로미터, USB-C와 앞 수납. 카르나타카 가격은 18만 9544루피. 바뀐 것은 화면이다. 움직이는 동안 영상은 안 나온다.",
   "src": "DriveSpark",
   "url": "https://www.drivespark.com/two-wheelers/2026/tvs-iqube-st-with-android-auto-launched-at-rs-1-89-lakh-088643.html",
-  "img_url": "https://images.drivespark.com/img/2026/12/tvs-iqub-st-android-auto-cover-89941796573425.jpg"
+  "img_url": "https://images.drivespark.com/img/2026/12/tvs-iqub-st-android-auto-cover-89941796573425.jpg",
+  "img": "assets/2026-12-10-16.jpg",
+  "img_src": "https://images.drivespark.com/img/2026/12/tvs-iqub-st-android-auto-cover-89941796573425.jpg"
  },
  {
   "tag": "Interaction",
-  "show": {"en": "Auto Guangzhou 2026", "zh": "2026广州车展", "ko": "2026 광저우 모터쇼"},
+  "show": {
+   "en": "Auto Guangzhou 2026",
+   "zh": "2026广州车展",
+   "ko": "2026 광저우 모터쇼"
+  },
   "t": "Auto Guangzhou: the model draws the risk",
   "blurb": "People and lanes land on the 3D car and the HUD, and the cabin dims before a tunnel",
   "en": "The ceiling screen on the Mercedes VLE was the earlier hardware note. At Guangzhou the picture moves. The interface runs at 60 frames a second. A wake can land in 0.25 seconds, a car command in 0.8. You can speak a control already on the glass. Doubao sits underneath. People, cars, and lane lines are drawn on the 3D model and the HUD, not as plain icons. Before a tunnel, brightness and the music change on their own. A risk arrives as a voice, a buzz in the wheel, and a line about the cause.",
   "zh": "奔驰VLE头顶那块屏幕是早先的硬件记录。广州车展上，中国团队给的是会动的图。界面每秒60帧。唤醒可到0.25秒，车控可到0.8秒。玻璃上已有的控件可以直接说。底下是豆包。行人、车、两轮和车道线画在三维车模和HUD上，不是简单图标。车位到车位的路径画在导航上。进隧道或窄路会车前，亮度、空调和音乐自己变。风险来时是语音、方向盘一震，再加一句原因。",
   "ko": "메르세데스 VLE 천장 화면은 앞선 하드웨어 기록이었다. 광저우에서 중국 팀이 보여 주는 것은 움직이는 그림이다. 초당 60프레임. 깨움 0.25초, 차량 명령 0.8초. 유리 위 컨트롤은 말로 누른다. 아래는 더우바. 사람, 차, 이륜, 차선이 3D 모델과 HUD에 그려지고 단순 아이콘이 아니다. 주차면 사이 경로가 내비게이션에 그려진다. 터널이나 좁은 교행 전에 밝기, 공조, 음악이 스스로 바뀐다. 위험은 음성, 휠의 진동, 원인을 말하는 한 줄로 온다.",
   "src": "BitAuto",
-  "url": "https://www.bitauto.com/article/1003115173009/"
+  "url": "https://www.bitauto.com/article/1003115173009/",
+  "img": "assets/2026-12-10-17.webp",
+  "img_src": "https://global-img.bitauto.com/usercenter/yhzx/20261204/652/w530_yichecar_639106765218238.png.webp"
  },
  {
   "tag": "Cockpit",
-  "show": {"en": "Auto Guangzhou 2026", "zh": "2026广州车展", "ko": "2026 광저우 모터쇼"},
+  "show": {
+   "en": "Auto Guangzhou 2026",
+   "zh": "2026广州车展",
+   "ko": "2026 광저우 모터쇼"
+  },
   "t": "Auto Guangzhou: nine panes in the roof",
   "blurb": "The Q9 roof splits into nine dimmable zones, and the top trim ties their colour to the light",
   "en": "The Audi Q9 note from 1 December was the headrest that carries navigation on its own. At Guangzhou the glass overhead is the other control. The panoramic roof splits into nine zones, and each one dims by itself. On the top trim those zones can take colour from the ambient light. Every version has electric doors: one press, and more than one way to call them. The shifter sits on the column. The screens were the earlier picture. This one is the roof, broken into pieces you can turn down.",
   "zh": "12月1日那则奥迪Q9，讲的是头枕单独播导航。广州车展上，头顶的玻璃是另一套控制。全景天窗分成九块，每一块自己调暗。顶配上，这些区块的颜色可以跟氛围灯走。电动门全系都有：一下按键，叫开门的方式不止一种。换挡在转向柱上。六座或七座。屏幕是早先那张图。这一次是车顶，拆成你可以调暗的几块。",
   "ko": "12월 1일 아우디 Q9 기록은 헤드레스트가 내비게이션만 따로 내던 이야기였다. 광저우에서 다른 조작은 머리 위 유리다. 파노라마 루프는 아홉 구역, 각 구역이 스스로 어두워진다. 최상위는 그 색을 앰비언트에서 가져올 수 있다. 전 트림 전동 도어, 한 번 누르고 부르는 법은 하나 이상. 시프터는 컬럼. 화면은 앞의 그림이었다. 이번 것은 낮출 수 있는 조각으로 나뉜 지붕이다.",
   "src": "Autoreport",
-  "url": "https://www.autoreport.cn/xinchexiaoxi/20261128/07114986663.html"
+  "url": "https://www.autoreport.cn/xinchexiaoxi/20261128/07114986663.html",
+  "img": "assets/2026-12-10-18.webp",
+  "img_src": "https://img5.bitautoimg.com/usercenter/news/2026/11/27/w800_m0_yichecar_8cbd7b21-fac5-43fa-8d5e-01dcf54e7223.jpg.webp"
  },
  {
   "tag": "Cockpit",
-  "show": {"en": "Auto Guangzhou 2026", "zh": "2026广州车展", "ko": "2026 광저우 모터쇼"},
+  "show": {
+   "en": "Auto Guangzhou 2026",
+   "zh": "2026广州车展",
+   "ko": "2026 광저우 모터쇼"
+  },
   "t": "Auto Guangzhou: one key, seats turn",
   "blurb": "The N70 front seats rotate back, the island slides, and one key makes them face each other",
   "en": "On the Xiaomi stand at Guangzhou, the Pengcheng N70's front seats rotate to the rear and the centre island slides back. One key switches the cabin to face-to-face. The floor is flat for 2.58 metres, on five long rails, so the second row can run to the end of them. The ordinary boot is 1,203 litres. The control worth keeping is that single key: the chairs turn, the island comes with them, and the driving position is no longer the point of the room.",
   "zh": "广州车展小米展台上，澎程N70的前排座椅可以向后转，中岛跟着后滑。一个键把座舱切成对坐。脚下是2.58米纯平地板，五根长滑轨，二排可以移到这趟滑轨的最后。后备厢常规状态1203升。展车是这台可变的五座。值得留下的控制就是那一个键：椅子转过来，桌子跟着来，驾驶位置不再是这间屋子的中心。",
   "ko": "광저우 샤오미 부스에서 펑청 N70의 앞좌석은 뒤로 돌고, 센터 아일랜드는 뒤로 미끄러진다. 키 하나가 실내를 마주 보기로 바꾼다. 그 아래 바닥은 2.58미터 순평이고, 긴 레일이 다섯이라 2열을 그 끝으로 보낼 수 있다. 트렁크의 기본 상태는 1203리터. 전시차는 가변 5인승이다. 남길 조작은 그 키 하나다. 의자가 돌고, 테이블이 따라오고, 운전 자리는 더 이상 이 방의 중심이 아니다.",
   "src": "Leiphone",
-  "url": "https://www.leiphone.com/category/industrynews/DGjJ7zcxRoG5AOf1.html"
+  "url": "https://www.leiphone.com/category/industrynews/DGjJ7zcxRoG5AOf1.html",
+  "img": "assets/2026-12-10-19.png",
+  "img_src": "https://static.leiphone.com/uploads/new/images/20261204/6b12277d73cff.png?imageMogr2/quality/90"
  }
 ]
