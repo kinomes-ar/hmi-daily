@@ -1,0 +1,797 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ADUX Daily</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Serif+Display:wdth,wght@62.5..100,400..700&display=swap">
+</head><body><style>
+:root{
+  --ground:#E3E2DD; --paper:#E3E2DD; --ink:#111110; --muted:#6A6862;
+  --rule:#111110; --hair:#111110; --red:#E5342A; --onred:#FFFFFF;
+  --footer:#151513; --footer-ink:#E3E2DD; --shade:#D7D6D0;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ground:#111110; --paper:#111110; --ink:#EDEBE4; --muted:#918D83;
+    --rule:#EDEBE4; --hair:#EDEBE4; --red:#FF4A3D; --onred:#141412;
+    --footer:#080807; --footer-ink:#EDEBE4; --shade:#1E1D1A;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#111110; --paper:#111110; --ink:#EDEBE4; --muted:#918D83;
+  --rule:#EDEBE4; --hair:#EDEBE4; --red:#FF4A3D; --onred:#141412;
+  --footer:#080807; --footer-ink:#EDEBE4; --shade:#1E1D1A;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--ground); color:var(--ink);
+  font-family:"Helvetica Neue",Helvetica,-apple-system,BlinkMacSystemFont,Arial,"PingFang SC","Hiragino Sans GB","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:15px; line-height:1.55; -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%; display:block}
+.sheet{max-width:1180px; margin:0 auto}
+.shell{max-width:1180px; margin:0 auto; padding:0 34px}
+@media (max-width:700px){ .shell{padding:0 20px} }
+
+.top{
+  display:flex; align-items:center; justify-content:space-between; gap:14px;
+  padding:22px 0 6px; flex-wrap:wrap;
+  font-size:10px; font-weight:700; letter-spacing:.16em; text-transform:uppercase;
+}
+@media (max-width:700px){
+  .top{gap:12px; padding:18px 0 4px}
+}
+.top .wordmark{font-family:"Archivo Black",Impact,sans-serif; font-size:15px; letter-spacing:.02em}
+.masthead{padding:46px 0 36px; text-align:center; border-bottom:1px solid var(--ink)}
+.masthead h1{
+  font-family:"Archivo Black",Impact,sans-serif; margin:0;
+  font-size:clamp(36px,7.6vw,78px); line-height:.9; letter-spacing:-.035em;
+  text-transform:uppercase; text-wrap:balance;
+}
+.masthead .kicker{
+  margin-top:9px; font-size:9.5px; font-weight:600; letter-spacing:.18em;
+  text-transform:uppercase; color:var(--muted);
+}
+@media (max-width:700px){ .masthead{padding:30px 0 22px} }
+
+/* ---- category filter ---- */
+.fwrap{border-bottom:1px solid var(--ink); display:none}
+@media (max-width:700px){ .fwrap{display:block} }
+.filters{
+  display:flex; gap:22px; justify-content:center; align-items:center; flex-wrap:wrap;
+  padding:14px 0;
+}
+.filters button{
+  appearance:none; cursor:pointer; background:transparent; border:0; border-radius:999px;
+  color:var(--ink); font:inherit; font-size:10px; font-weight:600;
+  letter-spacing:.13em; text-transform:uppercase; padding:0; white-space:nowrap;
+  transition:color .12s;
+}
+.filters button:hover{color:var(--red)}
+.filters button[aria-pressed="true"]{
+  background:var(--ink); color:var(--ground);
+  padding:7px 14px; font-weight:700;
+}
+.filters button[data-f]:not([data-f=""])[aria-pressed="true"]{
+  background:var(--cat); color:#fff;
+}
+@media (max-width:700px){
+  .filters{flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start;
+           -webkit-overflow-scrolling:touch; padding:12px 20px; gap:20px;
+           margin-left:-20px; margin-right:-20px;
+           scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+}
+
+/* ---- filtered view: one uniform grid ---- */
+html[data-filter="micromobility"] article:not([data-tag="micromobility"]){display:none}
+html[data-filter="cockpit"] article:not([data-tag="cockpit"]){display:none}
+html[data-filter="interaction"] article:not([data-tag="interaction"]){display:none}
+html[data-filter="ai"] article:not([data-tag="ai"]){display:none}
+html[data-filter="design"] article:not([data-tag="design"]){display:none}
+html[data-filter="visual"] article:not([data-tag="visual"]){display:none}
+html[data-filter="industrial"] article:not([data-tag="industrial"]){display:none}
+html[data-filter="motion"] article:not([data-tag="motion"]){display:none}
+html[data-filter="realtime"] article:not([data-tag="realtime"]){display:none}
+html[data-filter] .band,html[data-filter] .col,html[data-filter] .duo,html[data-filter] .rest{display:contents}
+html[data-filter] .day{padding-top:26px; display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:34px 28px}
+html[data-filter] .day article{border:0; padding:0}
+html[data-filter] .ph{aspect-ratio:3/2}
+html[data-filter] .hl{font-size:19px; line-height:1.18}
+html[data-filter] .tx{font-size:12.5px}
+html[data-filter] .col.side ~ *{text-align:left}
+html[data-filter] .tagrow{margin-left:0; margin-right:0; justify-content:flex-start}
+html[data-filter] article{text-align:left}
+
+/* ---- date band ---- */
+.day{padding:6px 0 12px}
+.day + .day{padding-top:34px}
+.day + .day{border-top:2px solid var(--ink)}
+.dayhead{display:flex; align-items:baseline; gap:14px; margin-bottom:24px}
+.dayhead h2{
+  font-family:"Archivo Black",Impact,sans-serif; margin:0;
+  font-size:clamp(17px,2.1vw,22px); letter-spacing:-.01em;
+  font-variant-numeric:tabular-nums; text-transform:uppercase;
+}
+.dayhead .rule{flex:1; height:1px; background:var(--hair)}
+.dayhead .meta{
+  font-size:9.5px; font-weight:700; letter-spacing:.15em; text-transform:uppercase;
+  color:var(--muted); white-space:nowrap;
+}
+
+/* ---- newspaper grid: lead | middle | narrow rail ---- */
+.band{
+  display:grid; grid-template-columns:1.62fr 1fr .78fr; gap:0;
+}
+.col{padding:22px 26px 30px; border-left:1px solid var(--hair); min-width:0}
+.col:first-child{padding-left:0; border-left:0}
+.col:last-child{padding-right:0}
+.col.mid,.col.side{display:grid; gap:24px; align-content:start}
+.col.mid > article + article{border-top:1px solid var(--hair); padding-top:24px}
+.col.side{text-align:center}
+.col.side .tagrow{margin-left:auto; margin-right:auto; display:flex; justify-content:center}
+.col.side .tx{margin-left:auto; margin-right:auto}
+.col.side > article + article{border-top:1px solid var(--hair); padding-top:24px}
+.duo{
+  display:grid; grid-template-columns:1fr 1.25fr; gap:0;
+  border-top:1px solid var(--hair); margin-top:28px;
+}
+.duo > article{padding:22px 0 0}
+.duo > article + article{border-left:1px solid var(--hair); padding-left:24px; margin-left:24px}
+.a-duo .hl{font-size:19px; line-height:1.18}
+.a-duotx .hl{font-size:clamp(21px,2.2vw,27px); line-height:1.12}
+.ph-duo{aspect-ratio:4/3}
+
+/* ---- lower well: ragged newsprint columns ---- */
+.rest{
+  columns:4; column-gap:28px; column-rule:1px solid var(--hair);
+  border-top:1px solid var(--ink); padding-top:22px; margin-top:6px;
+}
+.rest > article{break-inside:avoid; padding:0 0 26px; margin-bottom:2px;
+  border-bottom:1px solid var(--hair)}
+.rest .ph{aspect-ratio:auto}
+.rest .ph.fb{aspect-ratio:4/5}
+.a-foot .hl{font-size:17px; line-height:1.2}
+@media (max-width:980px){
+  .band{grid-template-columns:1.3fr 1fr}
+  .col.side{grid-column:1 / -1; grid-template-columns:1fr 1fr 1fr;
+            border-left:0; padding:16px 0 0; border-top:1px solid var(--hair)}
+  .col.side > article + article{border-top:0; border-left:1px solid var(--hair);
+            padding-top:0; padding-left:18px}
+  .duo{grid-template-columns:1fr}
+  .duo > article + article{border-left:0; padding-left:0; margin-left:0;
+    border-top:1px solid var(--hair); margin-top:20px}
+  .rest{columns:2}
+}
+@media (max-width:660px){
+  .day{columns:2; column-gap:20px; column-rule:1px solid var(--hair)}
+  .band,.col.mid,.col.side,.duo,.rest{display:contents}
+  .col{padding:0; border:0}
+  .col.lead{display:block; column-span:all; padding:22px 0 28px}
+  .col.mid > article,.col.side > article,.duo > article,.rest > article{
+    display:block; break-inside:avoid; text-align:left;
+    border-top:1px solid var(--ink); border-bottom:0; border-left:0;
+    padding:14px 0 24px; margin:0;
+  }
+  .col.side .tagrow{margin:0 0 10px; display:inline-flex; justify-content:flex-start}
+}
+
+/* ---- trade-show special: directly under the lead, before the rest of the paper ---- */
+.daytop{
+  display:grid; grid-template-columns:1.62fr 1fr; align-items:start;
+  grid-template-areas:"lead companion" "show show";
+}
+.daytop .col.lead{grid-area:lead}
+.daytop .col.mid{grid-area:companion}
+.daytop .showstack{grid-area:show; min-width:0}
+.daytop.solo{grid-template-columns:1fr; grid-template-areas:"lead" "show"}
+.showband{
+  margin:8px 0 10px; padding:18px 18px 6px;
+  background:var(--ink); color:var(--ground); border-radius:6px;
+}
+.showtitle{
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px; margin:0;
+  font-family:"Archivo Black",Impact,sans-serif;
+  font-size:clamp(22px,2.6vw,34px); line-height:1.05; letter-spacing:-.02em;
+  text-transform:uppercase;
+}
+.showmark{color:var(--red)}
+.showdot{color:var(--red)}
+.showname{min-width:0; overflow-wrap:anywhere}
+.showtitle .lk{display:none}
+.showtitle .lk.en{display:inline}
+html[data-lang="zh"] .showtitle .lk{display:none}
+html[data-lang="zh"] .showtitle .lk.zh{display:inline}
+html[data-lang="ko"] .showtitle .lk{display:none}
+html[data-lang="ko"] .showtitle .lk.ko{display:inline}
+.showcards{
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:18px 16px; margin-top:16px;
+}
+.showband article{min-width:0; padding-bottom:14px}
+.showband .ph{border-radius:4px}
+.showband .hl{
+  font-size:clamp(17px,1.4vw,22px); line-height:1.14; color:var(--ground);
+  overflow-wrap:break-word;
+}
+.showband .tx{color:var(--ground); opacity:.84; max-width:none; overflow-wrap:break-word}
+.showband .tag{color:var(--ground); border-color:currentColor}
+.showband .adate{color:var(--ground); opacity:.62}
+.showband .heart,.showband .skip{color:var(--ground)}
+.showband .skip{opacity:.72}
+.showband .skip:hover,.showband .skip[aria-pressed="true"]{color:var(--ground); opacity:1}
+.showband .heart:hover,.showband .heart[aria-pressed="true"]{color:var(--red)}
+.ph-show{aspect-ratio:3/2}
+html:not([data-lang="zh"]):not([data-lang="ko"]) .showband .tx.en,
+html[data-lang="zh"] .showband .tx.zh,
+html[data-lang="ko"] .showband .tx.ko{
+  display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:4; overflow:hidden;
+}
+@media (max-width:980px){
+  .showcards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:660px){
+  .day.has-show{columns:auto}
+  .day.has-show .daytop{display:flex; flex-direction:column}
+  .day.has-show .col.lead{column-span:none; padding:18px 0 4px}
+  .day.has-show .col.mid{display:block; text-align:left; border-left:0; padding:0}
+  .day.has-show .col.mid > article{
+    display:block; text-align:left; border-top:1px solid var(--ink); border-left:0;
+    padding:14px 0 22px; margin:0;
+  }
+  .showband{margin:4px 0 8px; padding:16px 14px 4px}
+  .showcards{grid-template-columns:minmax(0,1fr)}
+  .showtitle{font-size:26px}
+}
+html[data-filter] .daytop,
+html[data-filter] .showstack,
+html[data-filter] .showband,
+html[data-filter] .showcards{display:contents}
+html[data-filter] .showtitle{display:none}
+
+/* ---- photos ---- */
+.ph{margin:0 0 14px; overflow:hidden; background:var(--shade)}
+.ph img{width:100%; height:100%; object-fit:cover}
+.ph-lead{aspect-ratio:16/9}
+.ph-mid{aspect-ratio:4/3}
+.ph-side{aspect-ratio:1/1}
+.ph-foot{aspect-ratio:3/2}
+.ph.fb{display:flex; align-items:flex-end; padding:10px}
+.ph.fb span{
+  font-family:"Archivo Black",Impact,sans-serif; text-transform:uppercase;
+  line-height:.86; letter-spacing:-.02em; word-break:break-word;
+}
+.ph-lead.fb span{font-size:clamp(26px,3.6vw,44px)}
+.ph-mid.fb span{font-size:21px}
+.ph-side.fb span{font-size:15px}
+.ph-foot.fb span{font-size:19px}
+
+/* ---- pills ---- */
+.tagrow{display:inline-flex; align-items:center; gap:7px; margin-bottom:10px}
+.tag{
+  display:inline-flex; align-items:center;
+  background:transparent; color:var(--ink);
+  border:1.5px solid var(--cat,var(--red));
+  font-size:10px; font-weight:600; letter-spacing:.05em; text-transform:uppercase;
+  padding:6px 13px; border-radius:999px; line-height:1;
+}
+
+/* ---- headlines & text ---- */
+.hl{
+  font-family:"Noto Serif Display","Times New Roman","Iowan Old Style",Georgia,"Songti SC","Apple SD Gothic Neo",serif;
+  font-weight:550; font-stretch:80%; margin:0 0 10px;
+  line-height:1.08; letter-spacing:-.01em; text-wrap:balance;
+}
+.a-lead .hl{font-size:clamp(30px,3.9vw,44px); line-height:1.05; margin-bottom:12px}
+.a-mid .hl{font-size:clamp(20px,2.2vw,26px); line-height:1.14}
+.a-side .hl{font-size:17px; line-height:1.2}
+.tx{display:none; margin:0; max-width:60ch; color:var(--ink)}
+.tx.en{display:block}
+html[data-lang="zh"] .tx.en,html[data-lang="ko"] .tx.en{display:none}
+html[data-lang="zh"] .tx.zh{display:block}
+html[data-lang="ko"] .tx.ko{display:block}
+.a-lead .tx{font-size:14px; line-height:1.6; color:var(--muted)}
+.a-mid .tx{font-size:13px; line-height:1.55; color:var(--muted)}
+.a-foot .tx,.a-side .tx{font-size:12.5px; line-height:1.5; color:var(--muted)}
+/* the reference runs headline-only in the narrow cells; keep that in English,
+   but show the translated line when a reader picks 中文 / 한국어 */
+html:not([data-lang="zh"]):not([data-lang="ko"]) .a-side .tx,
+html:not([data-lang="zh"]):not([data-lang="ko"]) .a-mid .tx,
+html:not([data-lang="zh"]):not([data-lang="ko"]) .a-foot .tx{display:none}
+@media (max-width:660px){
+  .hl{font-weight:600}
+  .a-lead .hl{font-size:34px; line-height:1.04}
+  .a-lead .tx{font-size:15.5px}
+  .a-mid .hl,.a-side .hl,.a-foot .hl{font-size:20px; line-height:1.18}
+  .a-mid .tx{font-size:14px}
+  .ph-mid,.ph-side,.ph-foot{aspect-ratio:auto}
+  .ph-mid.fb,.ph-side.fb,.ph-foot.fb{aspect-ratio:4/5}
+  .tag{font-size:9.5px; padding:6px 12px}
+  .filters button{font-size:10.5px}
+  .src{font-size:10px}
+}
+
+.ctrls{position:relative}
+.menubtn{
+  appearance:none; cursor:pointer; background:transparent; border:1px solid var(--ink);
+  border-radius:999px; width:34px; height:28px; padding:0;
+  display:inline-flex; align-items:center; justify-content:center; color:var(--ink);
+}
+.menubtn:hover{background:var(--shade)}
+.menubtn svg{width:14px; height:14px; display:block}
+.menu{
+  position:absolute; right:0; top:calc(100% + 10px); z-index:60;
+  background:var(--ground); border:1px solid var(--ink);
+  padding:16px; display:grid; gap:14px; min-width:216px;
+  box-shadow:0 10px 28px rgba(0,0,0,.14); text-align:left;
+}
+.menu[hidden]{display:none}
+.menu-team{
+  border-top:1px solid var(--hair); padding-top:13px; display:grid; gap:6px;
+}
+.menu-team .dedication{
+  font-family:"Noto Serif Display","Times New Roman",Georgia,serif; font-style:italic;
+  font-size:13px; color:var(--ink); text-transform:none; letter-spacing:0;
+}
+.menu-team .team-names{
+  font-size:10.5px; font-weight:600; letter-spacing:.05em; color:var(--muted);
+  text-transform:uppercase; line-height:1.7;
+}
+.menu .mlabel{
+  display:block; font-size:9px; font-weight:700; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--muted); margin-bottom:7px;
+}
+.langsw{display:flex; gap:0; border:1px solid var(--ink); border-radius:999px; overflow:hidden}
+.langsw button{flex:1 1 0}
+.langsw button{
+  appearance:none; border:0; background:transparent; color:var(--ink); cursor:pointer;
+  font:inherit; font-size:9.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
+  padding:5px 10px; line-height:1.4; text-align:center; white-space:nowrap;
+}
+.langsw button + button{border-left:1px solid var(--ink)}
+.langsw button[aria-pressed="true"]{background:var(--red); color:var(--onred)}
+.langsw button:hover:not([aria-pressed="true"]){background:var(--shade)}
+.themesw{
+  appearance:none; cursor:pointer; font:inherit; font-size:9.5px; font-weight:700;
+  letter-spacing:.12em; text-transform:uppercase; padding:5px 12px; line-height:1.4;
+  border:1px solid var(--ink); border-radius:999px;
+  background:transparent; color:var(--ink);
+}
+.themesw:hover{background:var(--shade)}
+.top .ctrls{display:flex; align-items:center; gap:10px}
+.src{
+  display:inline-block; margin-top:9px; color:var(--red); text-decoration:none;
+  font-size:9.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+  border-bottom:1px solid transparent; padding-bottom:1px;
+}
+.src:hover,.src:focus-visible{border-bottom-color:var(--red)}
+.adate{
+  display:block; margin-top:7px; font-size:9px; font-weight:600;
+  letter-spacing:.14em; color:var(--muted); font-variant-numeric:tabular-nums;
+}
+.col.side .adate{text-align:center}
+@media (max-width:660px){ .col.side .adate{text-align:left} }
+:focus-visible{outline:2px solid var(--red); outline-offset:3px}
+
+.morebar{
+  display:block; margin:26px 0 8px; padding:15px; border-radius:999px;
+  background:var(--ink); color:var(--ground); text-decoration:none; text-align:center;
+  font-size:10px; font-weight:700; letter-spacing:.2em; text-transform:uppercase;
+}
+.morebar:hover{background:var(--red); color:#fff}
+/* ---- edition date bar + calendar ---- */
+.datebar{display:flex; align-items:center; justify-content:center; gap:10px; margin:34px 0 4px; padding-top:22px; border-top:1px solid var(--ink); position:relative}
+.datebar a,.datebar button{
+  appearance:none; cursor:pointer; background:transparent; border:1px solid var(--ink); border-radius:999px;
+  color:var(--ink); font:inherit; font-size:10px; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+  padding:6px 12px; line-height:1.4; text-decoration:none; display:inline-flex; align-items:center; gap:6px;
+}
+.datebar a:hover,.datebar button:hover{background:var(--shade)}
+.datebar a[aria-disabled="true"]{opacity:.3; pointer-events:none}
+.datebar .arrow{padding:6px 10px}
+.datebar .cur{font-variant-numeric:tabular-nums; letter-spacing:.1em}
+.datebar .cur svg{width:13px; height:13px; display:block; stroke:currentColor; stroke-width:1.8; fill:none}
+.cal{
+  position:absolute; bottom:calc(100% + 10px); left:50%; transform:translateX(-50%); z-index:70;
+  background:var(--ground); border:1px solid var(--ink); padding:14px; width:292px;
+  box-shadow:0 10px 28px rgba(0,0,0,.14); text-align:left;
+}
+.cal[hidden]{display:none}
+.calhead{display:flex; align-items:center; justify-content:space-between; margin-bottom:10px}
+.calhead .mon{font-family:"Archivo Black",Impact,sans-serif; font-size:13px; letter-spacing:.04em; text-transform:uppercase}
+.calhead button{appearance:none; cursor:pointer; background:transparent; border:1px solid var(--ink); border-radius:999px;
+  color:var(--ink); width:28px; height:24px; font:inherit; font-size:12px; line-height:1; padding:0}
+.calhead button:hover{background:var(--shade)}
+.calgrid{display:grid; grid-template-columns:repeat(7,1fr); gap:3px}
+.calgrid .wd{font-size:8.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); text-align:center; padding:3px 0 5px}
+.calgrid .d{aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-size:12px;
+  color:var(--muted); border-radius:999px; text-decoration:none; font-variant-numeric:tabular-nums}
+.calgrid .d.has{color:var(--ink); font-weight:700; border:1.5px solid var(--ink)}
+.calgrid .d.has:hover{background:var(--ink); color:var(--ground)}
+.calgrid .d.now{background:var(--red); color:var(--onred); border-color:var(--red)}
+.calgrid .d.off{opacity:.35}
+.calfoot{margin-top:10px; padding-top:9px; border-top:1px solid var(--hair); display:flex; justify-content:space-between;
+  font-size:9px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
+.calfoot a{color:var(--red); text-decoration:none}
+
+/* ---- top nav (Daily / Weekly / My) ---- */
+.topnav{display:flex; gap:18px; align-items:center}
+.topnav a{color:var(--ink); text-decoration:none; padding-bottom:2px; border-bottom:1.5px solid transparent}
+.topnav a:hover{color:var(--red)}
+.topnav a[aria-current="page"]{border-bottom-color:var(--red)}
+.topnav .badge{
+  display:inline-block; min-width:16px; padding:1px 5px; margin-left:4px; border-radius:999px;
+  background:var(--red); color:var(--onred); font-size:9px; text-align:center; line-height:1.4;
+}
+.topnav .badge:empty{display:none}
+
+/* ---- hearts ---- */
+.acts{display:flex; align-items:center; gap:14px; margin-top:9px}
+.acts .src{margin-top:0}
+.col.side .acts{justify-content:center}
+@media (max-width:660px){ .col.side .acts{justify-content:flex-start} }
+html[data-filter] .col.side .acts{justify-content:flex-start}
+.heart{
+  appearance:none; cursor:pointer; background:transparent; border:0; padding:8px; margin:-8px;
+  display:inline-flex; align-items:center; gap:5px; color:var(--muted);
+  font:inherit; font-size:10px; font-weight:700; letter-spacing:.08em; line-height:1;
+  transition:color .12s, transform .12s;
+}
+.heart svg{width:15px; height:15px; display:block; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linejoin:round}
+.heart:hover{color:var(--red)}
+.heart[aria-pressed="true"]{color:var(--red)}
+.heart[aria-pressed="true"] svg{fill:currentColor}
+.heart.pop{transform:scale(1.25)}
+.heart .cnt:empty{display:none}
+a.vid{display:block; position:relative; color:inherit}
+.ph{position:relative}
+.ph .play{position:absolute; left:50%; top:50%; width:46px; height:46px; margin:-23px 0 0 -23px; border-radius:50%;
+  background:rgba(17,17,16,.72); display:flex; align-items:center; justify-content:center; pointer-events:none}
+.ph .play svg{width:22px; height:22px; fill:#fff; margin-left:3px}
+.vlink{margin-top:0}
+.skip{
+  appearance:none; cursor:pointer; background:transparent; border:0; padding:8px; margin:-8px;
+  display:inline-flex; align-items:center; gap:5px; color:var(--muted); opacity:.55;
+  font:inherit; font-size:10px; font-weight:700; letter-spacing:.08em; line-height:1;
+  transition:color .12s, opacity .12s, transform .12s;
+}
+.skip svg{width:15px; height:15px; display:block; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.skip:hover{opacity:1; color:var(--ink)}
+.skip[aria-pressed="true"]{opacity:1; color:var(--ink)}
+.skip.pop{transform:scale(1.2)}
+.skip .cnt:empty{display:none}
+article.skipped .ph, article.skipped .tx{display:none}
+article.skipped .hl{opacity:.4; text-decoration:line-through; text-decoration-thickness:1px}
+article.skipped .tagrow{opacity:.4}
+article.skipped .acts .src{opacity:.4}
+.myhead{margin-top:34px}
+.hidlist{list-style:none; margin:10px 0 0; padding:0; display:grid; gap:8px}
+.hidlist li{display:flex; align-items:center; gap:12px; font-size:13px; color:var(--muted)}
+.hidlist li a{color:var(--muted); text-decoration:none; text-decoration:line-through}
+.hidlist li a:hover{color:var(--ink)}
+.hidlist .skip{opacity:1; color:var(--ink)}
+
+/* ---- uniform grid (My page, Weekly picks) ---- */
+.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:34px 28px; padding-top:26px}
+.grid article{text-align:left}
+.grid .ph{aspect-ratio:3/2}
+.grid .hl{font-size:19px; line-height:1.18}
+.grid .tx{font-size:12.5px; line-height:1.5; color:var(--muted)}
+.grid .tagrow{margin-left:0; margin-right:0}
+.empty{padding:60px 0 40px; text-align:center; color:var(--muted); font-size:14px; line-height:1.7}
+.empty .tx{margin:0 auto}
+.empty .big{font-family:"Archivo Black",Impact,sans-serif; font-size:clamp(24px,4vw,40px); color:var(--ink); text-transform:uppercase; line-height:1; margin-bottom:14px}
+.clearbtn{
+  appearance:none; cursor:pointer; background:transparent; border:1px solid var(--ink); border-radius:999px;
+  color:var(--ink); font:inherit; font-size:9.5px; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
+  padding:5px 12px; line-height:1.4;
+}
+.clearbtn:hover{background:var(--shade)}
+
+/* ---- weekly ---- */
+.week{padding:6px 0 12px}
+.week + .week{padding-top:34px; border-top:2px solid var(--ink)}
+.wtitle{
+  font-family:"Noto Serif Display","Times New Roman",Georgia,"Songti SC","Apple SD Gothic Neo",serif;
+  font-weight:550; font-stretch:80%; font-size:clamp(26px,3.6vw,40px); line-height:1.08; letter-spacing:-.01em;
+  margin:0 0 14px; text-wrap:balance;
+}
+.wintro .tx{max-width:70ch; font-size:15px; line-height:1.65}
+.wtabs{position:sticky; top:0; z-index:20; background:var(--ground); border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin-top:26px}
+.wtabs .filters{padding:12px 0}
+.wtabs .filters a{
+  appearance:none; cursor:pointer; background:transparent; border:0; border-radius:999px; text-decoration:none;
+  color:var(--ink); font:inherit; font-size:10px; font-weight:600; letter-spacing:.13em; text-transform:uppercase;
+  padding:7px 14px; white-space:nowrap; transition:color .12s, background .12s;
+}
+.wtabs .filters a:hover{color:var(--red)}
+.wtabs .filters a[aria-current="true"]{background:var(--cat); color:#fff; font-weight:700}
+@media (max-width:700px){
+  .wtabs .filters{flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start; -webkit-overflow-scrolling:touch;
+    padding:10px 20px; gap:14px; margin-left:-20px; margin-right:-20px; scrollbar-width:none}
+  .wtabs .filters::-webkit-scrollbar{display:none}
+}
+.wcat{scroll-margin-top:64px; border-radius:6px; transition:background .35s, box-shadow .35s}
+.wcat.hit{background:var(--shade); box-shadow:0 0 0 12px var(--shade)}
+.wcat.hit .tag{background:var(--cat); color:#fff}
+.wcats{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:0 34px}
+.wcat{padding:22px 0 24px; border-bottom:1px solid var(--hair); break-inside:avoid}
+.wcat .tx{max-width:none; font-size:13.5px; line-height:1.6}
+.wcat ul{list-style:none; margin:12px 0 0; padding:0; display:grid; gap:7px}
+.wcat li{display:flex; align-items:baseline; gap:10px; font-size:13px; line-height:1.35}
+.wcat li a{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--hair)}
+.wcat li a:hover{color:var(--red); border-bottom-color:var(--red)}
+.wcat li .who{font-size:9.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); white-space:nowrap}
+.wtop{margin-top:30px}
+.wtop h3{
+  font-family:"Archivo Black",Impact,sans-serif; font-size:13px; letter-spacing:.06em; text-transform:uppercase;
+  margin:0 0 4px; display:flex; align-items:center; gap:8px;
+}
+.wtop h3 svg{width:15px; height:15px; fill:var(--red); stroke:var(--red); stroke-width:1.8}
+.wtop ol{list-style:none; margin:0; padding:0; counter-reset:n; display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:0 28px}
+.wtop li{counter-increment:n; display:flex; gap:12px; align-items:baseline; padding:12px 0; border-bottom:1px solid var(--hair)}
+.wtop li::before{content:counter(n,decimal-leading-zero); font-family:"Archivo Black",Impact,sans-serif; font-size:18px; color:var(--red); line-height:1}
+.wtop li a{color:var(--ink); text-decoration:none; font-size:14px; line-height:1.3; flex:1}
+.wtop li a:hover{color:var(--red)}
+.wtop li .n{font-size:10px; font-weight:700; color:var(--muted); letter-spacing:.06em; white-space:nowrap}
+.wtop.wskip h3 svg{fill:none; stroke:var(--ink); stroke-linecap:round}
+.wtop.wskip li::before{color:var(--muted)}
+.wfb{margin-top:34px; padding-top:22px; border-top:1px solid var(--ink)}
+.wfb h3{font-family:"Archivo Black",Impact,sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; margin:0 0 12px}
+.wfb .fbgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px 34px}
+.wfb table{width:100%; border-collapse:collapse; font-size:12.5px}
+.wfb th{text-align:left; font-size:9.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); padding:0 0 6px; border-bottom:1px solid var(--ink)}
+.wfb th.num, .wfb td.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+.wfb td{padding:6px 0; border-bottom:1px solid var(--hair); vertical-align:baseline}
+.wfb td .bar{display:inline-block; height:7px; border-radius:2px; vertical-align:middle; margin-right:6px}
+.wfb td .bar.l{background:var(--red)}
+.wfb td .bar.s{background:var(--muted); opacity:.55}
+.wfb .fbnote{font-size:11px; color:var(--muted); margin-top:8px}
+.wact{margin-top:26px; padding:18px 20px; background:var(--shade); border-radius:6px}
+.wact h3{font-family:"Archivo Black",Impact,sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; margin:0 0 10px}
+.wact .tx{max-width:none; font-size:14px; line-height:1.65}
+
+.foot{background:var(--footer); color:var(--footer-ink); margin-top:30px; padding:44px 0 50px}
+.foot-grid{display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; align-items:center}
+.foot .wordmark{font-family:"Archivo Black",Impact,sans-serif; font-size:19px; letter-spacing:.02em; text-transform:uppercase}
+.foot .note{font-size:10px; font-weight:600; letter-spacing:.16em; text-transform:uppercase; opacity:.62}
+</style>
+<div class="sheet" id="top">
+<div class="shell">
+  <div class="top">
+    <span class="wordmark">ADUX&nbsp;DAILY</span>
+    <nav class="topnav" aria-label="Sections">
+      <a href="index.html" aria-current="page">Daily</a>
+      <a href="weekly.html">Weekly</a>
+      <a href="my.html">My &#9829;<span class="badge" id="mybadge"></span></a>
+    </nav>
+    <span class="ctrls">
+      <button type="button" class="menubtn" id="menubtn" aria-expanded="false" aria-label="Settings">
+        <svg viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+      </button>
+      <div class="menu" id="menu" hidden>
+        <div><span class="mlabel">Language</span>
+          <span class="langsw" role="group" aria-label="Language">
+            <button type="button" data-set="en" aria-pressed="false">EN</button>
+            <button type="button" data-set="zh" aria-pressed="false">中文</button>
+            <button type="button" data-set="ko" aria-pressed="false">한국어</button>
+          </span>
+        </div>
+        <div><span class="mlabel">Theme</span>
+          <button type="button" class="themesw" id="themesw" aria-label="Toggle colour theme">Dark</button>
+        </div>
+        <div class="menu-team">
+          <span class="dedication">for DC Advanced UX Team.</span>
+          <span class="team-names">Vivi &middot; Yohan &middot; Libby &middot; Lim<br>Jisu &middot; Katey &middot; Anna</span>
+        </div>
+      </div>
+    </span>
+  </div>
+  <header class="masthead">
+    <h1>Latest News</h1>
+  </header>
+  <div class="fwrap"><nav class="filters" aria-label="Category filter">
+    <button type="button" data-f="" aria-pressed="true">All</button>
+    <button type="button" data-f="micromobility" style="--cat:#E5342A" aria-pressed="false">Micromobility</button>
+    <button type="button" data-f="cockpit" style="--cat:#7B5CF0" aria-pressed="false">Cockpit</button>
+    <button type="button" data-f="interaction" style="--cat:#17A472" aria-pressed="false">Interaction</button>
+    <button type="button" data-f="ai" style="--cat:#DB3A9C" aria-pressed="false">AI</button>
+    <button type="button" data-f="design" style="--cat:#E07A18" aria-pressed="false">Design</button>
+    <button type="button" data-f="visual" style="--cat:#2E6BE6" aria-pressed="false">Visual</button>
+    <button type="button" data-f="industrial" style="--cat:#B08900" aria-pressed="false">Industrial</button>
+    <button type="button" data-f="motion" style="--cat:#0FA3B1" aria-pressed="false">Motion</button>
+    <button type="button" data-f="realtime" style="--cat:#8A2BE2" aria-pressed="false">Realtime</button>
+  </nav></div>
+<section class="day has-show" id="d2026-12-10"><div class="daytop"><div class="col lead"><article class="a-lead" data-tag="visual" data-id="2026-12-10-1"><figure class="ph ph-lead fb" style="background:#2E6BE6;color:#fff"><span>Visual</span></figure><span class="tagrow" style="--cat:#2E6BE6"><span class="tag">Visual</span></span><h3 class="hl">Philharmonic: the pigeon plays harp</h3><p class="tx en">JKR's mark for the New York Philharmonic is two lines of heavy condensed capitals in NYP Display, drawn with Commercial Type from a 1960s Columbia box of Sibelius under Bernstein. Tall, high-contrast, flat terminals, closed apertures, and built for a screen. In the launch film, New and York slide apart for a coffee cup, a walk signal, and a pigeon on a harp. On the Dudamel billboard his hand meets the Y. Black and white hold it; hot pink, yellow, electric blue, and teal carry the rest.</p><p class="tx zh">JKR给纽约爱乐的标志是两行粗浓缩大写。NYP Display由Commercial Type按1960年代哥伦比亚唱片、伯恩斯坦的西贝柳斯封面重画：更高、对比更强、字端平、字腔闭，能上屏。影片里New和York拉开，中间是咖啡杯、行人信号，和一只弹竖琴的鸽子。杜达梅尔的手碰到Y。黑白是骨架，热粉、黄、电蓝、青绿是其余。</p><p class="tx ko">JKR의 뉴욕 필하모닉 마크는 두 줄의 굵은 압축 대문자다. NYP 디스플레이는 커머셜 타입이 1960년대 컬럼비아의 번스타인 시벨리우스 표지에서 다시 그렸다. 더 높고, 대비가 세며, 끝은 평평하고 속공간은 닫혀 화면용이다. 필름에서 New와 York이 갈라지며 커피잔, 보행 신호, 하프를 켜는 비둘기가 들어간다. 두다멜의 손은 Y에 닿는다. 흑백이 뼈대이고, 핫핑크, 노랑, 블루, 틸이 나머지를 맡는다.</p><span class="acts"><a class="src" href="https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/" target="_blank" rel="noopener">Creative Boom &rarr;</a><button type="button" class="heart" data-id="2026-12-10-1" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-1" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article></div><div class="showstack"><section class="showband" aria-label="Auto Guangzhou 2026"><h2 class="showtitle"><span class="showmark">🚗 <span class="lk en">Special</span><span class="lk zh">特别策划</span><span class="lk ko">스페셜</span></span><span class="showdot" aria-hidden="true">&middot;</span><span class="showname"><span class="lk en">Auto Guangzhou 2026</span><span class="lk zh">2026广州车展</span><span class="lk ko">2026 광저우 모터쇼</span></span></h2><div class="showcards"><article class="a-show" data-tag="interaction" data-id="2026-12-10-17"><figure class="ph ph-show fb" style="background:#17A472;color:#fff"><span>Interaction</span></figure><span class="tagrow" style="--cat:#17A472"><span class="tag">Interaction</span></span><h3 class="hl">Auto Guangzhou: the model draws the risk</h3><p class="tx en">The ceiling screen on the Mercedes VLE was the earlier hardware note. At Guangzhou the picture moves. The interface runs at 60 frames a second. A wake can land in 0.25 seconds, a car command in 0.8. You can speak a control already on the glass. Doubao sits underneath. People, cars, and lane lines are drawn on the 3D model and the HUD, not as plain icons. Before a tunnel, brightness and the music change on their own. A risk arrives as a voice, a buzz in the wheel, and a line about the cause.</p><p class="tx zh">奔驰VLE头顶那块屏幕是早先的硬件记录。广州车展上，中国团队给的是会动的图。界面每秒60帧。唤醒可到0.25秒，车控可到0.8秒。玻璃上已有的控件可以直接说。底下是豆包。行人、车、两轮和车道线画在三维车模和HUD上，不是简单图标。车位到车位的路径画在导航上。进隧道或窄路会车前，亮度、空调和音乐自己变。风险来时是语音、方向盘一震，再加一句原因。</p><p class="tx ko">메르세데스 VLE 천장 화면은 앞선 하드웨어 기록이었다. 광저우에서 중국 팀이 보여 주는 것은 움직이는 그림이다. 초당 60프레임. 깨움 0.25초, 차량 명령 0.8초. 유리 위 컨트롤은 말로 누른다. 아래는 더우바. 사람, 차, 이륜, 차선이 3D 모델과 HUD에 그려지고 단순 아이콘이 아니다. 주차면 사이 경로가 내비게이션에 그려진다. 터널이나 좁은 교행 전에 밝기, 공조, 음악이 스스로 바뀐다. 위험은 음성, 휠의 진동, 원인을 말하는 한 줄로 온다.</p><span class="acts"><a class="src" href="https://www.bitauto.com/article/1003115173009/" target="_blank" rel="noopener">BitAuto &rarr;</a><button type="button" class="heart" data-id="2026-12-10-17" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-17" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article><article class="a-show" data-tag="cockpit" data-id="2026-12-10-18"><figure class="ph ph-show fb" style="background:#7B5CF0;color:#fff"><span>Cockpit</span></figure><span class="tagrow" style="--cat:#7B5CF0"><span class="tag">Cockpit</span></span><h3 class="hl">Auto Guangzhou: nine panes in the roof</h3><p class="tx en">The Audi Q9 note from 1 December was the headrest that carries navigation on its own. At Guangzhou the glass overhead is the other control. The panoramic roof splits into nine zones, and each one dims by itself. On the top trim those zones can take colour from the ambient light. Every version has electric doors: one press, and more than one way to call them. The shifter sits on the column. The screens were the earlier picture. This one is the roof, broken into pieces you can turn down.</p><p class="tx zh">12月1日那则奥迪Q9，讲的是头枕单独播导航。广州车展上，头顶的玻璃是另一套控制。全景天窗分成九块，每一块自己调暗。顶配上，这些区块的颜色可以跟氛围灯走。电动门全系都有：一下按键，叫开门的方式不止一种。换挡在转向柱上。六座或七座。屏幕是早先那张图。这一次是车顶，拆成你可以调暗的几块。</p><p class="tx ko">12월 1일 아우디 Q9 기록은 헤드레스트가 내비게이션만 따로 내던 이야기였다. 광저우에서 다른 조작은 머리 위 유리다. 파노라마 루프는 아홉 구역, 각 구역이 스스로 어두워진다. 최상위는 그 색을 앰비언트에서 가져올 수 있다. 전 트림 전동 도어, 한 번 누르고 부르는 법은 하나 이상. 시프터는 컬럼. 화면은 앞의 그림이었다. 이번 것은 낮출 수 있는 조각으로 나뉜 지붕이다.</p><span class="acts"><a class="src" href="https://www.autoreport.cn/xinchexiaoxi/20261128/07114986663.html" target="_blank" rel="noopener">Autoreport &rarr;</a><button type="button" class="heart" data-id="2026-12-10-18" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-18" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article><article class="a-show" data-tag="cockpit" data-id="2026-12-10-19"><figure class="ph ph-show fb" style="background:#7B5CF0;color:#fff"><span>Cockpit</span></figure><span class="tagrow" style="--cat:#7B5CF0"><span class="tag">Cockpit</span></span><h3 class="hl">Auto Guangzhou: one key, seats turn</h3><p class="tx en">On the Xiaomi stand at Guangzhou, the Pengcheng N70's front seats rotate to the rear and the centre island slides back. One key switches the cabin to face-to-face. The floor is flat for 2.58 metres, on five long rails, so the second row can run to the end of them. The ordinary boot is 1,203 litres. The control worth keeping is that single key: the chairs turn, the island comes with them, and the driving position is no longer the point of the room.</p><p class="tx zh">广州车展小米展台上，澎程N70的前排座椅可以向后转，中岛跟着后滑。一个键把座舱切成对坐。脚下是2.58米纯平地板，五根长滑轨，二排可以移到这趟滑轨的最后。后备厢常规状态1203升。展车是这台可变的五座。值得留下的控制就是那一个键：椅子转过来，桌子跟着来，驾驶位置不再是这间屋子的中心。</p><p class="tx ko">광저우 샤오미 부스에서 펑청 N70의 앞좌석은 뒤로 돌고, 센터 아일랜드는 뒤로 미끄러진다. 키 하나가 실내를 마주 보기로 바꾼다. 그 아래 바닥은 2.58미터 순평이고, 긴 레일이 다섯이라 2열을 그 끝으로 보낼 수 있다. 트렁크의 기본 상태는 1203리터. 전시차는 가변 5인승이다. 남길 조작은 그 키 하나다. 의자가 돌고, 테이블이 따라오고, 운전 자리는 더 이상 이 방의 중심이 아니다.</p><span class="acts"><a class="src" href="https://www.leiphone.com/category/industrynews/DGjJ7zcxRoG5AOf1.html" target="_blank" rel="noopener">Leiphone &rarr;</a><button type="button" class="heart" data-id="2026-12-10-19" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-19" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article></div></section></div><div class="col mid"><article class="a-mid" data-tag="interaction" data-id="2026-12-10-2"><figure class="ph ph-mid fb" style="background:#17A472;color:#fff"><span>Interaction</span></figure><span class="tagrow" style="--cat:#17A472"><span class="tag">Interaction</span></span><h3 class="hl">Melency: screen keys, and a face</h3><p class="tx en">Melency Media's deck is a concept macro pad for Figma, Blender, Premiere, and Claude. The Standard has 15 screen keys, each 24 mm square on a 30 mm pitch, a 60-ridge knob, and a 108 mm strip that can read "Blender rendering 72%." A light bar fills like a gauge, and the handle has two cartoon eyes. The body is a 3.8° wedge, 9.2 mm in front, so it sits flat. The Pro drops to 12 keys, adds a second knob, three USB-C ports, and a mode strip: 3D, Design, Video, Code, Audio. Six colours, one of them butter yellow.</p><p class="tx zh">Melency Media这块概念宏键盘给Figma、Blender和Claude用。标准版15个屏幕键，每键24毫米见方、间距30毫米，旋钮60道滚花，108毫米状态条可显示“Blender渲染72%”。灯条像油表一样涨，滑块上有两只卡通眼睛。机身是3.8°楔形。Pro减到12键，多一个旋钮、三个USB-C，和模式条：3D、Design、Video、Code、Audio。六种颜色，一种是黄油黄。</p><p class="tx ko">멜렌시 미디어의 덱은 피그마, 블렌더, 프리미어, 클로드용 콘셉트 매크로 패드다. 스탠더드는 화면 키 15개, 한 변 24밀리, 피치 30밀리, 60널링 노브, 108밀리 상태 막대에 “블렌더 렌더 72%”가 뜬다. 라이트 바는 게이지처럼 차고, 손잡이에 만화 눈이 둘 있다. 몸체는 3.8도 쐐기다. 프로는 키 12개, 노브 하나 더, USB-C 세 개, 모드 스트립은 3D, 디자인, 비디오, 코드, 오디오. 색은 여섯, 하나가 버터 옐로다.</p><span class="acts"><a class="src" href="https://www.yankodesign.com/2026/12/09/the-melency-deck-is-a-designers-stream-deck-built-for-figma-blender-claude-and-creative-cloud/" target="_blank" rel="noopener">Yanko Design &rarr;</a><button type="button" class="heart" data-id="2026-12-10-2" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-2" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article></div></div><div class="band"><div class="col lead"><article class="a-lead" data-tag="motion" data-id="2026-12-10-3"><a class="vid" href="https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/" target="_blank" rel="noopener" aria-label="Watch the video"><figure class="ph ph-lead fb" style="background:#0FA3B1;color:#fff"><span>Motion</span><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></figure></a><span class="tagrow" style="--cat:#0FA3B1"><span class="tag">Motion</span></span><h3 class="hl">Altruists: iron filings, in camera</h3><p class="tx en">João Vaz Oliveira and Sarofsky creative director Duarte Elvas pitched opening titles for Netflix's The Altruists and did not get the job. The picture they kept is magnetism: iron filings and magnets, shot in macro, in camera. The brief they gave themselves was attraction, power, tension, and collapse. The filings made shapes a simulation would have smoothed out. Rodrigo Leão wrote the music. The STASH page plays the tests. A lost pitch can be the one worth keeping: the material was allowed to misbehave.</p><p class="tx zh">João Vaz Oliveira和Sarofsky创意总监Duarte Elvas为Netflix剧集《The Altruists》提案片头，这个方向没有被选中。留下来的画面是磁力：铁屑和磁铁，微距，实拍。他们给自己的题目是吸引、权力、张力和崩塌。铁屑长出模拟往往会抹平的形状。音乐是Rodrigo Leão。STASH页面可以放这些试验。落选的提案有时更值得留，因为材料被允许不听话。</p><p class="tx ko">주앙 바스 올리베이라와 사로프스키 크리에이티브 디렉터 두아르테 엘바스가 넷플릭스 《디 알트루이스츠》 오프닝을 제안했고, 그 방향은 선택되지 않았다. 남은 그림은 자력이다. 철가루와 자석, 매크로, 인카메라. 스스로 둔 주제는 끌림, 권력, 긴장, 붕괴. 철가루는 시뮬레이션이 보통 매끈하게 지워 버릴 형태를 만들었다. 음악은 호드리구 레앙. 스태시에서 테스트가 재생된다. 떨어진 피치가 남을 때가 있다. 재료가 말을 안 들어도 됐기 때문이다.</p><span class="acts"><a class="src" href="https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/" target="_blank" rel="noopener">STASH &rarr;</a><a class="src vlink" href="https://www.stashmedia.tv/heres-how-sarofsky-joao-vaz-oliveira-pitched-netflix-on-the-altruists-opening-titles/" target="_blank" rel="noopener">&#9654; Watch</a><button type="button" class="heart" data-id="2026-12-10-3" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-3" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article><div class="duo"><article class="a-duo" data-tag="ai" data-id="2026-12-10-4"><figure class="ph ph-duo fb" style="background:#DB3A9C;color:#fff"><span>AI</span></figure><span class="tagrow" style="--cat:#DB3A9C"><span class="tag">AI</span></span><h3 class="hl">Cora: one agent, every Canva file</h3><p class="tx en">Canva's Cora replaces the assistant from April. One agent works across presentations, docs, sheets, websites, posts, and video. Templates show up while you type, and Canva pays the creator when Cora uses one. It follows several steps and can keep going while you are away. What comes back is separate objects, so a colour or a font can still change in the editor. It is rolling out, free and paid, in the US, Canada, the UK, Australia, and New Zealand. It costs Canva less than a tenth of the April assistant to run.</p><p class="tx zh">Canva的Cora换掉了四月那个助手。一个代理横跨演示、文档、表格、网站、帖子和视频，字、色、图可以一起走。你打字时模板就会出现；Cora用了谁的模板，Canva就通过“人类创意基金”付钱给作者。它能跟多步指令，人离开也继续。回来的是分开的对象，颜色和字体仍能在编辑器里改。正在向美国、加拿大、英国、澳大利亚、新西兰的免费和付费用户铺开。Canva说，跑它的成本不到四月那个助手的十分之一。</p><p class="tx ko">캔바의 코라가 4월 어시스턴트를 대체한다. 에이전트 하나가 프레젠테이션, 문서, 시트, 웹, 게시물, 영상을 가로지르고 글자와 색을 맞춘다. 타이핑 중 템플릿이 뜨고, 코라가 쓰면 제작자에게 돈이 간다. 여러 단계를 따르고 자리를 비워도 이어 간다. 돌아온 것은 분리된 오브젝트라 색과 서체는 편집기에서 고칠 수 있다. 미국, 캐나다, 영국, 호주, 뉴질랜드의 무료·유료에 풀린다. 운영 비용은 4월 어시스턴트의 10분의 1 미만이다.</p><span class="acts"><a class="src" href="https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch" target="_blank" rel="noopener">The Verge &rarr;</a><button type="button" class="heart" data-id="2026-12-10-4" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-4" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article><article class="a-duotx" data-tag="interaction" data-id="2026-12-10-5"><span class="tagrow" style="--cat:#17A472"><span class="tag">Interaction</span></span><h3 class="hl">Xbox: draw a background, then USB</h3><p class="tx en">Xbox Insiders on Alpha or Alpha Skip-Ahead get a Windows 11 app for Dynamic Backgrounds. A still sits underneath. On top, an object can travel a path or only change size. Pictures can skew, bend, distort, or tile. A sprite sheet plays frames from one image, and an alpha mask uses a black-and-white picture as a pattern. The file does not go over the network. It moves to a Series S or Series X on a USB drive. A small motion tool, with the console as the screen, and the last step is still a stick in a port.</p><p class="tx zh">Alpha或Alpha Skip-Ahead圈的Xbox Insider得到一个Windows 11应用，用来做动态背景。底下是一张静图。上面的物体可以沿路径走，或只改变大小。图可以斜切、弯曲、扭曲或平铺。精灵表用一张图播放一串帧，alpha遮罩用黑白图当图案。做完的背景不走网络，用U盘拷到Series S或Series X。这是一个小的运动工具，屏幕是主机，最后一步仍是把棍子插进接口。</p><p class="tx ko">알파 또는 알파 스킵어헤드의 엑스박스 인사이더에게 윈도우 11 다이내믹 백그라운드 앱이 온다. 아래는 정지 이미지다. 위의 오브젝트는 경로를 따라가거나 크기만 바뀐다. 그림은 기울이고, 구부리고, 왜곡하고, 타일로 깐다. 스프라이트 시트는 한 장에서 프레임을 재생하고, 알파 마스크는 흑백 그림을 패턴으로 쓴다. 파일은 네트워크로 가지 않고 USB로 시리즈 S나 X에 옮긴다. 작은 모션 도구이고, 마지막 단계는 포트에 꽂는 일이다.</p><span class="acts"><a class="src" href="https://www.theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows" target="_blank" rel="noopener">The Verge &rarr;</a><button type="button" class="heart" data-id="2026-12-10-5" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-5" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article></div></div><div class="col mid"><article class="a-mid" data-tag="realtime" data-id="2026-12-10-6"><figure class="ph ph-mid fb" style="background:#8A2BE2;color:#fff"><span>Realtime</span></figure><span class="tagrow" style="--cat:#8A2BE2"><span class="tag">Realtime</span></span><h3 class="hl">Jolie: thirty percent of the clumps stray</h3><p class="tx en">Ivailo Ivanov rebuilt his 2024 Angelina Jolie likeness from a MetaHuman base in about three weeks. Hair starts as one XGen clump from the guides. Later clumps use rand(0,1,$id) &lt; 0.3 ? .6 : 0, so 30 percent of the IDs wander. Skin displacement is softer than before, so highlights can stay strong without looking wet. The rig had no muscle, so he posed her, froze a static mesh, and sculpted the folds in Unreal. One key light does most of the work. The stray clumps are what a real-time groom can steal.</p><p class="tx zh">Ivailo Ivanov用MetaHuman底模重做2024年的朱莉肖像，这一轮大约三周。头发先从引导线做一个XGen发簇。后面的簇用rand(0,1,$id) &lt; 0.3 ? .6 : 0，百分之三十的ID会走散。皮肤置换更软，高光可以很强，却不像湿的。绑定没有肌肉，他定住姿势，转成静态网格，再在Unreal里把褶皱雕回去。一盏主光做掉大部分。走散的发簇，是实时毛发可以拿走的部分。</p><p class="tx ko">이바일로 이바노프는 메타휴먼 베이스로 2024년 안젤리나 졸리 초상을 약 3주 만에 다시 만들었다. 머리는 가이드에서 XGen 클럼프 하나로 시작한다. 이후는 rand(0,1,$id) &lt; 0.3 ? .6 : 0이라 ID의 30퍼센트가 벗어난다. 피부 디스플레이스는 더 부드러워 하이라이트를 세게 둬도 젖어 보이지 않는다. 리그에 근육이 없어 포즈를 얼려 스태틱 메시로 두고 언리얼에서 주름을 조각했다. 벗어난 클럼프가 실시간 그룸이 가져갈 부분이다.</p><span class="acts"><a class="src" href="https://80.lv/articles/recreating-angelina-jolie-in-3d-with-metahuman-unreal-engine" target="_blank" rel="noopener">80 Level &rarr;</a><button type="button" class="heart" data-id="2026-12-10-6" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-6" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article><article class="a-mid" data-tag="ai" data-id="2026-12-10-7"><figure class="ph ph-mid fb" style="background:#DB3A9C;color:#fff"><span>AI</span></figure><span class="tagrow" style="--cat:#DB3A9C"><span class="tag">AI</span></span><h3 class="hl">Glasses: the gaze points the question</h3><p class="tx en">Xiaomi's AI Glasses Pro take the stage at 7 p.m. on 10 December. A low-power camera can keep reading the room once you start it, so Xiao Ai does not need a wake every time. Each function can be switched off, and the sensing leaves no trace. Eye tracking answers what you are looking at. The camera is a 1/2.75-inch sensor, 69 percent more light than the last pair, 4K, and stabilisation that holds while you walk. Frames are a small semicircle, one of them clear brown, and a classic D. The price comes that evening.</p><p class="tx zh">小米AI眼镜Pro于12月10日晚7点在中国上场。超低功耗摄像头在打开后可以持续看周围，不必每次都唤醒小爱。功能可以按需关掉，工作过程据称不留痕。眼动用来回答你正在看的东西。第一人称相机是1/2.75英寸传感器，进光量比上一代多69%，4K，走路时也有防抖。两种框：小半圆，其中透明棕能看见内部零件，以及经典D型。两种框都有钢琴黑和经典黑。价格要等到晚上。</p><p class="tx ko">샤오미 AI 글라스 프로는 12월 10일 저녁 7시 중국에서 무대에 오른다. 초저전력 카메라는 켠 뒤 주변을 계속 읽어, 샤오아이를 매번 깨울 필요가 없다. 기능은 꺼둘 수 있고, 감지는 흔적을 남기지 않는다. 시선 추적은 보고 있는 것에 답한다. 카메라는 1/2.75인치, 빛이 69퍼센트 더 많고, 4K, 걸을 때도 흔들림을 잡는다. 프레임은 작은 반원, 투명 브라운은 부품이 비치고, 그리고 클래식 D. 둘 다 피아노 블랙과 클래식 블랙. 가격은 저녁에.</p><span class="acts"><a class="src" href="https://www.ithome.com/1/038/995.htm" target="_blank" rel="noopener">IT Home &rarr;</a><button type="button" class="heart" data-id="2026-12-10-7" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-7" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article></div><div class="col side"><article class="a-side" data-tag="visual" data-id="2026-12-10-8"><figure class="ph ph-side fb" style="background:#2E6BE6;color:#fff"><span>Visual</span></figure><span class="tagrow" style="--cat:#2E6BE6"><span class="tag">Visual</span></span><h3 class="hl">Heinz: a beard cut to the keystone</h3><p class="tx en">Africa Creative's Heinz Trim, for Kraft Heinz in Brazil, is a haircut in the shape of the keystone. The mouth and chin stay bare so the sauce has nothing to sit in. Moustache and sideburns draw the logo. The pictures are a wall of framed portraits, top hats to patterned shirts, around a small Heinz plaque. Barber Ariel filmed the steps. A São Paulo shop cut it for nothing one weekend. It started from a Lucas Guedez video about a messy beard and a burger. The logo leaves the bottle and sits on a face.</p><p class="tx zh">Africa Creative为巴西卡夫亨氏做的Heinz Trim，是按拱心石剪的发型。嘴和下巴留空，酱没有地方可挂。胡子和鬓角画出标志。画面是一墙镶框肖像，礼帽到花衬衫，中间一块小亨氏牌。理发师Ariel拍了步骤。圣保罗一家店周末免费剪，再给Heinz Zero券。起因是Lucas Guedez的视频：乱胡子和汉堡。标志离开瓶子，坐到脸上。</p><p class="tx ko">아프리카 크리에이티브가 브라질 크래프트 하인즈를 위해 만든 하인즈 트림은 키스톤 모양의 이발이다. 입과 턱은 비워 소스가 앉을 곳이 없다. 콧수염과 구레나룻이 로고를 그린다. 액자 초상 벽, 실크해트에서 무늬 셔츠까지, 가운데 작은 명판. 이발사 아리엘이 단계를 찍었다. 상파울루 가게가 주말 무료로 자르고 하인즈 제로 쿠폰을 줬다. 시작은 루카스 게데스의 영상, 지저분한 수염과 버거. 로고가 병을 떠나 얼굴에 앉는다.</p><span class="acts"><a class="src" href="https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo/" target="_blank" rel="noopener">Creative Boom &rarr;</a><button type="button" class="heart" data-id="2026-12-10-8" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-8" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article><article class="a-side" data-tag="interaction" data-id="2026-12-10-9"><figure class="ph ph-side fb" style="background:#17A472;color:#fff"><span>Interaction</span></figure><span class="tagrow" style="--cat:#17A472"><span class="tag">Interaction</span></span><h3 class="hl">Buddy: he carries the new minute</h3><p class="tx en">Sulphon's desk clock, version 13, puts a pixel worker named Buddy on a 1.8-inch, 160-by-128 screen in a frame of soldered brass, with an ESP32-C3 and a side touch pad. Each minute he takes down bars the old digits no longer need, fetches new ones from a crate, and sets them. At 19:59 the next minute is a rush. He can sit on the three, fly a kite, or wait under an umbrella when the city you set is raining. The weather is real, so the umbrella is a forecast. Changing the digits is the picture.</p><p class="tx zh">Sulphon的桌钟做到第13版。像素工人Buddy站在1.8英寸、160×128的屏幕上，框是焊起的黄铜杆，里面ESP32-C3，侧面一块触摸板。每一分钟他拆掉旧数字不再要的笔画，从箱子取出新的再放上。19:59的下一分钟是高峰。他可以坐在3上、放风筝，或在你设的城市下雨时撑伞。天气是真数据，伞就是不用数字的预报。时间仍是普通数字。换数字才是画面。</p><p class="tx ko">설폰의 탁상시계는 13번째 버전이다. 픽셀 일꾼 버디가 1.8인치, 160×128 화면 위에 있고, 프레임은 납땜한 황동, 안은 ESP32-C3, 옆은 터치 패드다. 매분 그는 옛 숫자가 안 쓰는 획을 내리고 상자에서 새 획을 가져와 놓는다. 19:59 다음 분은 러시아워다. 3 위에 앉거나, 연을 날리거나, 설정한 도시에 비가 오면 우산 아래 기다린다. 날씨는 실제 데이터라 우산이 숫자 없는 예보다. 시각은 평범한 디지털. 갈아 끼우는 일이 그림이다.</p><span class="acts"><a class="src" href="https://www.yankodesign.com/2026/12/09/a-tiny-worker-quietly-rebuilds-the-digits-every-minute/" target="_blank" rel="noopener">Yanko Design &rarr;</a><button type="button" class="heart" data-id="2026-12-10-9" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-9" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article><article class="a-side" data-tag="realtime" data-id="2026-12-10-10"><figure class="ph ph-side fb" style="background:#8A2BE2;color:#fff"><span>Realtime</span></figure><span class="tagrow" style="--cat:#8A2BE2"><span class="tag">Realtime</span></span><h3 class="hl">Tiger: brush strokes in the normals</h3><p class="tx en">Mathis Loudjani's tiger starts from Eran Alboher's flat character and is sculpted in Maya, including the side the drawing never showed. After retopo, Substance gets brush strokes in the normal map: fake planes that catch light in one even hit, so the body reads as glazed ceramic. Abstract shapes around the head make a parallax against the flat paint. The frames are Arnold, with colour in the lights. A 3D model pretending to be a drawing. The trick is in the normals, not a toon outline.</p><p class="tx zh">Mathis Loudjani的老虎从Eran Alboher的平面角色来，在Maya里雕刻，包括原画没画到的侧面。重拓扑之后，Substance把笔触写进法线贴图，假的小平面让光一下铺匀，身体就像上了釉的陶瓷。头周围的抽象形和这层平涂做出视差。成片在Arnold里，颜色放在灯光上，而不是繁忙的着色器里。这是一个假装成绘画的三维模型，机关在法线，不在卡通描边。</p><p class="tx ko">마티스 루드자니의 호랑이는 에란 알보헤르의 평면 캐릭터에서 시작해 마야로 조각했고, 원화가 보여 주지 않은 옆면도 포함한다. 리토포 뒤 서브스턴스가 노멀 맵에 붓질을 넣는다. 가짜 평면이 빛을 한 번에 고르게 받아 몸이 유약을 올린 도자기처럼 읽힌다. 머리 주변의 추상 형태가 평면 채색과 시차를 만든다. 최종 프레임은 아놀드이고, 색은 바쁜 셰이더가 아니라 라이트에 있다. 그림인 척하는 3D 모델이고, 장치는 노멀에 있지 툰 외곽선에 있지 않다.</p><span class="acts"><a class="src" href="https://80.lv/articles/check-out-this-beautiful-stylized-3d-tiger-that-looks-2d" target="_blank" rel="noopener">80 Level &rarr;</a><button type="button" class="heart" data-id="2026-12-10-10" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-10" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article></div></div><div class="rest"><article class="a-foot" data-tag="visual" data-id="2026-12-10-11"><figure class="ph ph-foot fb" style="background:#2E6BE6;color:#fff"><span>Visual</span></figure><span class="tagrow" style="--cat:#2E6BE6"><span class="tag">Visual</span></span><h3 class="hl">Ledón: three characters, one corridor</h3><p class="tx en">Lisett Ledón, in Barcelona, drops Mark Scout from Severance, Jack from The Shining, and Pirate Clark from the Backrooms into the fluorescent hall of Jamiroquai's Virtual Insanity. Earlier pieces kept people in hard squares, then in boxes. This one is a corridor that does not seem to end, and they still look stuck. She builds it in Photoshop from a pile she calls a Frankenstein, until it holds. A GIF from a Vivian Maier rider swaps the horse for Palmiche and Bullseye. The room changes. The rider does not.</p><p class="tx zh">在巴塞罗那的Lisett Ledón把《Severance》的Mark Scout、《闪灵》的Jack和Backrooms的Pirate Clark放进Jamiroquai《Virtual Insanity》的荧光走廊。早先是硬方块，后来是盒子。这一次走廊没有尽头，人仍然像被卡住。她在Photoshop里把参考拼到能站住。另一条GIF里，马换成Palmiche和Bullseye。房间变，人不变。</p><p class="tx ko">바르셀로나의 리셋 레돈은 《세브런스》의 마크 스카우트, 《샤이닝》의 잭, 백룸의 파이어릿 클라크를 자미로콰이 《버추얼 인새니티》 형광 복도에 넣는다. 이전엔 단단한 사각형, 그다음 상자. 이번 복도는 끝나 보이지 않고, 사람은 여전히 걸린 듯하다. 포토샵에서 참고 더미를 프랑켄슈타인이라 부른 뒤 설 때까지 되돌린다. 다른 GIF는 비비안 마이어의 기수에서 말을 팔미체와 불스아이로 바꾼다. 방은 바뀐다. 사람은 아니다.</p><span class="acts"><a class="src" href="https://www.creativeboom.com/news/what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-lisett-ledons-illustrations-might-have-some-answers/" target="_blank" rel="noopener">Creative Boom &rarr;</a><button type="button" class="heart" data-id="2026-12-10-11" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-11" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article><article class="a-foot" data-tag="interaction" data-id="2026-12-10-12"><figure class="ph ph-foot fb" style="background:#17A472;color:#fff"><span>Interaction</span></figure><span class="tagrow" style="--cat:#17A472"><span class="tag">Interaction</span></span><h3 class="hl">DM11: the label stays under glass</h3><p class="tx en">FiiO's DM11 is a round aluminium portable CD player, under an inch thick without the feet. The glass lid stays shut with the label facing you. A button on the rim skips track one. A switch underneath holds a buffer so a bump is less likely to stop the music. Bluetooth, 3.5 mm, and 4.4 mm balanced share the body with optical and coaxial outs. A FAT32 USB-C drive gets the tracks as WAV. Wired play is about four hours. Pre-order is $139.99 in black, blue, or orange.</p><p class="tx zh">飞傲DM11是圆形铝合金便携CD机，不算脚，不到一英寸厚。玻璃盖盖上，盘标仍朝向你。边缘一个键跳过第一首。底下的开关留一段缓冲，颠一下不太容易停。蓝牙、3.5毫米和4.4毫米平衡口，跟光纤、同轴在同一只机身上。FAT32的USB-C盘会把曲目拷成WAV。有线大约四小时，电池从门里拿出。预售139.99美元，黑、蓝、橙，大约12月16日发货。</p><p class="tx ko">피오 DM11은 둥근 알루미늄 휴대 CD 플레이어다. 발을 빼면 1인치 미만. 유리 뚜껑을 닫아도 라벨이 이쪽을 본다. 테두리 버튼이 1번 트랙을 건너뛴다. 아래 스위치는 버퍼를 잡아 흔들려도 음악이 덜 끊긴다. 블루투스, 3.5, 4.4 밸런스가 광·동축과 한 몸이다. FAT32 USB-C에 트랙을 WAV로 복사한다. 유선은 약 4시간, 셀은 문으로 빠진다. 예약 139.99달러, 블랙·블루·오렌지, 12월 16일쯤 출고.</p><span class="acts"><a class="src" href="https://www.yankodesign.com/2026/12/09/fiios-round-portable-cd-player-puts-the-spinning-disc-back-on-display/" target="_blank" rel="noopener">Yanko Design &rarr;</a><button type="button" class="heart" data-id="2026-12-10-12" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-12" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article><article class="a-foot" data-tag="visual" data-id="2026-12-10-13"><figure class="ph ph-foot fb" style="background:#2E6BE6;color:#fff"><span>Visual</span></figure><span class="tagrow" style="--cat:#2E6BE6"><span class="tag">Visual</span></span><h3 class="hl">Basic Needs: a needle's eye, lit</h3><p class="tx en">Luke Stephenson shot the rack from Basic Needs, the London wholesaler of pocket goods for newsagents, then pulled 50 items out of the pack and lit them like a campaign. A needle is only its eye. A plaster is on a knee. A tack sits in a trainer sole. Rubber bands go on a Vauxhall Corsa gear stick he bought, because a car on his street keeps a nest of them there. A 100 mm macro and daylight, on a borrowed Canon R5 II, so he could move the light while looking. The crop makes a comb feel like an object.</p><p class="tx zh">Luke Stephenson拍下Basic Needs的整架货，这家伦敦批发商给报亭供口袋小商品。他抽出50件，拆开，按广告片的光来拍。针只剩针眼。创可贴在膝盖上。图钉在鞋底。橡皮筋套在他买的沃克斯豪尔Corsa挡杆上，因为街上有车把橡皮筋堆在那里。100毫米微距，连续光和日光，借来的佳能R5 II让他看着屏幕挪灯。东西仍普通。裁切让梳子像器物。</p><p class="tx ko">루크 스티븐슨은 신문 가판대에 주머니 물건을 대는 런던 도매상 베이직 니즈의 진열대를 찍고, 50개를 꺼내 캠페인처럼 비췄다. 바늘은 바늘귀만. 반창고는 무릎 위. 압정은 운동화 밑창. 고무줄은 그가 산 복스홀 코르사 기어 스틱에 감긴다. 거리의 차가 거기에 둥지를 틀어 둔다. 100밀리 매크로, 지속광과 주광, 빌린 캐논 R5 II로 보며 빛을 옮겼다. 물건은 평범하다. 크롭이 빗을 기물로 만든다.</p><span class="acts"><a class="src" href="https://www.itsnicethat.com/articles/luke-stephenson-basic-needs-photography-project-091226" target="_blank" rel="noopener">It's Nice That &rarr;</a><button type="button" class="heart" data-id="2026-12-10-13" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-13" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article><article class="a-foot" data-tag="industrial" data-id="2026-12-10-14"><figure class="ph ph-foot fb" style="background:#B08900;color:#fff"><span>Industrial</span></figure><span class="tagrow" style="--cat:#B08900"><span class="tag">Industrial</span></span><h3 class="hl">Arsham: the dial loses its A</h3><p class="tx en">Daniel Arsham's Leica Q3 43 Monochrom is a working camera finished like one of his buried M3s. The body is light cement gray and rough. The covering reads as the same cast piece. The sensor has no colour filter, so a raw file cannot return to colour. You frame with the 43 mm f/2 APO-Summicron, and a button steps crops out to a 150 mm equivalent. On the shutter dial, his symbol sits where the A was. 999 bodies at $9,900; the matte-black one is $8,500. You look for a shadow's edge before you press.</p><p class="tx zh">Daniel Arsham的徕卡Q3 43 Monochrom能用，表面像他那些被埋过的M3。机身浅水泥灰，粗糙，蒙皮像同一块铸件。传感器没有彩色滤镜，原始文件回不到彩色。取景是43毫米f/2 APO-Summicron，一个键把裁切推到相当于150毫米。快门盘上，A的位置换成他的符号。徕卡做999台，9900美元；同镜头同传感器的哑光黑是8500美元。按下之前，先找阴影的边。</p><p class="tx ko">다니엘 아샴의 라이카 Q3 43 모노크롬은 작동하는 카메라고, 마감은 그가 묻어 둔 M3 같다. 바디는 옅은 시멘트 회색에 거칠고, 커버는 같은 주물로 읽힌다. 센서에 컬러 필터가 없어 로는 색으로 못 돌아온다. 프레임은 43밀리 f/2 APO-주미크론, 버튼이 크롭을 150밀리 상당까지 민다. 셔터 다이얼의 A 자리에 그의 기호가 있다. 999대, 9900달러. 같은 렌즈와 센서의 무광 블랙은 8500달러. 누르기 전에 그림자 가장자리를 찾게 된다.</p><span class="acts"><a class="src" href="https://www.yankodesign.com/2026/12/09/daniel-arshams-leica-refuses-to-shoot-in-color/" target="_blank" rel="noopener">Yanko Design &rarr;</a><button type="button" class="heart" data-id="2026-12-10-14" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-14" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article><article class="a-foot" data-tag="motion" data-id="2026-12-10-15"><a class="vid" href="https://motionographer.com/quickie/nexus-studios-arsenal-state-of-mind/" target="_blank" rel="noopener" aria-label="Watch the video"><figure class="ph ph-foot fb" style="background:#0FA3B1;color:#fff"><span>Motion</span><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></figure></a><span class="tagrow" style="--cat:#0FA3B1"><span class="tag">Motion</span></span><h3 class="hl">Arsenal: the street leans, then lifts</h3><p class="tx en">Nexus Studios and Fx Goby made Arsenal State of Mind for the yellow third kit with adidas. Adwoa Aboah walks a hand-drawn north London until the street becomes cloud and she leaves the ground. Noni Madueke, Steph Catley, and Martin Zubimendi appear there, then the drawing hands over to the live players in the kit. The 2D is flat colour, a visible brush, and a steep tilt. Brain Audio cut it to Final Form by Sampa The Great, and the lightning mark is woven into the shirt. The city leans in before anyone kicks a ball.</p><p class="tx zh">Nexus Studios和Fx Goby为阿森纳与阿迪达斯的黄色第三球衣做了《Arsenal State of Mind》。Adwoa Aboah走在手绘的北伦敦，街道变成云，她离开地面。然后画面交给穿着球衣的Madueke、Catley和Zubimendi。二维是平涂、可见笔触、很陡的倾斜。Brain Audio剪在Sampa The Great的《Final Form》上，闪电织进球衣。</p><p class="tx ko">넥서스와 에프엑스 고비가 아스널·아디다스 노란 서드 키트를 위해 《아스널 스테이트 오브 마인드》를 만들었다. 아드와 아보아는 손그림 북런던을 걷다 거리가 구름이 되고 땅을 떠난다. 노니 마두에케, 스테프 캐틀리, 마르틴 수비멘디가 같은 세계에 있고, 그림은 키트를 입은 선수에게 넘긴다. 2D는 평면 색, 보이는 붓, 가파른 기울기다. 브레인 오디오가 삼파 더 그레이트 《파이널 폼》에 맞추고, 번개는 셔츠에 짜여 있다. 도시가 먼저 기울어진다.</p><span class="acts"><a class="src" href="https://motionographer.com/quickie/nexus-studios-arsenal-state-of-mind/" target="_blank" rel="noopener">Motionographer &rarr;</a><a class="src vlink" href="https://motionographer.com/quickie/nexus-studios-arsenal-state-of-mind/" target="_blank" rel="noopener">&#9654; Watch</a><button type="button" class="heart" data-id="2026-12-10-15" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-15" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article><article class="a-foot" data-tag="micromobility" data-id="2026-12-10-16"><figure class="ph ph-foot fb" style="background:#E5342A;color:#fff"><span>Micromobility</span></figure><span class="tagrow" style="--cat:#E5342A"><span class="tag">Micromobility</span></span><h3 class="hl">iQube: maps on eight inches, then stop</h3><p class="tx en">TVS puts Android Auto on a new top iQube ST. The touchscreen is 8 inches. Google Maps can show traffic and the charge left at the destination, and point at chargers on the way. Gemini takes voice. Music and message replies sit on the same glass. Web, games, and video run only when the scooter is stopped. The pack stays 5.3 kWh, claimed 212 km IDC, with a USB-C port and a front box. The Karnataka sheet says Rs 1,89,544. The screen is the change. A moving scooter does not play the film.</p><p class="tx zh">TVS把Android Auto放到新的顶配iQube ST上。触控屏是8英寸。谷歌地图可以显示路况，以及到达时大概还剩多少电，也能指出沿途的充电站。Gemini负责语音。音乐和消息回复在同一块玻璃上。网页、游戏和视频也在车上，但只在停住时才能跑。电池仍是5.3千瓦时，宣称IDC续航212公里。带一个USB-C口和前储物盒。卡纳塔克邦价目上是189544卢比。变的是这块屏。车在走的时候，片子不放。</p><p class="tx ko">TVS가 새 최상위 아이큐브 ST에 안드로이드 오토를 올린다. 화면은 8인치. 구글 지도는 교통과 도착 시 남은 충전을 보여주고, 길의 충전소를 가리킨다. 제미나이가 음성을 맡는다. 음악과 메시지 답장은 같은 유리 위. 웹, 게임, 영상은 멈춰 있을 때만 돈다. 팩은 5.3킬로와트시, 주장 IDC 212킬로미터, USB-C와 앞 수납. 카르나타카 가격은 18만 9544루피. 바뀐 것은 화면이다. 움직이는 동안 영상은 안 나온다.</p><span class="acts"><a class="src" href="https://www.drivespark.com/two-wheelers/2026/tvs-iqube-st-with-android-auto-launched-at-rs-1-89-lakh-088643.html" target="_blank" rel="noopener">DriveSpark &rarr;</a><button type="button" class="heart" data-id="2026-12-10-16" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-10-16" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-10</span></article></div></section><div class="datebar"><a class="arrow" href="20261209.html" aria-label="Previous edition">&larr;</a><button type="button" class="cur" id="calbtn" aria-expanded="false" aria-haspopup="dialog"><svg viewBox="0 0 16 16"><rect x="2" y="3" width="12" height="11" rx="1.5"/><path d="M2 7h12M5 1.5v3M11 1.5v3"/></svg>Thu 10 Dec 2026</button><a class="arrow" aria-disabled="true">&rarr;</a><div class="cal" id="cal" hidden role="dialog" aria-label="Pick an edition"></div></div>
+  <a class="morebar" href="#top">Back to top &uarr;</a>
+</div>
+</div>
+<footer class="foot"><div class="shell foot-grid">
+  <span class="wordmark">ADUX Daily</span>
+  <span class="note">Curated by Claude</span>
+</div></footer>
+<script>window.ADUX_LIKE_API="https://adux-likes.kinomeartemis.workers.dev";</script><script>
+(function(){
+  var root=document.documentElement;
+  var btns=[].slice.call(document.querySelectorAll('.langsw button'));
+  var sw=document.getElementById('themesw');
+  var mb=document.getElementById('menubtn'), menu=document.getElementById('menu');
+
+  /* ---- language: stored choice, else the device language ---- */
+  function applyLang(l,store){
+    root.setAttribute('data-lang',l);
+    btns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.set===l));});
+    if(store){try{localStorage.setItem('hmi-lang',l);}catch(e){}}
+  }
+  var lang=null;
+  try{lang=localStorage.getItem('hmi-lang');}catch(e){}
+  if(['en','zh','ko'].indexOf(lang)<0){
+    var nav=(navigator.language||'en').toLowerCase();
+    lang=nav.indexOf('ko')===0?'ko':nav.indexOf('zh')===0?'zh':'en';
+  }
+  applyLang(lang,false);
+  btns.forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.set,true);});});
+
+  /* ---- theme ---- */
+  function systemDark(){
+    try{return window.matchMedia('(prefers-color-scheme: dark)').matches;}catch(e){return false;}
+  }
+  function label(){
+    var cur=root.getAttribute('data-theme');
+    var dark=cur? cur==='dark' : systemDark();
+    if(sw) sw.textContent=dark?'Light':'Dark';
+  }
+  var th=null;
+  try{th=localStorage.getItem('hmi-theme');}catch(e){}
+  if(th==='dark'||th==='light'){ root.setAttribute('data-theme',th); }
+  label();
+  if(sw) sw.addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme');
+    var dark=cur? cur==='dark' : systemDark();
+    var next=dark?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('hmi-theme',next);}catch(e){}
+    label();
+  });
+
+  /* ---- hamburger ---- */
+  function setMenu(open){
+    if(!menu||!mb) return;
+    menu.hidden=!open;
+    mb.setAttribute('aria-expanded',String(open));
+  }
+  if(mb) mb.addEventListener('click',function(e){e.stopPropagation(); setMenu(menu.hidden);});
+  document.addEventListener('click',function(e){
+    if(menu&&!menu.hidden&&!menu.contains(e.target)) setMenu(false);
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+
+  /* ---- category filter ---- */
+  var fbtns=[].slice.call(document.querySelectorAll('.filters button'));
+  fbtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      if(b.dataset.f){ root.setAttribute('data-filter',b.dataset.f); }
+      else{ root.removeAttribute('data-filter'); }
+      fbtns.forEach(function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+    });
+  });
+
+  /* ---- reactions: hearts + "not for me" — local lists (My page) + shared counts (Worker API) ---- */
+  var API=(window.ADUX_LIKE_API||'').replace(/\/+$/,'');
+  function loadJ(k){ try{ return JSON.parse(localStorage.getItem(k)||'{}')||{}; }catch(e){ return {}; } }
+  function saveJ(k,o){ try{ localStorage.setItem(k,JSON.stringify(o)); }catch(e){} }
+  function loadLikes(){ return loadJ('adux-likes'); }
+  function saveLikes(o){ saveJ('adux-likes',o); }
+  function loadSkips(){ return loadJ('adux-skips'); }
+  function saveSkips(o){ saveJ('adux-skips',o); }
+  function cid(){
+    try{
+      var c=localStorage.getItem('adux-cid');
+      if(!c){ c=Math.random().toString(36).slice(2,10)+Date.now().toString(36); localStorage.setItem('adux-cid',c); }
+      return c;
+    }catch(e){ return 'anon'; }
+  }
+  function post(path,body){
+    if(!API||!window.fetch) return Promise.reject(new Error('no api'));
+    return fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+      .then(function(r){ return r.json(); });
+  }
+  function badge(){
+    var b=document.getElementById('mybadge'); if(!b) return;
+    var n=Object.keys(loadLikes()).length; b.textContent=n?String(n):'';
+  }
+  function setCount(sel,id,n){
+    [].forEach.call(document.querySelectorAll(sel+'[data-id="'+id+'"] .cnt'),function(c){ c.textContent=n>0?String(n):''; });
+  }
+  function setPressed(sel,id,on){
+    [].forEach.call(document.querySelectorAll(sel+'[data-id="'+id+'"]'),function(x){ x.setAttribute('aria-pressed',String(on)); });
+  }
+  function setHidden(id,on){
+    [].forEach.call(document.querySelectorAll('article[data-id="'+id+'"]'),function(a){ a.classList.toggle('skipped',!!on); });
+  }
+  function bump(btn,d){
+    var c=btn.querySelector('.cnt'); var n=parseInt(c&&c.textContent||'0',10)||0; return Math.max(0,n+d);
+  }
+  function toggleLike(h){
+    var id=h.dataset.id, cur=loadLikes(), on=!cur[id];
+    if(on) cur[id]=Date.now(); else delete cur[id];
+    saveLikes(cur); badge(); setPressed('.heart',id,on);
+    if(on){ var sk=loadSkips(); if(sk[id]){ delete sk[id]; saveSkips(sk); setPressed('.skip',id,false); setHidden(id,false);
+      var sb=document.querySelector('.skip[data-id="'+id+'"]'); if(sb) setCount('.skip',id,bump(sb,-1)); } }
+    h.classList.add('pop'); setTimeout(function(){ h.classList.remove('pop'); },160);
+    setCount('.heart',id,bump(h,on?1:-1));
+    post('/like',{id:id,on:on,cid:cid()}).then(function(r){ if(r&&typeof r.count==='number') setCount('.heart',id,r.count); }).catch(function(){});
+    document.dispatchEvent(new CustomEvent('adux:like',{detail:{id:id,on:on}}));
+  }
+  function toggleSkip(b){
+    var id=b.dataset.id, cur=loadSkips(), on=!cur[id];
+    if(on) cur[id]=Date.now(); else delete cur[id];
+    saveSkips(cur); setPressed('.skip',id,on); setHidden(id,on);
+    if(on){ var lk=loadLikes(); if(lk[id]){ delete lk[id]; saveLikes(lk); badge(); setPressed('.heart',id,false);
+      var hb=document.querySelector('.heart[data-id="'+id+'"]'); if(hb) setCount('.heart',id,bump(hb,-1)); } }
+    b.classList.add('pop'); setTimeout(function(){ b.classList.remove('pop'); },160);
+    setCount('.skip',id,bump(b,on?1:-1));
+    post('/skip',{id:id,on:on,cid:cid()}).then(function(r){ if(r&&typeof r.count==='number') setCount('.skip',id,r.count); }).catch(function(){});
+    document.dispatchEvent(new CustomEvent('adux:skip',{detail:{id:id,on:on}}));
+  }
+  function wire(scope){
+    var likes=loadLikes(), skips=loadSkips();
+    var hearts=[].slice.call((scope||document).querySelectorAll('.heart[data-id]'));
+    var sks=[].slice.call((scope||document).querySelectorAll('.skip[data-id]'));
+    hearts.forEach(function(h){
+      if(h.dataset.wired) return; h.dataset.wired='1';
+      h.setAttribute('aria-pressed',String(!!likes[h.dataset.id]));
+      h.addEventListener('click',function(){ toggleLike(h); });
+    });
+    sks.forEach(function(b){
+      if(b.dataset.wired) return; b.dataset.wired='1';
+      b.setAttribute('aria-pressed',String(!!skips[b.dataset.id]));
+      if(skips[b.dataset.id]) setHidden(b.dataset.id,true);
+      b.addEventListener('click',function(){ toggleSkip(b); });
+    });
+    var ids=[]; hearts.concat(sks).forEach(function(h){ if(ids.indexOf(h.dataset.id)<0) ids.push(h.dataset.id); });
+    for(var i=0;i<ids.length;i+=150){
+      post('/counts',{ids:ids.slice(i,i+150)}).then(function(r){
+        var c=(r&&r.counts)||{}; Object.keys(c).forEach(function(k){ setCount('.heart',k,c[k]); });
+        var sk=(r&&r.skips)||{}; Object.keys(sk).forEach(function(k){ setCount('.skip',k,sk[k]); });
+      }).catch(function(){});
+    }
+  }
+  window.ADUX={wire:wire,likes:loadLikes,save:saveLikes,skips:loadSkips,saveSkips:saveSkips,badge:badge,heartSvg:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg>',skipSvg:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>'};
+  badge(); wire(document);
+})();
+</script><script>window.ADUX_DATES=["2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-13", "2026-11-12", "2026-11-11", "2026-11-10", "2026-11-09", "2026-11-06", "2026-11-05", "2026-11-04", "2026-11-03", "2026-11-02", "2026-10-29", "2026-10-28", "2026-10-27", "2026-10-26", "2026-10-23", "2026-10-22", "2026-10-21", "2026-10-20", "2026-10-19", "2026-10-16", "2026-10-15", "2026-10-14", "2026-10-13", "2026-10-12", "2026-10-09", "2026-10-06", "2026-10-05", "2026-10-02", "2026-10-01", "2026-09-30", "2026-09-29", "2026-09-28", "2026-09-25", "2026-09-24", "2026-09-23", "2026-09-22", "2026-09-21", "2026-09-18", "2026-09-17", "2026-09-16", "2026-09-15", "2026-09-14", "2026-09-11", "2026-09-10", "2026-09-09", "2026-09-08", "2026-09-07", "2026-09-04", "2026-09-03", "2026-09-02", "2026-09-01", "2026-08-31", "2026-08-28", "2026-08-27", "2026-08-26", "2026-08-25", "2026-08-24", "2026-08-21"];window.ADUX_CUR="2026-12-10";</script><script>
+(function(){
+  var btn=document.getElementById('calbtn'), cal=document.getElementById('cal'); if(!btn||!cal) return;
+  var dates=window.ADUX_DATES||[], cur=window.ADUX_CUR||'', latest=dates[0]||'';
+  var has={}; dates.forEach(function(d){ has[d]=1; });
+  var y=parseInt(cur.slice(0,4),10), m=parseInt(cur.slice(5,7),10)-1;
+  var MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function pad(n){ return (n<10?'0':'')+n; }
+  function draw(){
+    var first=new Date(y,m,1), start=(first.getDay()+6)%7, days=new Date(y,m+1,0).getDate();
+    var h='<div class="calhead"><button type="button" data-go="-1" aria-label="Previous month">&lsaquo;</button>'+
+      '<span class="mon">'+MON[m]+' '+y+'</span><button type="button" data-go="1" aria-label="Next month">&rsaquo;</button></div>'+
+      '<div class="calgrid">'+['Mo','Tu','We','Th','Fr','Sa','Su'].map(function(w){ return '<span class="wd">'+w+'</span>'; }).join('');
+    for(var i=0;i<start;i++) h+='<span class="d off"></span>';
+    for(var d=1;d<=days;d++){
+      var iso=y+'-'+pad(m+1)+'-'+pad(d);
+      if(has[iso]) h+='<a class="d has'+(iso===cur?' now':'')+'" href="'+iso.replace(/-/g,'')+'.html">'+d+'</a>';
+      else h+='<span class="d">'+d+'</span>';
+    }
+    h+='</div><div class="calfoot"><span>'+dates.length+' editions</span><a href="'+latest.replace(/-/g,'')+'.html">Latest &rarr;</a></div>';
+    cal.innerHTML=h;
+    [].forEach.call(cal.querySelectorAll('[data-go]'),function(b){
+      b.addEventListener('click',function(e){ e.stopPropagation(); m+=parseInt(b.dataset.go,10); if(m<0){m=11;y--;} if(m>11){m=0;y++;} draw(); });
+    });
+  }
+  function open(o){ cal.hidden=!o; btn.setAttribute('aria-expanded',String(o)); if(o){ y=parseInt(cur.slice(0,4),10); m=parseInt(cur.slice(5,7),10)-1; draw(); } }
+  btn.addEventListener('click',function(e){ e.stopPropagation(); open(cal.hidden); });
+  document.addEventListener('click',function(e){ if(!cal.hidden&&!cal.contains(e.target)) open(false); });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') open(false);
+    if(e.target&&/input|textarea/i.test(e.target.tagName)) return;
+    var i=dates.indexOf(cur);
+    if(e.key==='ArrowLeft'&&i+1<dates.length) location.href=dates[i+1].replace(/-/g,'')+'.html';
+    if(e.key==='ArrowRight'&&i>0) location.href=dates[i-1].replace(/-/g,'')+'.html';
+  });
+})();
+</script></body></html>
