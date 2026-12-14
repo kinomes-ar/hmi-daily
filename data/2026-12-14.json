@@ -1,0 +1,172 @@
+[
+ {
+  "tag": "Interaction",
+  "t": "Android Auto: maps fill the round screen",
+  "en": "The May redesign is on cars in the beta. On a Mini Cooper Countryman the map fills the round glass, and the music player sits along the bottom edge instead of in its own window. Material 3 Expressive stretches Google Maps to the shape of the screen, so an Audi A1 and the Mini no longer share one rectangle. Quick Settings and a Gemini button are in. The widgets described in May, contacts and a garage door, are not confirmed in this first wave. One driver saw light mode follow the headlights.",
+  "blurb": "Maps fill a Mini's circle, and the music bar sits along the bottom edge",
+  "pick": true,
+  "zh": "五月那版界面已经出现在测试车的屏幕上。Mini Cooper Countryman的圆形玻璃被地图铺满，音乐条贴着下沿，不再占一个单独的窗口。Material 3 Expressive让谷歌地图去贴屏幕的形状，奥迪A1和这台Mini不再共用一块矩形。快捷设置和Gemini按钮在。五月说过的小组件，联系人和车库门，这一波还不能确认。有一位驾驶者看到浅色模式跟着大灯一起切换。",
+  "ko": "5월에 보여 준 디자인이 베타 차량의 화면에 올라와 있다. 미니 쿠퍼 컨트리맨에서는 지도가 둥근 유리를 채우고, 음악 재생은 별도 창이 아니라 아래 가장자리에 붙는다. 머티리얼 3 익스프레시브는 구글 지도를 화면 모양에 맞추므로, 아우디 A1과 미니는 더 이상 같은 직사각형을 쓰지 않는다. 빠른 설정과 제미니 버튼은 들어 있다. 5월에 말한 위젯, 연락처와 차고 문은 이번 첫 파동에서 확인되지 않았다. 한 운전자는 라이트 모드가 헤드라이트를 따라가는 것을 봤다.",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta",
+  "img_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/android-auto-redesign.jpeg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200"
+ },
+ {
+  "tag": "Motion",
+  "t": "Yo Collage: the yo-yo changes hands",
+  "en": "A yo-yo is the object, and it keeps changing hands. Clara Lehmann and Jonathan Lacocque at Coat of Arms cut a director's version for Adobe Creative Cloud Pro: live action, stock, 2D, cel, 3D and compositing, with AI used to push the idea before the frames. Alessandro Novelli leads the animation. The yo-yo is the excuse for a stack of techniques that never settle into one look. Ben Bavonese at Limes & Cherries scores it.",
+  "blurb": "A yo-yo passes through live action, cel, 3D and a collage that will not settle",
+  "pick": true,
+  "zh": "悠悠球是那件物体，它一直在换手。Coat of Arms的Clara Lehmann和Jonathan Lacocque为Adobe Creative Cloud Pro剪了一版导演剪辑：实拍、素材、二维、赛璐璐、三维和合成，AI用在出格之前把想法往前推。Alessandro Novelli负责主动画。悠悠球是借口，好让一叠技法始终不收成同一种样子。",
+  "ko": "요요는 그 사물이고, 계속 손을 바꾼다. 코트 오브 암스의 클라라 레만과 조너선 라코크가 어도비 크리에이티브 클라우드 프로를 위해 디렉터스 컷을 잘랐다. 실사, 스톡, 2D, 셀, 3D, 합성. AI는 프레임 전에 아이디어를 미는 데 쓰인다. 알레산드로 노벨리가 애니메이션을 이끈다. 요요는 핑계다. 기법의 더미가 한 가지 모습으로 가라앉지 않게 하려고. 음악은 라임스 앤드 체리스의 벤 바보네세.",
+  "src": "STASH",
+  "url": "https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/",
+  "video": "https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/",
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Coat-of-Arms-Crafts-Collage-for-Adobe-Creative-Cloud-Pro-_-STASH-MAGAZINE6-640x360.jpg"
+ },
+ {
+  "tag": "AI",
+  "t": "V9: the picture appears as you type",
+  "en": "The prompt bar draws a picture while the sentence is still being typed. V9 is the default, and the live preview updates as the words, parameters and settings change. It will not run if an image or a seed is attached. The model holds paragraph-length type and simple diagrams. Thinking is a switch under the Imagine bar, or the flag --thinking. A 4K upscaler replaces the old 2K pair and stays closer to the small frame. Patterns can repeat on one axis only, with --tile x or --tile y.",
+  "blurb": "A live preview sits in the prompt bar and redraws as the sentence changes",
+  "zh": "提示栏在句子还没打完时就开始画。V9是默认模型，实时预览会跟着文字、参数和设置一起变。附上图片或种子，它就不跑。模型能撑住一段长度的文字和简单的图解。Thinking是Imagine栏下面的开关，也可以写--thinking。4K放大换掉原来的一对2K，并且更贴着那张小图。图案可以只沿一个轴重复，用--tile x或--tile y。",
+  "ko": "프롬프트 바가 문장이 아직 써지는 동안 그림을 그린다. V9이 기본이고, 라이브 프리뷰는 단어, 파라미터, 설정이 바뀔 때마다 갱신된다. 이미지나 시드가 붙으면 돌지 않는다. 모델은 문단 길이의 글자와 간단한 도표를 붙든다. Thinking은 이매진 바 아래의 스위치이거나 --thinking 플래그다. 4K 업스케일러가 예전 2K 쌍을 대신하고, 작은 프레임에 더 가깝게 남는다. 패턴은 --tile x 또는 --tile y로 한 축만 반복할 수 있다.",
+  "src": "Midjourney",
+  "url": "https://www.midjourney.com/updates"
+ },
+ {
+  "tag": "Realtime",
+  "t": "Linebound: one draws, the other jumps",
+  "en": "One player draws the floor while the other has to land on it. In Linebound the Artist sketches platforms onto a living sketchbook as the level is happening, and Sketch, a pencil character, jumps them. Fifteen hand-made levels, crayon-coloured platforms, doodled creatures. Playing it online needs Steam Remote Play Together or Parsec. The interface is the drawing itself: a line becomes collision the moment it is put down.",
+  "blurb": "One player draws the platform in pencil while the other has to land on it",
+  "pick": true,
+  "zh": "一个玩家画地板，另一个得落在上面。Linebound里，Artist在关卡进行的时候把平台画进一本还活着的速写本，铅笔小人Sketch去跳。十五个手做的关卡，蜡笔颜色的平台，涂鸦出来的生物。线上要靠Steam Remote Play Together或Parsec。界面就是那幅画：一条线放下的那一刻就变成碰撞。",
+  "ko": "한 사람은 바닥을 그리고, 다른 사람은 그 위에 착지해야 한다. 라인바운드에서 아티스트는 레벨이 진행되는 동안 살아있는 스케치북에 발판을 그리고, 연필 캐릭터 스케치가 그 위를 뛴다. 손으로 만든 레벨 열다섯, 크레용 색의 발판, 낙서된 생물. 온라인은 스팀 리모트 플레이 투게더나 파섹이 필요하다. 인터페이스는 그림 자체다. 선은 놓이는 순간 충돌이 된다.",
+  "src": "80 Level",
+  "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time"
+ },
+ {
+  "tag": "Visual",
+  "t": "Graze: a mono thinks, a round face eats",
+  "en": "Two typefaces split one sentence. Studio NARI rebuilt Graze around \"We think. You eat.\" The thinking half is STK Earl Mono, a typewriter face, and the eating half is Focal Maxi, soft and round, with Serrif Condensed in support. Each range pairs a dark and a light taken from the flavour. Split ticker tapes run a functional line beside an emotional one, and hyperreal renders treat the snack like an object. Sheepy, a geometric mascot, stands in for the old Grazers. The packs returned in public over 100 days.",
+  "blurb": "STK Earl Mono does the thinking, Focal Maxi does the eating, Sheepy sits between",
+  "pick": true,
+  "zh": "两种字体把一句话切开。Studio NARI按“We think. You eat.”重做了Graze。思考的一半是打字机字体STK Earl Mono，吃的一半是又软又圆的Focal Maxi，Serrif Condensed垫在后面。每个系列用一组深色和浅色，颜色从口味本身来。切开的跑马灯一边走功能，一边走情绪。几何吉祥物Sheepy代替从前的Grazers。",
+  "ko": "서체 둘이 한 문장을 가른다. 스튜디오 나리는 그레이즈를 “We think. You eat.” 위에 다시 쌓았다. 생각 쪽은 타자기 서체 STK Earl Mono, 먹는 쪽은 부드럽고 둥근 Focal Maxi, 뒤에는 Serrif Condensed. 각 라인은 맛에서 가져온 어두운 색과 밝은 색을 한 쌍으로 쓴다. 갈라진 티커는 기능 문장과 감정 문장을 나란히 돌리고, 극사실 렌더는 간식을 물건처럼 다룬다. 기하 마스코트 쉬피가 옛 그레이저를 대신한다.",
+  "src": "Studio NARI",
+  "url": "https://www.studionari.co.uk/projects/graze"
+ },
+ {
+  "tag": "Interaction",
+  "t": "KO-Amp: one dial piles on the effects",
+  "en": "The effect is a genre, not a chain you can edit. Teenage Engineering's KO-Amp 35, the EP-35, has a dial of presets, blues, indie, twang, and a second dial for how far that preset goes. Twang starts as compressed country and becomes surf reverb. Indie stacks drive, reverb, tremolo and flanger, and the flanger cannot be pulled out. A $99 footswitch of two round buttons, usable by hand or foot, tilts as an expression pedal and is the only way to open the looper. The amp is $399 and 35 watts.",
+  "blurb": "A genre dial and an amount knob, and the looper stays locked without the pedal",
+  "zh": "效果是一种风格，不是你可以拆开的效果链。Teenage Engineering的KO-Amp 35用一只旋钮选预设：布鲁斯、独立、乡村颤音，第二只旋钮决定这个预设走多远。Twang从压缩的乡村开始，转到冲浪混响。Indie把过载、混响、颤音和镶边叠上去，镶边拿不掉。99美元的脚踏是两颗圆按钮，手或脚都能用，前后倾当作表情踏板，也是打开循环录音的唯一办法。音箱本身399美元，35瓦。",
+  "ko": "이펙트는 편집할 수 있는 체인이 아니라 장르다. 틴에이지 엔지니어링의 KO-Amp 35, EP-35는 프리셋 다이얼이 있다. 블루스, 인디, 트왕. 두 번째 다이얼은 그 프리셋이 어디까지 가는지다. 트왕은 압축된 컨트리에서 시작해 서프 리버브가 된다. 인디는 드라이브, 리버브, 트레몰로, 플랜저를 쌓고, 플랜저는 빼낼 수 없다. 99달러 풋스위치는 둥근 버튼 두 개다. 손이나 발로 쓰고, 기울이면 익스프레션, 루퍼는 이것만 연다. 앰프는 399달러, 35와트.",
+  "src": "The Verge",
+  "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review"
+ },
+ {
+  "tag": "Motion",
+  "t": "Audi F1: the smoke is built, then moved",
+  "en": "Every still is a 3D car, and the smoke is simulated before anything moves. Javier Vallejo at JVG in Madrid built a director's cut for the Audi Revolut F1 Team around the Barcelona-Catalunya Grand Prix. Houdini owns the smoke, so each scene's density is set by hand. AI then animates about half the shots, keeping the stills' look instead of inventing a new one. The score is in-house, and the effects sit in it as another instrument. The agency is OMC, through Mushroom.",
+  "blurb": "Houdini sets the smoke on a 3D car, then AI moves about half the shots",
+  "zh": "每一张静帧都是一辆三维的车，烟在任何东西动起来之前就模拟好了。马德里JVG的Javier Vallejo为奥迪Revolut F1车队做了巴塞罗那-加泰罗尼亚大奖赛的导演剪辑。烟归Houdini，每一场的浓度是手定的。然后AI去动大约一半的镜头，保住静帧的样子，而不是另造一种。配乐在工作室内部完成，效果声在曲子里像又一件乐器。代理是OMC，经Mushroom。",
+  "ko": "모든 스틸은 3D 차이고, 연기는 무엇이 움직이기 전에 시뮬레이션된다. 마드리드 JVG의 하비에르 바예호가 아우디 레볼루트 F1 팀을 위해 바르셀로나-카탈루냐 그랑프리 디렉터스 컷을 만들었다. 연기는 후디니 것이고, 장면마다 밀도는 손으로 정해진다. 그다음 AI가 샷의 약 절반을 움직이되, 새 그림을 만들지 않고 스틸의 모습을 유지한다. 스코어는 내부에서 만들고, 효과음은 또 하나의 악기처럼 그 안에 앉는다. 에이전시는 OMC, 머셔룸을 통한다.",
+  "src": "STASH",
+  "url": "https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/",
+  "video": "https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/"
+ },
+ {
+  "tag": "Interaction",
+  "t": "Speaker 2 Pro: the face is from the car",
+  "en": "A 2.73-inch circle on a 165 mm metal ball shows a clock, a music visual or a pet, and the faces are the ones Xiaomi already uses in its cars. Mic, volume and play marks ring the glass like an instrument dial. The clock numerals are chunky and candy-coloured. The sphere is nano UV metal, no fabric, in grey, silver or cherry-blossom pink, about 1.2 kg. An optional tulip pedestal holds it. One sentence to Super XiaoAi can dim the lights, set the air-con and drop the volume. China, 599 yuan, pedestal separate.",
+  "blurb": "A 2.73-inch circle borrows the car's faces, with candy numerals on the clock",
+  "zh": "165毫米的金属球上，一块2.73英寸的圆可以显示时钟、音乐画面或一只宠物，那些表情是小米已经用在车上的脸。麦克风、音量和播放的记号围着玻璃，像一只仪表的刻度。时钟的数字又粗又像糖果色。球体是纳米UV金属漆，没有织物，灰色、银色或樱花粉，大约1.2公斤。可选的郁金香底座托着它。对超级小爱说一句话，可以调暗灯、设定空调、把音量降下来。中国在售，599元，底座另买。",
+  "ko": "165mm 금속 공 위의 2.73인치 원은 시계, 음악 비주얼, 또는 펫을 보여주고, 그 얼굴은 샤오미가 이미 차에 쓰는 표정이다. 마이크, 볼륨, 재생 표시가 유리를 계기판 다이얼처럼 두른다. 시계 숫자는 두툼하고 사탕색이다. 구체는 나노 UV 금속이고 천은 없으며, 회색, 은색, 벚꽃 분홍, 약 1.2kg이다. 선택인 튤립 받침대가 받친다. 슈퍼 샤오아이에게 한 문장이면 조명, 에어컨, 볼륨이 같이 움직인다. 중국, 599위안.",
+  "src": "Yanko Design",
+  "url": "https://www.yankodesign.com/2026/12/13/xiaomis-smart-speaker-2-pro-looks-like-a-homepod-mini-that-grew-a-personality/"
+ },
+ {
+  "tag": "Interaction",
+  "t": "SN30 Pro: the dongle sticks to the back",
+  "en": "The USB receiver lives on the controller. 8BitDo's SN30 Pro 2.4G keeps the Super Nintendo outline, about 5.7 inches wide and 4.4 ounces, in clear black or white. The 2.4 GHz dongle snaps to the back on a magnet. The D-pad is tuned for a harder click. The sticks read with TMR magnetic sensors and sit in wear rings. Polling is 1,000 Hz over the dongle or USB-C, and the battery is rated for 30 hours. $34.99, and this edition is Windows 10 1903 and newer. The Bluetooth twin is the one that also speaks to a Switch.",
+  "blurb": "The 2.4 GHz dongle magnets to the shell, and the D-pad clicks harder",
+  "zh": "USB接收器就住在手柄上。8BitDo的SN30 Pro 2.4G留着超级任天堂的轮廓，大约5.7英寸宽、4.4盎司，透明黑或透明白。2.4 GHz接收器靠磁铁吸在背面。方向键被调成更重的一响。摇杆用TMR磁感应，外面有耐磨环。接收器或USB-C都是1000 Hz回报率，电池标称30小时。34.99美元，这一版是Windows 10 1903及更新版本。能连Switch的是蓝牙那一只。",
+  "ko": "USB 수신기는 컨트롤러 위에 산다. 8BitDo SN30 Pro 2.4G는 슈퍼 닌텐도 윤곽을 유지하고, 너비 약 5.7인치, 4.4온스, 투명 검정 또는 하양이다. 2.4GHz 동글은 자석으로 뒤에 붙는다. D패드는 더 단단한 클릭에 맞춰져 있다. 스틱은 TMR 자기 센서로 읽고, 마모 링 안에 앉는다. 동글이나 USB-C 모두 폴링 1000Hz, 배터리는 30시간으로 적혀 있다. 34.99달러, 윈도우 10 1903 이상. 스위치는 블루투스 쪽이 맡는다.",
+  "src": "Yanko Design",
+  "url": "https://www.yankodesign.com/2026/12/13/8bitdo-brings-snes-style-to-pc-gaming-without-the-cord/"
+ },
+ {
+  "tag": "Micromobility",
+  "t": "XMAX: a hole where the hub should be",
+  "en": "The rear wheel is a ring. MWM Custom in Jakarta took a Yamaha XMAX 250 and, in a 30-day build that ran to 32, replaced the fork with a swingarm and opened the rear wheel until the hub was gone. Green structure shows through silver panels. The bars point inward, and cyan light sits in the cockpit they frame. It placed second at Kustomfest 2026 in Yogyakarta. An earlier XMAX custom, the M-MAX, had already borrowed the Yamaha Y/AI from Tokyo Override. How this hubless wheel is driven is not on the page.",
+  "blurb": "A swingarm replaces the fork, and the rear wheel is a ring with no hub",
+  "zh": "后轮是一只环。雅加达的MWM Custom拿了一台雅马哈XMAX 250，30天的挑战做到第32天，用摇臂换掉前叉，把后轮打开到轮毂消失。绿色的结构从银色面板后面露出来。车把朝内指，它们框出的座舱里有青色的灯。它在日惹Kustomfest 2026的改装车展上拿了第二。更早的M-MAX已经借过《Tokyo Override》里的雅马哈Y/AI。这只无毂轮怎么驱动，页面上没有写。",
+  "ko": "뒷바퀴는 고리다. 자카르타의 MWM 커스텀은 야마하 XMAX 250을 가져와, 30일 빌드를 32일까지 끌고 가며 포크를 스윙암으로 바꾸고 허브가 사라질 때까지 뒷바퀴를 열었다. 녹색 구조가 은색 패널 사이로 보인다. 바는 안쪽을 가리키고, 그 바가 프레임한 콕핏에 시안 조명이 앉는다. 욕야카르타 쿠스텀페스트 2026에서 2위. 앞선 M-MAX는 도쿄 오버라이드의 야마하 Y/AI를 빌렸다. 구동 방식은 페이지에 없다.",
+  "src": "Yanko Design",
+  "url": "https://www.yankodesign.com/2026/12/13/a-yamaha-xmax-scooter-just-became-a-custom-hubless-alien-spaceship/"
+ },
+ {
+  "tag": "Realtime",
+  "t": "High-rises: grime is a map, not a tile",
+  "en": "Grime is generated per building, then it tints the tile. Andrea Riccardi's procedural generator builds Chinese residential towers in Houdini and brings them into Unreal through a C++ plugin he wrote as if it were a production tool. Materials blend a Base, a Blend and an optional Replace, driven by baked occlusion and that per-building grime map, so rust sits on a rail joint without a repeating patch. Age, Dirt and Rust are the Substance knobs. The same graph exports the mixmap the shader expects.",
+  "blurb": "One grime map per tower tints the tile, so rust sits on a joint without tiling",
+  "zh": "污渍按每一栋楼生成，然后再去染瓷砖。Andrea Riccardi的程序生成器在Houdini里搭中国住宅塔楼，再用他自己写成生产工具的C++插件送进Unreal。材质在Base、Blend和可选的Replace之间混合，驱动力是烘焙的遮蔽和那张按楼生成的污渍图，所以锈长在栏杆接头上，不会出现一块重复的贴片。Age、Dirt、Rust是Substance里的旋钮。",
+  "ko": "때은 건물마다 생성되고, 그다음 타일을 물들인다. 안드레아 리카르디의 절차 생성기는 후디니에서 중국 주거 타워를 만들고, 제작 도구처럼 쓴 C++ 플러그인으로 언리얼에 넣는다. 머티리얼은 Base, Blend, 선택인 Replace를 섞고, 구운 오클루전과 건물별 때 맵이 그것을 민다. 그래서 녹은 난간 이음에 앉고, 반복되는 패치는 없다. Age, Dirt, Rust가 서브스턴스 노브다. 같은 그래프가 셰이더가 기대하는 믹스맵을 내보낸다.",
+  "src": "80 Level",
+  "url": "https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5"
+ },
+ {
+  "tag": "Design",
+  "t": "Living skin: headlights open like eyelids",
+  "en": "Headlights open like eyelids. designboom's survey of a car's surface starts with BMW's 2008 GINA, fabric over a moving frame under Chris Bangle, the spoiler rising from under the cloth. Alive Geometry on the 2016 Vision Next 100 brings the idea inside: triangles that move so the cabin can answer the driver. Esther Mahlangu's i5 Flow NOSTOKANA uses 1,349 sections of electronic film, pigment shifting without a glowing screen. The iX3 Flow Edition puts that film in the hood.",
+  "blurb": "GINA's cloth eyelids, then 1,349 film sections that recolour a hood without a screen",
+  "pick": true,
+  "zh": "大灯像眼皮一样睁开。从宝马2008年的GINA写起：Chris Bangle手下，织物蒙在会动的骨架上，尾翼从布下面升起来。2016年Vision Next 100的Alive Geometry把这件事带进座舱：三角形会动，车内可以回答驾驶者。Esther Mahlangu的i5 Flow NOSTOKANA用1349块电子薄膜，颜料在动，没有发光屏。iX3 Flow把这种膜放进发动机盖。",
+  "ko": "헤드라이트는 눈꺼풀처럼 열린다. 디자인붐이 차의 표면을 따라간 글은 2008년 BMW GINA에서 시작한다. 크리스 뱅글 아래, 움직이는 프레임 위의 직물, 스포일러는 천 아래에서 올라온다. 2016 비전 넥스트 100의 얼라이브 지오메트리는 그 생각을 실내로 가져온다. 삼각형이 움직여 캐빈이 운전자에게 답할 수 있다. 에스더 말랑구의 i5 플로 노스토카나는 전자 필름 1349구역이다. 안료가 화면 없이 움직인다. iX3 플로는 그 필름을 후드에 넣는다.",
+  "src": "designboom",
+  "url": "https://www.designboom.com/technology/car-breathe-bend-change-color-evolution-living-automotive-skin/"
+ },
+ {
+  "tag": "Visual",
+  "t": "The Leap: 380 metres of neon, nine pieces",
+  "en": "Seventeen metres of open frame, drawn in LED neon. Atelier Haute Cuisine, Bernd Tyskens and Benny Conings, set The Leap on the Amstel in front of the H'ART Museum for the Amsterdam Light Festival. 380 metres of neon follow powder-coated steel. Nine modules were lifted in and joined on site. The platforms step upward and stop at an overhang, the pause before a dive. It stays up from 26 November 2026 through 17 January 2027. The drawing is the structure. There is no skin over the line.",
+  "blurb": "Nine steel modules on the Amstel, traced in 380 metres of LED neon",
+  "zh": "十七米的敞开框架，用LED霓虹画出来。Atelier Haute Cuisine的Bernd Tyskens和Benny Conings为阿姆斯特丹灯光节，把The Leap放在Amstel河上、H'ART博物馆前面。380米霓虹沿着粉末喷涂的钢走。九个模块吊上去，在现场接起来。平台一级级升高，停在一块悬挑上，那是跳下去之前的停顿。它从2026年11月26日留到2027年1月17日。",
+  "ko": "17미터의 열린 프레임을 LED 네온으로 그렸다. 아틀리에 오트 퀴진의 베른트 티스컨스와 베니 코닝스가 암스테르담 라이트 페스티벌을 위해 The Leap을 암스텔 강, H'ART 미술관 앞에 세웠다. 네온 380미터가 분체 도장 강재를 따라간다. 모듈 아홉을 들어 올려 현장에서 이었다. 발판은 계단처럼 올라가다 오버행에서 멈춘다. 다이빙 전의 멈춤. 2026년 11월 26일부터 2027년 1월 17일까지 서 있다. 그림이 구조다. 선 위에 껍질은 없다.",
+  "src": "designboom",
+  "url": "https://www.designboom.com/art/17-meter-tall-led-neon-diving-tower-atelier-haute-cuisine-amsterdam-amstel-river-leap/"
+ },
+ {
+  "tag": "Visual",
+  "t": "MOXIE: Grexian holds the season together",
+  "en": "Grexian is a display face built for a poster, not a caption. REUNION's identity for MOXIE Theatre takes hand-set playbills, zines and street flyers, then holds them with one logotype so each production can change temperature. Risograph grain and photocopy contrast sit on the posters and in the motion loops. The face does the anchoring: headlines stay recognisable when a show's art direction moves. The project notes live on Visuelle. This is the system around that face.",
+  "blurb": "Grexian, a poster display face, lets each play change mood without losing the theatre",
+  "zh": "Grexian是为海报做的展示字体，不是说明文字。REUNION给MOXIE Theatre的识别从手排的戏单、独立杂志和街头传单来，再用一个标志把它们按住，于是每一出戏可以换温度。孔版的颗粒和复印的对比落在海报上，也落在动态循环里。字体负责锚定：一出戏的美术方向换了，标题仍然认得出来。项目笔记在Visuelle。这里写的是围着这款字体的那套系统。",
+  "ko": "그렉시안은 캡션이 아니라 포스터를 위해 만든 디스플레이 서체다. 리유니언이 MOXIE 시어터를 위해 만든 아이덴티티는 손으로 조판한 플레이빌, 진, 거리 전단에서 오고, 로고타입 하나로 붙잡아 각 작품이 온도를 바꿀 수 있게 한다. 리소그래프의 입자와 복사본의 대비가 포스터와 모션 루프 위에 앉는다. 서체가 닻이다. 작품의 아트 디렉션이 움직여도 헤드라인은 알아본다. 프로젝트 노트는 비주엘에 있다. 여기 적은 것은 그 서체를 둘러싼 시스템이다.",
+  "src": "abduzeedo",
+  "url": "https://abduzeedo.com/moxie-theatre-zine-driven-brand-identity-reunion/",
+  "img_url": "https://cms.abduzeedo.com/sites/default/files/originals/hero_moxie-visuelle.jpg"
+ },
+ {
+  "tag": "AI",
+  "t": "LUNA: describe a knob, get the panel",
+  "en": "You describe a knob and the panel arrives. UA Universe, in public beta, lets a coding agent build Add-Ons inside LUNA from plain language. The sample line is \"Create an ideal one-knob vocal chain.\" After that you pick a theme and move the controls. MIDI Creator writes chords, arpeggios or a Euclidean rhythm in key, and shows a preview before anything lands on the track. Two Timer A/Bs two plugin chains on the inserts and can hide which one you are hearing.",
+  "blurb": "Plain language builds the panel, then you place the knobs and preview before commit",
+  "zh": "你描述一只旋钮，面板就来了。公开测试里的UA Universe让编程代理用白话在LUNA里做Add-On。示例那句是“做一条理想的单旋钮人声链”。然后你选一个主题，再去挪那些控件。MIDI Creator按调写出和弦、琶音或欧几里得节奏，在任何东西落到音轨之前先给预览。Two Timer在插入槽上把两条插件链做A/B，还可以把你正在听的那一条藏起来。",
+  "ko": "노브를 말로 적으면 패널이 도착한다. 공개 베타의 UA 유니버스는 코딩 에이전트가 평범한 말로 LUNA 안에 애드온을 만들게 한다. 예시 문장은 “이상적인 노브 하나의 보컬 체인을 만들어라.” 그다음 테마를 고르고 컨트롤을 옮긴다. MIDI 크리에이터는 키에 맞춰 코드, 아르페지오, 유클리드 리듬을 쓰고, 트랙에 닿기 전에 프리뷰를 보여 준다. 투 타이머는 인서트에서 플러그인 체인 둘을 A/B 하고, 지금 듣는 쪽이 어느 것인지 숨길 수 있다.",
+  "src": "Universal Audio",
+  "url": "https://universe.uaudio.com/"
+ },
+ {
+  "tag": "Industrial",
+  "t": "Unsecretary: ornament from empty houses",
+  "en": "Ornament is the drawing, not a trim stuck on after. Andrejs Sosenko, at the University of Gothenburg, photographed vacant timber and masonry houses in his Latvian hometown in the summer of 2026 and cut those profiles into a secretary desk. Local timber, made in the school's workshop. The piece treats a pattern on wood as something that can still carry a place, the way a moulding once told you which street you were on. The desk is the record of the buildings.",
+  "blurb": "Vacant Latvian houses, photographed, then cut as ornament into a timber desk",
+  "zh": "纹样是画，不是事后贴上去的饰边。哥德堡大学的Andrejs Sosenko在2026年夏天拍下家乡拉脱维亚那些空着的木屋和砖石房子，把那些轮廓切进一张写字柜。本地木材，在学校工坊里做。这件作品把木头上的图案当成还能带走一个地方的东西，就像线脚曾经告诉你这是哪一条街。桌子是那些房子的记录。",
+  "ko": "장식은 그림이지, 나중에 붙인 트림이 아니다. 예테보리 대학교의 안드레이스 소센코는 2026년 여름 라트비아 고향의 빈 목조 집과 조적 집을 찍고, 그 윤곽을 비서 책상으로 잘랐다. 지역 목재, 학교 공방에서 만들었다. 이 작품은 나무 위의 패턴이 아직도 장소를 실어 나를 수 있다고 본다. 몰딩이 한때 어느 거리인지 알려 주던 방식이다. 책상은 그 건물들의 기록이다.",
+  "src": "designboom",
+  "url": "https://www.designboom.com/design/architectural-ornament-wooden-secretary-desk-historic-latvian-homes-andrejs-sosenko/"
+ }
+]

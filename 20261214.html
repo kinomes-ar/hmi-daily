@@ -1,0 +1,797 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ADUX Daily</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Serif+Display:wdth,wght@62.5..100,400..700&display=swap">
+</head><body><style>
+:root{
+  --ground:#E3E2DD; --paper:#E3E2DD; --ink:#111110; --muted:#6A6862;
+  --rule:#111110; --hair:#111110; --red:#E5342A; --onred:#FFFFFF;
+  --footer:#151513; --footer-ink:#E3E2DD; --shade:#D7D6D0;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ground:#111110; --paper:#111110; --ink:#EDEBE4; --muted:#918D83;
+    --rule:#EDEBE4; --hair:#EDEBE4; --red:#FF4A3D; --onred:#141412;
+    --footer:#080807; --footer-ink:#EDEBE4; --shade:#1E1D1A;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#111110; --paper:#111110; --ink:#EDEBE4; --muted:#918D83;
+  --rule:#EDEBE4; --hair:#EDEBE4; --red:#FF4A3D; --onred:#141412;
+  --footer:#080807; --footer-ink:#EDEBE4; --shade:#1E1D1A;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--ground); color:var(--ink);
+  font-family:"Helvetica Neue",Helvetica,-apple-system,BlinkMacSystemFont,Arial,"PingFang SC","Hiragino Sans GB","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:15px; line-height:1.55; -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%; display:block}
+.sheet{max-width:1180px; margin:0 auto}
+.shell{max-width:1180px; margin:0 auto; padding:0 34px}
+@media (max-width:700px){ .shell{padding:0 20px} }
+
+.top{
+  display:flex; align-items:center; justify-content:space-between; gap:14px;
+  padding:22px 0 6px; flex-wrap:wrap;
+  font-size:10px; font-weight:700; letter-spacing:.16em; text-transform:uppercase;
+}
+@media (max-width:700px){
+  .top{gap:12px; padding:18px 0 4px}
+}
+.top .wordmark{font-family:"Archivo Black",Impact,sans-serif; font-size:15px; letter-spacing:.02em}
+.masthead{padding:46px 0 36px; text-align:center; border-bottom:1px solid var(--ink)}
+.masthead h1{
+  font-family:"Archivo Black",Impact,sans-serif; margin:0;
+  font-size:clamp(36px,7.6vw,78px); line-height:.9; letter-spacing:-.035em;
+  text-transform:uppercase; text-wrap:balance;
+}
+.masthead .kicker{
+  margin-top:9px; font-size:9.5px; font-weight:600; letter-spacing:.18em;
+  text-transform:uppercase; color:var(--muted);
+}
+@media (max-width:700px){ .masthead{padding:30px 0 22px} }
+
+/* ---- category filter ---- */
+.fwrap{border-bottom:1px solid var(--ink); display:none}
+@media (max-width:700px){ .fwrap{display:block} }
+.filters{
+  display:flex; gap:22px; justify-content:center; align-items:center; flex-wrap:wrap;
+  padding:14px 0;
+}
+.filters button{
+  appearance:none; cursor:pointer; background:transparent; border:0; border-radius:999px;
+  color:var(--ink); font:inherit; font-size:10px; font-weight:600;
+  letter-spacing:.13em; text-transform:uppercase; padding:0; white-space:nowrap;
+  transition:color .12s;
+}
+.filters button:hover{color:var(--red)}
+.filters button[aria-pressed="true"]{
+  background:var(--ink); color:var(--ground);
+  padding:7px 14px; font-weight:700;
+}
+.filters button[data-f]:not([data-f=""])[aria-pressed="true"]{
+  background:var(--cat); color:#fff;
+}
+@media (max-width:700px){
+  .filters{flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start;
+           -webkit-overflow-scrolling:touch; padding:12px 20px; gap:20px;
+           margin-left:-20px; margin-right:-20px;
+           scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+}
+
+/* ---- filtered view: one uniform grid ---- */
+html[data-filter="micromobility"] article:not([data-tag="micromobility"]){display:none}
+html[data-filter="cockpit"] article:not([data-tag="cockpit"]){display:none}
+html[data-filter="interaction"] article:not([data-tag="interaction"]){display:none}
+html[data-filter="ai"] article:not([data-tag="ai"]){display:none}
+html[data-filter="design"] article:not([data-tag="design"]){display:none}
+html[data-filter="visual"] article:not([data-tag="visual"]){display:none}
+html[data-filter="industrial"] article:not([data-tag="industrial"]){display:none}
+html[data-filter="motion"] article:not([data-tag="motion"]){display:none}
+html[data-filter="realtime"] article:not([data-tag="realtime"]){display:none}
+html[data-filter] .band,html[data-filter] .col,html[data-filter] .duo,html[data-filter] .rest{display:contents}
+html[data-filter] .day{padding-top:26px; display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:34px 28px}
+html[data-filter] .day article{border:0; padding:0}
+html[data-filter] .ph{aspect-ratio:3/2}
+html[data-filter] .hl{font-size:19px; line-height:1.18}
+html[data-filter] .tx{font-size:12.5px}
+html[data-filter] .col.side ~ *{text-align:left}
+html[data-filter] .tagrow{margin-left:0; margin-right:0; justify-content:flex-start}
+html[data-filter] article{text-align:left}
+
+/* ---- date band ---- */
+.day{padding:6px 0 12px}
+.day + .day{padding-top:34px}
+.day + .day{border-top:2px solid var(--ink)}
+.dayhead{display:flex; align-items:baseline; gap:14px; margin-bottom:24px}
+.dayhead h2{
+  font-family:"Archivo Black",Impact,sans-serif; margin:0;
+  font-size:clamp(17px,2.1vw,22px); letter-spacing:-.01em;
+  font-variant-numeric:tabular-nums; text-transform:uppercase;
+}
+.dayhead .rule{flex:1; height:1px; background:var(--hair)}
+.dayhead .meta{
+  font-size:9.5px; font-weight:700; letter-spacing:.15em; text-transform:uppercase;
+  color:var(--muted); white-space:nowrap;
+}
+
+/* ---- newspaper grid: lead | middle | narrow rail ---- */
+.band{
+  display:grid; grid-template-columns:1.62fr 1fr .78fr; gap:0;
+}
+.col{padding:22px 26px 30px; border-left:1px solid var(--hair); min-width:0}
+.col:first-child{padding-left:0; border-left:0}
+.col:last-child{padding-right:0}
+.col.mid,.col.side{display:grid; gap:24px; align-content:start}
+.col.mid > article + article{border-top:1px solid var(--hair); padding-top:24px}
+.col.side{text-align:center}
+.col.side .tagrow{margin-left:auto; margin-right:auto; display:flex; justify-content:center}
+.col.side .tx{margin-left:auto; margin-right:auto}
+.col.side > article + article{border-top:1px solid var(--hair); padding-top:24px}
+.duo{
+  display:grid; grid-template-columns:1fr 1.25fr; gap:0;
+  border-top:1px solid var(--hair); margin-top:28px;
+}
+.duo > article{padding:22px 0 0}
+.duo > article + article{border-left:1px solid var(--hair); padding-left:24px; margin-left:24px}
+.a-duo .hl{font-size:19px; line-height:1.18}
+.a-duotx .hl{font-size:clamp(21px,2.2vw,27px); line-height:1.12}
+.ph-duo{aspect-ratio:4/3}
+
+/* ---- lower well: ragged newsprint columns ---- */
+.rest{
+  columns:4; column-gap:28px; column-rule:1px solid var(--hair);
+  border-top:1px solid var(--ink); padding-top:22px; margin-top:6px;
+}
+.rest > article{break-inside:avoid; padding:0 0 26px; margin-bottom:2px;
+  border-bottom:1px solid var(--hair)}
+.rest .ph{aspect-ratio:auto}
+.rest .ph.fb{aspect-ratio:4/5}
+.a-foot .hl{font-size:17px; line-height:1.2}
+@media (max-width:980px){
+  .band{grid-template-columns:1.3fr 1fr}
+  .col.side{grid-column:1 / -1; grid-template-columns:1fr 1fr 1fr;
+            border-left:0; padding:16px 0 0; border-top:1px solid var(--hair)}
+  .col.side > article + article{border-top:0; border-left:1px solid var(--hair);
+            padding-top:0; padding-left:18px}
+  .duo{grid-template-columns:1fr}
+  .duo > article + article{border-left:0; padding-left:0; margin-left:0;
+    border-top:1px solid var(--hair); margin-top:20px}
+  .rest{columns:2}
+}
+@media (max-width:660px){
+  .day{columns:2; column-gap:20px; column-rule:1px solid var(--hair)}
+  .band,.col.mid,.col.side,.duo,.rest{display:contents}
+  .col{padding:0; border:0}
+  .col.lead{display:block; column-span:all; padding:22px 0 28px}
+  .col.mid > article,.col.side > article,.duo > article,.rest > article{
+    display:block; break-inside:avoid; text-align:left;
+    border-top:1px solid var(--ink); border-bottom:0; border-left:0;
+    padding:14px 0 24px; margin:0;
+  }
+  .col.side .tagrow{margin:0 0 10px; display:inline-flex; justify-content:flex-start}
+}
+
+/* ---- trade-show special: directly under the lead, before the rest of the paper ---- */
+.daytop{
+  display:grid; grid-template-columns:1.62fr 1fr; align-items:start;
+  grid-template-areas:"lead companion" "show show";
+}
+.daytop .col.lead{grid-area:lead}
+.daytop .col.mid{grid-area:companion}
+.daytop .showstack{grid-area:show; min-width:0}
+.daytop.solo{grid-template-columns:1fr; grid-template-areas:"lead" "show"}
+.showband{
+  margin:8px 0 10px; padding:18px 18px 6px;
+  background:var(--ink); color:var(--ground); border-radius:6px;
+}
+.showtitle{
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px; margin:0;
+  font-family:"Archivo Black",Impact,sans-serif;
+  font-size:clamp(22px,2.6vw,34px); line-height:1.05; letter-spacing:-.02em;
+  text-transform:uppercase;
+}
+.showmark{color:var(--red)}
+.showdot{color:var(--red)}
+.showname{min-width:0; overflow-wrap:anywhere}
+.showtitle .lk{display:none}
+.showtitle .lk.en{display:inline}
+html[data-lang="zh"] .showtitle .lk{display:none}
+html[data-lang="zh"] .showtitle .lk.zh{display:inline}
+html[data-lang="ko"] .showtitle .lk{display:none}
+html[data-lang="ko"] .showtitle .lk.ko{display:inline}
+.showcards{
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:18px 16px; margin-top:16px;
+}
+.showband article{min-width:0; padding-bottom:14px}
+.showband .ph{border-radius:4px}
+.showband .hl{
+  font-size:clamp(17px,1.4vw,22px); line-height:1.14; color:var(--ground);
+  overflow-wrap:break-word;
+}
+.showband .tx{color:var(--ground); opacity:.84; max-width:none; overflow-wrap:break-word}
+.showband .tag{color:var(--ground); border-color:currentColor}
+.showband .adate{color:var(--ground); opacity:.62}
+.showband .heart,.showband .skip{color:var(--ground)}
+.showband .skip{opacity:.72}
+.showband .skip:hover,.showband .skip[aria-pressed="true"]{color:var(--ground); opacity:1}
+.showband .heart:hover,.showband .heart[aria-pressed="true"]{color:var(--red)}
+.ph-show{aspect-ratio:3/2}
+html:not([data-lang="zh"]):not([data-lang="ko"]) .showband .tx.en,
+html[data-lang="zh"] .showband .tx.zh,
+html[data-lang="ko"] .showband .tx.ko{
+  display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:4; overflow:hidden;
+}
+@media (max-width:980px){
+  .showcards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:660px){
+  .day.has-show{columns:auto}
+  .day.has-show .daytop{display:flex; flex-direction:column}
+  .day.has-show .col.lead{column-span:none; padding:18px 0 4px}
+  .day.has-show .col.mid{display:block; text-align:left; border-left:0; padding:0}
+  .day.has-show .col.mid > article{
+    display:block; text-align:left; border-top:1px solid var(--ink); border-left:0;
+    padding:14px 0 22px; margin:0;
+  }
+  .showband{margin:4px 0 8px; padding:16px 14px 4px}
+  .showcards{grid-template-columns:minmax(0,1fr)}
+  .showtitle{font-size:26px}
+}
+html[data-filter] .daytop,
+html[data-filter] .showstack,
+html[data-filter] .showband,
+html[data-filter] .showcards{display:contents}
+html[data-filter] .showtitle{display:none}
+
+/* ---- photos ---- */
+.ph{margin:0 0 14px; overflow:hidden; background:var(--shade)}
+.ph img{width:100%; height:100%; object-fit:cover}
+.ph-lead{aspect-ratio:16/9}
+.ph-mid{aspect-ratio:4/3}
+.ph-side{aspect-ratio:1/1}
+.ph-foot{aspect-ratio:3/2}
+.ph.fb{display:flex; align-items:flex-end; padding:10px}
+.ph.fb span{
+  font-family:"Archivo Black",Impact,sans-serif; text-transform:uppercase;
+  line-height:.86; letter-spacing:-.02em; word-break:break-word;
+}
+.ph-lead.fb span{font-size:clamp(26px,3.6vw,44px)}
+.ph-mid.fb span{font-size:21px}
+.ph-side.fb span{font-size:15px}
+.ph-foot.fb span{font-size:19px}
+
+/* ---- pills ---- */
+.tagrow{display:inline-flex; align-items:center; gap:7px; margin-bottom:10px}
+.tag{
+  display:inline-flex; align-items:center;
+  background:transparent; color:var(--ink);
+  border:1.5px solid var(--cat,var(--red));
+  font-size:10px; font-weight:600; letter-spacing:.05em; text-transform:uppercase;
+  padding:6px 13px; border-radius:999px; line-height:1;
+}
+
+/* ---- headlines & text ---- */
+.hl{
+  font-family:"Noto Serif Display","Times New Roman","Iowan Old Style",Georgia,"Songti SC","Apple SD Gothic Neo",serif;
+  font-weight:550; font-stretch:80%; margin:0 0 10px;
+  line-height:1.08; letter-spacing:-.01em; text-wrap:balance;
+}
+.a-lead .hl{font-size:clamp(30px,3.9vw,44px); line-height:1.05; margin-bottom:12px}
+.a-mid .hl{font-size:clamp(20px,2.2vw,26px); line-height:1.14}
+.a-side .hl{font-size:17px; line-height:1.2}
+.tx{display:none; margin:0; max-width:60ch; color:var(--ink)}
+.tx.en{display:block}
+html[data-lang="zh"] .tx.en,html[data-lang="ko"] .tx.en{display:none}
+html[data-lang="zh"] .tx.zh{display:block}
+html[data-lang="ko"] .tx.ko{display:block}
+.a-lead .tx{font-size:14px; line-height:1.6; color:var(--muted)}
+.a-mid .tx{font-size:13px; line-height:1.55; color:var(--muted)}
+.a-foot .tx,.a-side .tx{font-size:12.5px; line-height:1.5; color:var(--muted)}
+/* the reference runs headline-only in the narrow cells; keep that in English,
+   but show the translated line when a reader picks 中文 / 한국어 */
+html:not([data-lang="zh"]):not([data-lang="ko"]) .a-side .tx,
+html:not([data-lang="zh"]):not([data-lang="ko"]) .a-mid .tx,
+html:not([data-lang="zh"]):not([data-lang="ko"]) .a-foot .tx{display:none}
+@media (max-width:660px){
+  .hl{font-weight:600}
+  .a-lead .hl{font-size:34px; line-height:1.04}
+  .a-lead .tx{font-size:15.5px}
+  .a-mid .hl,.a-side .hl,.a-foot .hl{font-size:20px; line-height:1.18}
+  .a-mid .tx{font-size:14px}
+  .ph-mid,.ph-side,.ph-foot{aspect-ratio:auto}
+  .ph-mid.fb,.ph-side.fb,.ph-foot.fb{aspect-ratio:4/5}
+  .tag{font-size:9.5px; padding:6px 12px}
+  .filters button{font-size:10.5px}
+  .src{font-size:10px}
+}
+
+.ctrls{position:relative}
+.menubtn{
+  appearance:none; cursor:pointer; background:transparent; border:1px solid var(--ink);
+  border-radius:999px; width:34px; height:28px; padding:0;
+  display:inline-flex; align-items:center; justify-content:center; color:var(--ink);
+}
+.menubtn:hover{background:var(--shade)}
+.menubtn svg{width:14px; height:14px; display:block}
+.menu{
+  position:absolute; right:0; top:calc(100% + 10px); z-index:60;
+  background:var(--ground); border:1px solid var(--ink);
+  padding:16px; display:grid; gap:14px; min-width:216px;
+  box-shadow:0 10px 28px rgba(0,0,0,.14); text-align:left;
+}
+.menu[hidden]{display:none}
+.menu-team{
+  border-top:1px solid var(--hair); padding-top:13px; display:grid; gap:6px;
+}
+.menu-team .dedication{
+  font-family:"Noto Serif Display","Times New Roman",Georgia,serif; font-style:italic;
+  font-size:13px; color:var(--ink); text-transform:none; letter-spacing:0;
+}
+.menu-team .team-names{
+  font-size:10.5px; font-weight:600; letter-spacing:.05em; color:var(--muted);
+  text-transform:uppercase; line-height:1.7;
+}
+.menu .mlabel{
+  display:block; font-size:9px; font-weight:700; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--muted); margin-bottom:7px;
+}
+.langsw{display:flex; gap:0; border:1px solid var(--ink); border-radius:999px; overflow:hidden}
+.langsw button{flex:1 1 0}
+.langsw button{
+  appearance:none; border:0; background:transparent; color:var(--ink); cursor:pointer;
+  font:inherit; font-size:9.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
+  padding:5px 10px; line-height:1.4; text-align:center; white-space:nowrap;
+}
+.langsw button + button{border-left:1px solid var(--ink)}
+.langsw button[aria-pressed="true"]{background:var(--red); color:var(--onred)}
+.langsw button:hover:not([aria-pressed="true"]){background:var(--shade)}
+.themesw{
+  appearance:none; cursor:pointer; font:inherit; font-size:9.5px; font-weight:700;
+  letter-spacing:.12em; text-transform:uppercase; padding:5px 12px; line-height:1.4;
+  border:1px solid var(--ink); border-radius:999px;
+  background:transparent; color:var(--ink);
+}
+.themesw:hover{background:var(--shade)}
+.top .ctrls{display:flex; align-items:center; gap:10px}
+.src{
+  display:inline-block; margin-top:9px; color:var(--red); text-decoration:none;
+  font-size:9.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+  border-bottom:1px solid transparent; padding-bottom:1px;
+}
+.src:hover,.src:focus-visible{border-bottom-color:var(--red)}
+.adate{
+  display:block; margin-top:7px; font-size:9px; font-weight:600;
+  letter-spacing:.14em; color:var(--muted); font-variant-numeric:tabular-nums;
+}
+.col.side .adate{text-align:center}
+@media (max-width:660px){ .col.side .adate{text-align:left} }
+:focus-visible{outline:2px solid var(--red); outline-offset:3px}
+
+.morebar{
+  display:block; margin:26px 0 8px; padding:15px; border-radius:999px;
+  background:var(--ink); color:var(--ground); text-decoration:none; text-align:center;
+  font-size:10px; font-weight:700; letter-spacing:.2em; text-transform:uppercase;
+}
+.morebar:hover{background:var(--red); color:#fff}
+/* ---- edition date bar + calendar ---- */
+.datebar{display:flex; align-items:center; justify-content:center; gap:10px; margin:34px 0 4px; padding-top:22px; border-top:1px solid var(--ink); position:relative}
+.datebar a,.datebar button{
+  appearance:none; cursor:pointer; background:transparent; border:1px solid var(--ink); border-radius:999px;
+  color:var(--ink); font:inherit; font-size:10px; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+  padding:6px 12px; line-height:1.4; text-decoration:none; display:inline-flex; align-items:center; gap:6px;
+}
+.datebar a:hover,.datebar button:hover{background:var(--shade)}
+.datebar a[aria-disabled="true"]{opacity:.3; pointer-events:none}
+.datebar .arrow{padding:6px 10px}
+.datebar .cur{font-variant-numeric:tabular-nums; letter-spacing:.1em}
+.datebar .cur svg{width:13px; height:13px; display:block; stroke:currentColor; stroke-width:1.8; fill:none}
+.cal{
+  position:absolute; bottom:calc(100% + 10px); left:50%; transform:translateX(-50%); z-index:70;
+  background:var(--ground); border:1px solid var(--ink); padding:14px; width:292px;
+  box-shadow:0 10px 28px rgba(0,0,0,.14); text-align:left;
+}
+.cal[hidden]{display:none}
+.calhead{display:flex; align-items:center; justify-content:space-between; margin-bottom:10px}
+.calhead .mon{font-family:"Archivo Black",Impact,sans-serif; font-size:13px; letter-spacing:.04em; text-transform:uppercase}
+.calhead button{appearance:none; cursor:pointer; background:transparent; border:1px solid var(--ink); border-radius:999px;
+  color:var(--ink); width:28px; height:24px; font:inherit; font-size:12px; line-height:1; padding:0}
+.calhead button:hover{background:var(--shade)}
+.calgrid{display:grid; grid-template-columns:repeat(7,1fr); gap:3px}
+.calgrid .wd{font-size:8.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); text-align:center; padding:3px 0 5px}
+.calgrid .d{aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-size:12px;
+  color:var(--muted); border-radius:999px; text-decoration:none; font-variant-numeric:tabular-nums}
+.calgrid .d.has{color:var(--ink); font-weight:700; border:1.5px solid var(--ink)}
+.calgrid .d.has:hover{background:var(--ink); color:var(--ground)}
+.calgrid .d.now{background:var(--red); color:var(--onred); border-color:var(--red)}
+.calgrid .d.off{opacity:.35}
+.calfoot{margin-top:10px; padding-top:9px; border-top:1px solid var(--hair); display:flex; justify-content:space-between;
+  font-size:9px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
+.calfoot a{color:var(--red); text-decoration:none}
+
+/* ---- top nav (Daily / Weekly / My) ---- */
+.topnav{display:flex; gap:18px; align-items:center}
+.topnav a{color:var(--ink); text-decoration:none; padding-bottom:2px; border-bottom:1.5px solid transparent}
+.topnav a:hover{color:var(--red)}
+.topnav a[aria-current="page"]{border-bottom-color:var(--red)}
+.topnav .badge{
+  display:inline-block; min-width:16px; padding:1px 5px; margin-left:4px; border-radius:999px;
+  background:var(--red); color:var(--onred); font-size:9px; text-align:center; line-height:1.4;
+}
+.topnav .badge:empty{display:none}
+
+/* ---- hearts ---- */
+.acts{display:flex; align-items:center; gap:14px; margin-top:9px}
+.acts .src{margin-top:0}
+.col.side .acts{justify-content:center}
+@media (max-width:660px){ .col.side .acts{justify-content:flex-start} }
+html[data-filter] .col.side .acts{justify-content:flex-start}
+.heart{
+  appearance:none; cursor:pointer; background:transparent; border:0; padding:8px; margin:-8px;
+  display:inline-flex; align-items:center; gap:5px; color:var(--muted);
+  font:inherit; font-size:10px; font-weight:700; letter-spacing:.08em; line-height:1;
+  transition:color .12s, transform .12s;
+}
+.heart svg{width:15px; height:15px; display:block; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linejoin:round}
+.heart:hover{color:var(--red)}
+.heart[aria-pressed="true"]{color:var(--red)}
+.heart[aria-pressed="true"] svg{fill:currentColor}
+.heart.pop{transform:scale(1.25)}
+.heart .cnt:empty{display:none}
+a.vid{display:block; position:relative; color:inherit}
+.ph{position:relative}
+.ph .play{position:absolute; left:50%; top:50%; width:46px; height:46px; margin:-23px 0 0 -23px; border-radius:50%;
+  background:rgba(17,17,16,.72); display:flex; align-items:center; justify-content:center; pointer-events:none}
+.ph .play svg{width:22px; height:22px; fill:#fff; margin-left:3px}
+.vlink{margin-top:0}
+.skip{
+  appearance:none; cursor:pointer; background:transparent; border:0; padding:8px; margin:-8px;
+  display:inline-flex; align-items:center; gap:5px; color:var(--muted); opacity:.55;
+  font:inherit; font-size:10px; font-weight:700; letter-spacing:.08em; line-height:1;
+  transition:color .12s, opacity .12s, transform .12s;
+}
+.skip svg{width:15px; height:15px; display:block; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.skip:hover{opacity:1; color:var(--ink)}
+.skip[aria-pressed="true"]{opacity:1; color:var(--ink)}
+.skip.pop{transform:scale(1.2)}
+.skip .cnt:empty{display:none}
+article.skipped .ph, article.skipped .tx{display:none}
+article.skipped .hl{opacity:.4; text-decoration:line-through; text-decoration-thickness:1px}
+article.skipped .tagrow{opacity:.4}
+article.skipped .acts .src{opacity:.4}
+.myhead{margin-top:34px}
+.hidlist{list-style:none; margin:10px 0 0; padding:0; display:grid; gap:8px}
+.hidlist li{display:flex; align-items:center; gap:12px; font-size:13px; color:var(--muted)}
+.hidlist li a{color:var(--muted); text-decoration:none; text-decoration:line-through}
+.hidlist li a:hover{color:var(--ink)}
+.hidlist .skip{opacity:1; color:var(--ink)}
+
+/* ---- uniform grid (My page, Weekly picks) ---- */
+.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:34px 28px; padding-top:26px}
+.grid article{text-align:left}
+.grid .ph{aspect-ratio:3/2}
+.grid .hl{font-size:19px; line-height:1.18}
+.grid .tx{font-size:12.5px; line-height:1.5; color:var(--muted)}
+.grid .tagrow{margin-left:0; margin-right:0}
+.empty{padding:60px 0 40px; text-align:center; color:var(--muted); font-size:14px; line-height:1.7}
+.empty .tx{margin:0 auto}
+.empty .big{font-family:"Archivo Black",Impact,sans-serif; font-size:clamp(24px,4vw,40px); color:var(--ink); text-transform:uppercase; line-height:1; margin-bottom:14px}
+.clearbtn{
+  appearance:none; cursor:pointer; background:transparent; border:1px solid var(--ink); border-radius:999px;
+  color:var(--ink); font:inherit; font-size:9.5px; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
+  padding:5px 12px; line-height:1.4;
+}
+.clearbtn:hover{background:var(--shade)}
+
+/* ---- weekly ---- */
+.week{padding:6px 0 12px}
+.week + .week{padding-top:34px; border-top:2px solid var(--ink)}
+.wtitle{
+  font-family:"Noto Serif Display","Times New Roman",Georgia,"Songti SC","Apple SD Gothic Neo",serif;
+  font-weight:550; font-stretch:80%; font-size:clamp(26px,3.6vw,40px); line-height:1.08; letter-spacing:-.01em;
+  margin:0 0 14px; text-wrap:balance;
+}
+.wintro .tx{max-width:70ch; font-size:15px; line-height:1.65}
+.wtabs{position:sticky; top:0; z-index:20; background:var(--ground); border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin-top:26px}
+.wtabs .filters{padding:12px 0}
+.wtabs .filters a{
+  appearance:none; cursor:pointer; background:transparent; border:0; border-radius:999px; text-decoration:none;
+  color:var(--ink); font:inherit; font-size:10px; font-weight:600; letter-spacing:.13em; text-transform:uppercase;
+  padding:7px 14px; white-space:nowrap; transition:color .12s, background .12s;
+}
+.wtabs .filters a:hover{color:var(--red)}
+.wtabs .filters a[aria-current="true"]{background:var(--cat); color:#fff; font-weight:700}
+@media (max-width:700px){
+  .wtabs .filters{flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start; -webkit-overflow-scrolling:touch;
+    padding:10px 20px; gap:14px; margin-left:-20px; margin-right:-20px; scrollbar-width:none}
+  .wtabs .filters::-webkit-scrollbar{display:none}
+}
+.wcat{scroll-margin-top:64px; border-radius:6px; transition:background .35s, box-shadow .35s}
+.wcat.hit{background:var(--shade); box-shadow:0 0 0 12px var(--shade)}
+.wcat.hit .tag{background:var(--cat); color:#fff}
+.wcats{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:0 34px}
+.wcat{padding:22px 0 24px; border-bottom:1px solid var(--hair); break-inside:avoid}
+.wcat .tx{max-width:none; font-size:13.5px; line-height:1.6}
+.wcat ul{list-style:none; margin:12px 0 0; padding:0; display:grid; gap:7px}
+.wcat li{display:flex; align-items:baseline; gap:10px; font-size:13px; line-height:1.35}
+.wcat li a{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--hair)}
+.wcat li a:hover{color:var(--red); border-bottom-color:var(--red)}
+.wcat li .who{font-size:9.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); white-space:nowrap}
+.wtop{margin-top:30px}
+.wtop h3{
+  font-family:"Archivo Black",Impact,sans-serif; font-size:13px; letter-spacing:.06em; text-transform:uppercase;
+  margin:0 0 4px; display:flex; align-items:center; gap:8px;
+}
+.wtop h3 svg{width:15px; height:15px; fill:var(--red); stroke:var(--red); stroke-width:1.8}
+.wtop ol{list-style:none; margin:0; padding:0; counter-reset:n; display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:0 28px}
+.wtop li{counter-increment:n; display:flex; gap:12px; align-items:baseline; padding:12px 0; border-bottom:1px solid var(--hair)}
+.wtop li::before{content:counter(n,decimal-leading-zero); font-family:"Archivo Black",Impact,sans-serif; font-size:18px; color:var(--red); line-height:1}
+.wtop li a{color:var(--ink); text-decoration:none; font-size:14px; line-height:1.3; flex:1}
+.wtop li a:hover{color:var(--red)}
+.wtop li .n{font-size:10px; font-weight:700; color:var(--muted); letter-spacing:.06em; white-space:nowrap}
+.wtop.wskip h3 svg{fill:none; stroke:var(--ink); stroke-linecap:round}
+.wtop.wskip li::before{color:var(--muted)}
+.wfb{margin-top:34px; padding-top:22px; border-top:1px solid var(--ink)}
+.wfb h3{font-family:"Archivo Black",Impact,sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; margin:0 0 12px}
+.wfb .fbgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px 34px}
+.wfb table{width:100%; border-collapse:collapse; font-size:12.5px}
+.wfb th{text-align:left; font-size:9.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); padding:0 0 6px; border-bottom:1px solid var(--ink)}
+.wfb th.num, .wfb td.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+.wfb td{padding:6px 0; border-bottom:1px solid var(--hair); vertical-align:baseline}
+.wfb td .bar{display:inline-block; height:7px; border-radius:2px; vertical-align:middle; margin-right:6px}
+.wfb td .bar.l{background:var(--red)}
+.wfb td .bar.s{background:var(--muted); opacity:.55}
+.wfb .fbnote{font-size:11px; color:var(--muted); margin-top:8px}
+.wact{margin-top:26px; padding:18px 20px; background:var(--shade); border-radius:6px}
+.wact h3{font-family:"Archivo Black",Impact,sans-serif; font-size:13px; letter-spacing:.14em; text-transform:uppercase; margin:0 0 10px}
+.wact .tx{max-width:none; font-size:14px; line-height:1.65}
+
+.foot{background:var(--footer); color:var(--footer-ink); margin-top:30px; padding:44px 0 50px}
+.foot-grid{display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; align-items:center}
+.foot .wordmark{font-family:"Archivo Black",Impact,sans-serif; font-size:19px; letter-spacing:.02em; text-transform:uppercase}
+.foot .note{font-size:10px; font-weight:600; letter-spacing:.16em; text-transform:uppercase; opacity:.62}
+</style>
+<div class="sheet" id="top">
+<div class="shell">
+  <div class="top">
+    <span class="wordmark">ADUX&nbsp;DAILY</span>
+    <nav class="topnav" aria-label="Sections">
+      <a href="index.html" aria-current="page">Daily</a>
+      <a href="weekly.html">Weekly</a>
+      <a href="my.html">My &#9829;<span class="badge" id="mybadge"></span></a>
+    </nav>
+    <span class="ctrls">
+      <button type="button" class="menubtn" id="menubtn" aria-expanded="false" aria-label="Settings">
+        <svg viewBox="0 0 16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+      </button>
+      <div class="menu" id="menu" hidden>
+        <div><span class="mlabel">Language</span>
+          <span class="langsw" role="group" aria-label="Language">
+            <button type="button" data-set="en" aria-pressed="false">EN</button>
+            <button type="button" data-set="zh" aria-pressed="false">中文</button>
+            <button type="button" data-set="ko" aria-pressed="false">한국어</button>
+          </span>
+        </div>
+        <div><span class="mlabel">Theme</span>
+          <button type="button" class="themesw" id="themesw" aria-label="Toggle colour theme">Dark</button>
+        </div>
+        <div class="menu-team">
+          <span class="dedication">for DC Advanced UX Team.</span>
+          <span class="team-names">Vivi &middot; Yohan &middot; Libby &middot; Lim<br>Jisu &middot; Katey &middot; Anna</span>
+        </div>
+      </div>
+    </span>
+  </div>
+  <header class="masthead">
+    <h1>Latest News</h1>
+  </header>
+  <div class="fwrap"><nav class="filters" aria-label="Category filter">
+    <button type="button" data-f="" aria-pressed="true">All</button>
+    <button type="button" data-f="micromobility" style="--cat:#E5342A" aria-pressed="false">Micromobility</button>
+    <button type="button" data-f="cockpit" style="--cat:#7B5CF0" aria-pressed="false">Cockpit</button>
+    <button type="button" data-f="interaction" style="--cat:#17A472" aria-pressed="false">Interaction</button>
+    <button type="button" data-f="ai" style="--cat:#DB3A9C" aria-pressed="false">AI</button>
+    <button type="button" data-f="design" style="--cat:#E07A18" aria-pressed="false">Design</button>
+    <button type="button" data-f="visual" style="--cat:#2E6BE6" aria-pressed="false">Visual</button>
+    <button type="button" data-f="industrial" style="--cat:#B08900" aria-pressed="false">Industrial</button>
+    <button type="button" data-f="motion" style="--cat:#0FA3B1" aria-pressed="false">Motion</button>
+    <button type="button" data-f="realtime" style="--cat:#8A2BE2" aria-pressed="false">Realtime</button>
+  </nav></div>
+<section class="day" id="d2026-12-14"><div class="band"><div class="col lead"><article class="a-lead" data-tag="interaction" data-id="2026-12-14-1"><figure class="ph ph-lead fb" style="background:#17A472;color:#fff"><span>Interaction</span></figure><span class="tagrow" style="--cat:#17A472"><span class="tag">Interaction</span></span><h3 class="hl">Android Auto: maps fill the round screen</h3><p class="tx en">The May redesign is on cars in the beta. On a Mini Cooper Countryman the map fills the round glass, and the music player sits along the bottom edge instead of in its own window. Material 3 Expressive stretches Google Maps to the shape of the screen, so an Audi A1 and the Mini no longer share one rectangle. Quick Settings and a Gemini button are in. The widgets described in May, contacts and a garage door, are not confirmed in this first wave. One driver saw light mode follow the headlights.</p><p class="tx zh">五月那版界面已经出现在测试车的屏幕上。Mini Cooper Countryman的圆形玻璃被地图铺满，音乐条贴着下沿，不再占一个单独的窗口。Material 3 Expressive让谷歌地图去贴屏幕的形状，奥迪A1和这台Mini不再共用一块矩形。快捷设置和Gemini按钮在。五月说过的小组件，联系人和车库门，这一波还不能确认。有一位驾驶者看到浅色模式跟着大灯一起切换。</p><p class="tx ko">5월에 보여 준 디자인이 베타 차량의 화면에 올라와 있다. 미니 쿠퍼 컨트리맨에서는 지도가 둥근 유리를 채우고, 음악 재생은 별도 창이 아니라 아래 가장자리에 붙는다. 머티리얼 3 익스프레시브는 구글 지도를 화면 모양에 맞추므로, 아우디 A1과 미니는 더 이상 같은 직사각형을 쓰지 않는다. 빠른 설정과 제미니 버튼은 들어 있다. 5월에 말한 위젯, 연락처와 차고 문은 이번 첫 파동에서 확인되지 않았다. 한 운전자는 라이트 모드가 헤드라이트를 따라가는 것을 봤다.</p><span class="acts"><a class="src" href="https://www.theverge.com/tech/1054724/android-auto-redesign-beta" target="_blank" rel="noopener">The Verge &rarr;</a><button type="button" class="heart" data-id="2026-12-14-1" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-1" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article><div class="duo"><article class="a-duo" data-tag="motion" data-id="2026-12-14-2"><a class="vid" href="https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/" target="_blank" rel="noopener" aria-label="Watch the video"><figure class="ph ph-duo fb" style="background:#0FA3B1;color:#fff"><span>Motion</span><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></figure></a><span class="tagrow" style="--cat:#0FA3B1"><span class="tag">Motion</span></span><h3 class="hl">Yo Collage: the yo-yo changes hands</h3><p class="tx en">A yo-yo is the object, and it keeps changing hands. Clara Lehmann and Jonathan Lacocque at Coat of Arms cut a director's version for Adobe Creative Cloud Pro: live action, stock, 2D, cel, 3D and compositing, with AI used to push the idea before the frames. Alessandro Novelli leads the animation. The yo-yo is the excuse for a stack of techniques that never settle into one look. Ben Bavonese at Limes &amp; Cherries scores it.</p><p class="tx zh">悠悠球是那件物体，它一直在换手。Coat of Arms的Clara Lehmann和Jonathan Lacocque为Adobe Creative Cloud Pro剪了一版导演剪辑：实拍、素材、二维、赛璐璐、三维和合成，AI用在出格之前把想法往前推。Alessandro Novelli负责主动画。悠悠球是借口，好让一叠技法始终不收成同一种样子。</p><p class="tx ko">요요는 그 사물이고, 계속 손을 바꾼다. 코트 오브 암스의 클라라 레만과 조너선 라코크가 어도비 크리에이티브 클라우드 프로를 위해 디렉터스 컷을 잘랐다. 실사, 스톡, 2D, 셀, 3D, 합성. AI는 프레임 전에 아이디어를 미는 데 쓰인다. 알레산드로 노벨리가 애니메이션을 이끈다. 요요는 핑계다. 기법의 더미가 한 가지 모습으로 가라앉지 않게 하려고. 음악은 라임스 앤드 체리스의 벤 바보네세.</p><span class="acts"><a class="src" href="https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/" target="_blank" rel="noopener">STASH &rarr;</a><a class="src vlink" href="https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/" target="_blank" rel="noopener">&#9654; Watch</a><button type="button" class="heart" data-id="2026-12-14-2" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-2" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article><article class="a-duotx" data-tag="ai" data-id="2026-12-14-3"><span class="tagrow" style="--cat:#DB3A9C"><span class="tag">AI</span></span><h3 class="hl">V9: the picture appears as you type</h3><p class="tx en">The prompt bar draws a picture while the sentence is still being typed. V9 is the default, and the live preview updates as the words, parameters and settings change. It will not run if an image or a seed is attached. The model holds paragraph-length type and simple diagrams. Thinking is a switch under the Imagine bar, or the flag --thinking. A 4K upscaler replaces the old 2K pair and stays closer to the small frame. Patterns can repeat on one axis only, with --tile x or --tile y.</p><p class="tx zh">提示栏在句子还没打完时就开始画。V9是默认模型，实时预览会跟着文字、参数和设置一起变。附上图片或种子，它就不跑。模型能撑住一段长度的文字和简单的图解。Thinking是Imagine栏下面的开关，也可以写--thinking。4K放大换掉原来的一对2K，并且更贴着那张小图。图案可以只沿一个轴重复，用--tile x或--tile y。</p><p class="tx ko">프롬프트 바가 문장이 아직 써지는 동안 그림을 그린다. V9이 기본이고, 라이브 프리뷰는 단어, 파라미터, 설정이 바뀔 때마다 갱신된다. 이미지나 시드가 붙으면 돌지 않는다. 모델은 문단 길이의 글자와 간단한 도표를 붙든다. Thinking은 이매진 바 아래의 스위치이거나 --thinking 플래그다. 4K 업스케일러가 예전 2K 쌍을 대신하고, 작은 프레임에 더 가깝게 남는다. 패턴은 --tile x 또는 --tile y로 한 축만 반복할 수 있다.</p><span class="acts"><a class="src" href="https://www.midjourney.com/updates" target="_blank" rel="noopener">Midjourney &rarr;</a><button type="button" class="heart" data-id="2026-12-14-3" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-3" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article></div></div><div class="col mid"><article class="a-mid" data-tag="realtime" data-id="2026-12-14-4"><figure class="ph ph-mid fb" style="background:#8A2BE2;color:#fff"><span>Realtime</span></figure><span class="tagrow" style="--cat:#8A2BE2"><span class="tag">Realtime</span></span><h3 class="hl">Linebound: one draws, the other jumps</h3><p class="tx en">One player draws the floor while the other has to land on it. In Linebound the Artist sketches platforms onto a living sketchbook as the level is happening, and Sketch, a pencil character, jumps them. Fifteen hand-made levels, crayon-coloured platforms, doodled creatures. Playing it online needs Steam Remote Play Together or Parsec. The interface is the drawing itself: a line becomes collision the moment it is put down.</p><p class="tx zh">一个玩家画地板，另一个得落在上面。Linebound里，Artist在关卡进行的时候把平台画进一本还活着的速写本，铅笔小人Sketch去跳。十五个手做的关卡，蜡笔颜色的平台，涂鸦出来的生物。线上要靠Steam Remote Play Together或Parsec。界面就是那幅画：一条线放下的那一刻就变成碰撞。</p><p class="tx ko">한 사람은 바닥을 그리고, 다른 사람은 그 위에 착지해야 한다. 라인바운드에서 아티스트는 레벨이 진행되는 동안 살아있는 스케치북에 발판을 그리고, 연필 캐릭터 스케치가 그 위를 뛴다. 손으로 만든 레벨 열다섯, 크레용 색의 발판, 낙서된 생물. 온라인은 스팀 리모트 플레이 투게더나 파섹이 필요하다. 인터페이스는 그림 자체다. 선은 놓이는 순간 충돌이 된다.</p><span class="acts"><a class="src" href="https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time" target="_blank" rel="noopener">80 Level &rarr;</a><button type="button" class="heart" data-id="2026-12-14-4" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-4" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article><article class="a-mid" data-tag="visual" data-id="2026-12-14-5"><figure class="ph ph-mid fb" style="background:#2E6BE6;color:#fff"><span>Visual</span></figure><span class="tagrow" style="--cat:#2E6BE6"><span class="tag">Visual</span></span><h3 class="hl">Graze: a mono thinks, a round face eats</h3><p class="tx en">Two typefaces split one sentence. Studio NARI rebuilt Graze around "We think. You eat." The thinking half is STK Earl Mono, a typewriter face, and the eating half is Focal Maxi, soft and round, with Serrif Condensed in support. Each range pairs a dark and a light taken from the flavour. Split ticker tapes run a functional line beside an emotional one, and hyperreal renders treat the snack like an object. Sheepy, a geometric mascot, stands in for the old Grazers. The packs returned in public over 100 days.</p><p class="tx zh">两种字体把一句话切开。Studio NARI按“We think. You eat.”重做了Graze。思考的一半是打字机字体STK Earl Mono，吃的一半是又软又圆的Focal Maxi，Serrif Condensed垫在后面。每个系列用一组深色和浅色，颜色从口味本身来。切开的跑马灯一边走功能，一边走情绪。几何吉祥物Sheepy代替从前的Grazers。</p><p class="tx ko">서체 둘이 한 문장을 가른다. 스튜디오 나리는 그레이즈를 “We think. You eat.” 위에 다시 쌓았다. 생각 쪽은 타자기 서체 STK Earl Mono, 먹는 쪽은 부드럽고 둥근 Focal Maxi, 뒤에는 Serrif Condensed. 각 라인은 맛에서 가져온 어두운 색과 밝은 색을 한 쌍으로 쓴다. 갈라진 티커는 기능 문장과 감정 문장을 나란히 돌리고, 극사실 렌더는 간식을 물건처럼 다룬다. 기하 마스코트 쉬피가 옛 그레이저를 대신한다.</p><span class="acts"><a class="src" href="https://www.studionari.co.uk/projects/graze" target="_blank" rel="noopener">Studio NARI &rarr;</a><button type="button" class="heart" data-id="2026-12-14-5" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-5" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article></div><div class="col side"><article class="a-side" data-tag="interaction" data-id="2026-12-14-6"><figure class="ph ph-side fb" style="background:#17A472;color:#fff"><span>Interaction</span></figure><span class="tagrow" style="--cat:#17A472"><span class="tag">Interaction</span></span><h3 class="hl">KO-Amp: one dial piles on the effects</h3><p class="tx en">The effect is a genre, not a chain you can edit. Teenage Engineering's KO-Amp 35, the EP-35, has a dial of presets, blues, indie, twang, and a second dial for how far that preset goes. Twang starts as compressed country and becomes surf reverb. Indie stacks drive, reverb, tremolo and flanger, and the flanger cannot be pulled out. A $99 footswitch of two round buttons, usable by hand or foot, tilts as an expression pedal and is the only way to open the looper. The amp is $399 and 35 watts.</p><p class="tx zh">效果是一种风格，不是你可以拆开的效果链。Teenage Engineering的KO-Amp 35用一只旋钮选预设：布鲁斯、独立、乡村颤音，第二只旋钮决定这个预设走多远。Twang从压缩的乡村开始，转到冲浪混响。Indie把过载、混响、颤音和镶边叠上去，镶边拿不掉。99美元的脚踏是两颗圆按钮，手或脚都能用，前后倾当作表情踏板，也是打开循环录音的唯一办法。音箱本身399美元，35瓦。</p><p class="tx ko">이펙트는 편집할 수 있는 체인이 아니라 장르다. 틴에이지 엔지니어링의 KO-Amp 35, EP-35는 프리셋 다이얼이 있다. 블루스, 인디, 트왕. 두 번째 다이얼은 그 프리셋이 어디까지 가는지다. 트왕은 압축된 컨트리에서 시작해 서프 리버브가 된다. 인디는 드라이브, 리버브, 트레몰로, 플랜저를 쌓고, 플랜저는 빼낼 수 없다. 99달러 풋스위치는 둥근 버튼 두 개다. 손이나 발로 쓰고, 기울이면 익스프레션, 루퍼는 이것만 연다. 앰프는 399달러, 35와트.</p><span class="acts"><a class="src" href="https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review" target="_blank" rel="noopener">The Verge &rarr;</a><button type="button" class="heart" data-id="2026-12-14-6" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-6" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article><article class="a-side" data-tag="motion" data-id="2026-12-14-7"><a class="vid" href="https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/" target="_blank" rel="noopener" aria-label="Watch the video"><figure class="ph ph-side fb" style="background:#0FA3B1;color:#fff"><span>Motion</span><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></figure></a><span class="tagrow" style="--cat:#0FA3B1"><span class="tag">Motion</span></span><h3 class="hl">Audi F1: the smoke is built, then moved</h3><p class="tx en">Every still is a 3D car, and the smoke is simulated before anything moves. Javier Vallejo at JVG in Madrid built a director's cut for the Audi Revolut F1 Team around the Barcelona-Catalunya Grand Prix. Houdini owns the smoke, so each scene's density is set by hand. AI then animates about half the shots, keeping the stills' look instead of inventing a new one. The score is in-house, and the effects sit in it as another instrument. The agency is OMC, through Mushroom.</p><p class="tx zh">每一张静帧都是一辆三维的车，烟在任何东西动起来之前就模拟好了。马德里JVG的Javier Vallejo为奥迪Revolut F1车队做了巴塞罗那-加泰罗尼亚大奖赛的导演剪辑。烟归Houdini，每一场的浓度是手定的。然后AI去动大约一半的镜头，保住静帧的样子，而不是另造一种。配乐在工作室内部完成，效果声在曲子里像又一件乐器。代理是OMC，经Mushroom。</p><p class="tx ko">모든 스틸은 3D 차이고, 연기는 무엇이 움직이기 전에 시뮬레이션된다. 마드리드 JVG의 하비에르 바예호가 아우디 레볼루트 F1 팀을 위해 바르셀로나-카탈루냐 그랑프리 디렉터스 컷을 만들었다. 연기는 후디니 것이고, 장면마다 밀도는 손으로 정해진다. 그다음 AI가 샷의 약 절반을 움직이되, 새 그림을 만들지 않고 스틸의 모습을 유지한다. 스코어는 내부에서 만들고, 효과음은 또 하나의 악기처럼 그 안에 앉는다. 에이전시는 OMC, 머셔룸을 통한다.</p><span class="acts"><a class="src" href="https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/" target="_blank" rel="noopener">STASH &rarr;</a><a class="src vlink" href="https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/" target="_blank" rel="noopener">&#9654; Watch</a><button type="button" class="heart" data-id="2026-12-14-7" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-7" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article><article class="a-side" data-tag="interaction" data-id="2026-12-14-8"><figure class="ph ph-side fb" style="background:#17A472;color:#fff"><span>Interaction</span></figure><span class="tagrow" style="--cat:#17A472"><span class="tag">Interaction</span></span><h3 class="hl">Speaker 2 Pro: the face is from the car</h3><p class="tx en">A 2.73-inch circle on a 165 mm metal ball shows a clock, a music visual or a pet, and the faces are the ones Xiaomi already uses in its cars. Mic, volume and play marks ring the glass like an instrument dial. The clock numerals are chunky and candy-coloured. The sphere is nano UV metal, no fabric, in grey, silver or cherry-blossom pink, about 1.2 kg. An optional tulip pedestal holds it. One sentence to Super XiaoAi can dim the lights, set the air-con and drop the volume. China, 599 yuan, pedestal separate.</p><p class="tx zh">165毫米的金属球上，一块2.73英寸的圆可以显示时钟、音乐画面或一只宠物，那些表情是小米已经用在车上的脸。麦克风、音量和播放的记号围着玻璃，像一只仪表的刻度。时钟的数字又粗又像糖果色。球体是纳米UV金属漆，没有织物，灰色、银色或樱花粉，大约1.2公斤。可选的郁金香底座托着它。对超级小爱说一句话，可以调暗灯、设定空调、把音量降下来。中国在售，599元，底座另买。</p><p class="tx ko">165mm 금속 공 위의 2.73인치 원은 시계, 음악 비주얼, 또는 펫을 보여주고, 그 얼굴은 샤오미가 이미 차에 쓰는 표정이다. 마이크, 볼륨, 재생 표시가 유리를 계기판 다이얼처럼 두른다. 시계 숫자는 두툼하고 사탕색이다. 구체는 나노 UV 금속이고 천은 없으며, 회색, 은색, 벚꽃 분홍, 약 1.2kg이다. 선택인 튤립 받침대가 받친다. 슈퍼 샤오아이에게 한 문장이면 조명, 에어컨, 볼륨이 같이 움직인다. 중국, 599위안.</p><span class="acts"><a class="src" href="https://www.yankodesign.com/2026/12/13/xiaomis-smart-speaker-2-pro-looks-like-a-homepod-mini-that-grew-a-personality/" target="_blank" rel="noopener">Yanko Design &rarr;</a><button type="button" class="heart" data-id="2026-12-14-8" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-8" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article></div></div><div class="rest"><article class="a-foot" data-tag="interaction" data-id="2026-12-14-9"><figure class="ph ph-foot fb" style="background:#17A472;color:#fff"><span>Interaction</span></figure><span class="tagrow" style="--cat:#17A472"><span class="tag">Interaction</span></span><h3 class="hl">SN30 Pro: the dongle sticks to the back</h3><p class="tx en">The USB receiver lives on the controller. 8BitDo's SN30 Pro 2.4G keeps the Super Nintendo outline, about 5.7 inches wide and 4.4 ounces, in clear black or white. The 2.4 GHz dongle snaps to the back on a magnet. The D-pad is tuned for a harder click. The sticks read with TMR magnetic sensors and sit in wear rings. Polling is 1,000 Hz over the dongle or USB-C, and the battery is rated for 30 hours. $34.99, and this edition is Windows 10 1903 and newer. The Bluetooth twin is the one that also speaks to a Switch.</p><p class="tx zh">USB接收器就住在手柄上。8BitDo的SN30 Pro 2.4G留着超级任天堂的轮廓，大约5.7英寸宽、4.4盎司，透明黑或透明白。2.4 GHz接收器靠磁铁吸在背面。方向键被调成更重的一响。摇杆用TMR磁感应，外面有耐磨环。接收器或USB-C都是1000 Hz回报率，电池标称30小时。34.99美元，这一版是Windows 10 1903及更新版本。能连Switch的是蓝牙那一只。</p><p class="tx ko">USB 수신기는 컨트롤러 위에 산다. 8BitDo SN30 Pro 2.4G는 슈퍼 닌텐도 윤곽을 유지하고, 너비 약 5.7인치, 4.4온스, 투명 검정 또는 하양이다. 2.4GHz 동글은 자석으로 뒤에 붙는다. D패드는 더 단단한 클릭에 맞춰져 있다. 스틱은 TMR 자기 센서로 읽고, 마모 링 안에 앉는다. 동글이나 USB-C 모두 폴링 1000Hz, 배터리는 30시간으로 적혀 있다. 34.99달러, 윈도우 10 1903 이상. 스위치는 블루투스 쪽이 맡는다.</p><span class="acts"><a class="src" href="https://www.yankodesign.com/2026/12/13/8bitdo-brings-snes-style-to-pc-gaming-without-the-cord/" target="_blank" rel="noopener">Yanko Design &rarr;</a><button type="button" class="heart" data-id="2026-12-14-9" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-9" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article><article class="a-foot" data-tag="micromobility" data-id="2026-12-14-10"><figure class="ph ph-foot fb" style="background:#E5342A;color:#fff"><span>Micromobility</span></figure><span class="tagrow" style="--cat:#E5342A"><span class="tag">Micromobility</span></span><h3 class="hl">XMAX: a hole where the hub should be</h3><p class="tx en">The rear wheel is a ring. MWM Custom in Jakarta took a Yamaha XMAX 250 and, in a 30-day build that ran to 32, replaced the fork with a swingarm and opened the rear wheel until the hub was gone. Green structure shows through silver panels. The bars point inward, and cyan light sits in the cockpit they frame. It placed second at Kustomfest 2026 in Yogyakarta. An earlier XMAX custom, the M-MAX, had already borrowed the Yamaha Y/AI from Tokyo Override. How this hubless wheel is driven is not on the page.</p><p class="tx zh">后轮是一只环。雅加达的MWM Custom拿了一台雅马哈XMAX 250，30天的挑战做到第32天，用摇臂换掉前叉，把后轮打开到轮毂消失。绿色的结构从银色面板后面露出来。车把朝内指，它们框出的座舱里有青色的灯。它在日惹Kustomfest 2026的改装车展上拿了第二。更早的M-MAX已经借过《Tokyo Override》里的雅马哈Y/AI。这只无毂轮怎么驱动，页面上没有写。</p><p class="tx ko">뒷바퀴는 고리다. 자카르타의 MWM 커스텀은 야마하 XMAX 250을 가져와, 30일 빌드를 32일까지 끌고 가며 포크를 스윙암으로 바꾸고 허브가 사라질 때까지 뒷바퀴를 열었다. 녹색 구조가 은색 패널 사이로 보인다. 바는 안쪽을 가리키고, 그 바가 프레임한 콕핏에 시안 조명이 앉는다. 욕야카르타 쿠스텀페스트 2026에서 2위. 앞선 M-MAX는 도쿄 오버라이드의 야마하 Y/AI를 빌렸다. 구동 방식은 페이지에 없다.</p><span class="acts"><a class="src" href="https://www.yankodesign.com/2026/12/13/a-yamaha-xmax-scooter-just-became-a-custom-hubless-alien-spaceship/" target="_blank" rel="noopener">Yanko Design &rarr;</a><button type="button" class="heart" data-id="2026-12-14-10" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-10" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article><article class="a-foot" data-tag="realtime" data-id="2026-12-14-11"><figure class="ph ph-foot fb" style="background:#8A2BE2;color:#fff"><span>Realtime</span></figure><span class="tagrow" style="--cat:#8A2BE2"><span class="tag">Realtime</span></span><h3 class="hl">High-rises: grime is a map, not a tile</h3><p class="tx en">Grime is generated per building, then it tints the tile. Andrea Riccardi's procedural generator builds Chinese residential towers in Houdini and brings them into Unreal through a C++ plugin he wrote as if it were a production tool. Materials blend a Base, a Blend and an optional Replace, driven by baked occlusion and that per-building grime map, so rust sits on a rail joint without a repeating patch. Age, Dirt and Rust are the Substance knobs. The same graph exports the mixmap the shader expects.</p><p class="tx zh">污渍按每一栋楼生成，然后再去染瓷砖。Andrea Riccardi的程序生成器在Houdini里搭中国住宅塔楼，再用他自己写成生产工具的C++插件送进Unreal。材质在Base、Blend和可选的Replace之间混合，驱动力是烘焙的遮蔽和那张按楼生成的污渍图，所以锈长在栏杆接头上，不会出现一块重复的贴片。Age、Dirt、Rust是Substance里的旋钮。</p><p class="tx ko">때은 건물마다 생성되고, 그다음 타일을 물들인다. 안드레아 리카르디의 절차 생성기는 후디니에서 중국 주거 타워를 만들고, 제작 도구처럼 쓴 C++ 플러그인으로 언리얼에 넣는다. 머티리얼은 Base, Blend, 선택인 Replace를 섞고, 구운 오클루전과 건물별 때 맵이 그것을 민다. 그래서 녹은 난간 이음에 앉고, 반복되는 패치는 없다. Age, Dirt, Rust가 서브스턴스 노브다. 같은 그래프가 셰이더가 기대하는 믹스맵을 내보낸다.</p><span class="acts"><a class="src" href="https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5" target="_blank" rel="noopener">80 Level &rarr;</a><button type="button" class="heart" data-id="2026-12-14-11" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-11" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article><article class="a-foot" data-tag="design" data-id="2026-12-14-12"><figure class="ph ph-foot fb" style="background:#E07A18;color:#fff"><span>Design</span></figure><span class="tagrow" style="--cat:#E07A18"><span class="tag">Design</span></span><h3 class="hl">Living skin: headlights open like eyelids</h3><p class="tx en">Headlights open like eyelids. designboom's survey of a car's surface starts with BMW's 2008 GINA, fabric over a moving frame under Chris Bangle, the spoiler rising from under the cloth. Alive Geometry on the 2016 Vision Next 100 brings the idea inside: triangles that move so the cabin can answer the driver. Esther Mahlangu's i5 Flow NOSTOKANA uses 1,349 sections of electronic film, pigment shifting without a glowing screen. The iX3 Flow Edition puts that film in the hood.</p><p class="tx zh">大灯像眼皮一样睁开。从宝马2008年的GINA写起：Chris Bangle手下，织物蒙在会动的骨架上，尾翼从布下面升起来。2016年Vision Next 100的Alive Geometry把这件事带进座舱：三角形会动，车内可以回答驾驶者。Esther Mahlangu的i5 Flow NOSTOKANA用1349块电子薄膜，颜料在动，没有发光屏。iX3 Flow把这种膜放进发动机盖。</p><p class="tx ko">헤드라이트는 눈꺼풀처럼 열린다. 디자인붐이 차의 표면을 따라간 글은 2008년 BMW GINA에서 시작한다. 크리스 뱅글 아래, 움직이는 프레임 위의 직물, 스포일러는 천 아래에서 올라온다. 2016 비전 넥스트 100의 얼라이브 지오메트리는 그 생각을 실내로 가져온다. 삼각형이 움직여 캐빈이 운전자에게 답할 수 있다. 에스더 말랑구의 i5 플로 노스토카나는 전자 필름 1349구역이다. 안료가 화면 없이 움직인다. iX3 플로는 그 필름을 후드에 넣는다.</p><span class="acts"><a class="src" href="https://www.designboom.com/technology/car-breathe-bend-change-color-evolution-living-automotive-skin/" target="_blank" rel="noopener">designboom &rarr;</a><button type="button" class="heart" data-id="2026-12-14-12" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-12" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article><article class="a-foot" data-tag="visual" data-id="2026-12-14-13"><figure class="ph ph-foot fb" style="background:#2E6BE6;color:#fff"><span>Visual</span></figure><span class="tagrow" style="--cat:#2E6BE6"><span class="tag">Visual</span></span><h3 class="hl">The Leap: 380 metres of neon, nine pieces</h3><p class="tx en">Seventeen metres of open frame, drawn in LED neon. Atelier Haute Cuisine, Bernd Tyskens and Benny Conings, set The Leap on the Amstel in front of the H'ART Museum for the Amsterdam Light Festival. 380 metres of neon follow powder-coated steel. Nine modules were lifted in and joined on site. The platforms step upward and stop at an overhang, the pause before a dive. It stays up from 26 November 2026 through 17 January 2027. The drawing is the structure. There is no skin over the line.</p><p class="tx zh">十七米的敞开框架，用LED霓虹画出来。Atelier Haute Cuisine的Bernd Tyskens和Benny Conings为阿姆斯特丹灯光节，把The Leap放在Amstel河上、H'ART博物馆前面。380米霓虹沿着粉末喷涂的钢走。九个模块吊上去，在现场接起来。平台一级级升高，停在一块悬挑上，那是跳下去之前的停顿。它从2026年11月26日留到2027年1月17日。</p><p class="tx ko">17미터의 열린 프레임을 LED 네온으로 그렸다. 아틀리에 오트 퀴진의 베른트 티스컨스와 베니 코닝스가 암스테르담 라이트 페스티벌을 위해 The Leap을 암스텔 강, H'ART 미술관 앞에 세웠다. 네온 380미터가 분체 도장 강재를 따라간다. 모듈 아홉을 들어 올려 현장에서 이었다. 발판은 계단처럼 올라가다 오버행에서 멈춘다. 다이빙 전의 멈춤. 2026년 11월 26일부터 2027년 1월 17일까지 서 있다. 그림이 구조다. 선 위에 껍질은 없다.</p><span class="acts"><a class="src" href="https://www.designboom.com/art/17-meter-tall-led-neon-diving-tower-atelier-haute-cuisine-amsterdam-amstel-river-leap/" target="_blank" rel="noopener">designboom &rarr;</a><button type="button" class="heart" data-id="2026-12-14-13" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-13" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article><article class="a-foot" data-tag="visual" data-id="2026-12-14-14"><figure class="ph ph-foot fb" style="background:#2E6BE6;color:#fff"><span>Visual</span></figure><span class="tagrow" style="--cat:#2E6BE6"><span class="tag">Visual</span></span><h3 class="hl">MOXIE: Grexian holds the season together</h3><p class="tx en">Grexian is a display face built for a poster, not a caption. REUNION's identity for MOXIE Theatre takes hand-set playbills, zines and street flyers, then holds them with one logotype so each production can change temperature. Risograph grain and photocopy contrast sit on the posters and in the motion loops. The face does the anchoring: headlines stay recognisable when a show's art direction moves. The project notes live on Visuelle. This is the system around that face.</p><p class="tx zh">Grexian是为海报做的展示字体，不是说明文字。REUNION给MOXIE Theatre的识别从手排的戏单、独立杂志和街头传单来，再用一个标志把它们按住，于是每一出戏可以换温度。孔版的颗粒和复印的对比落在海报上，也落在动态循环里。字体负责锚定：一出戏的美术方向换了，标题仍然认得出来。项目笔记在Visuelle。这里写的是围着这款字体的那套系统。</p><p class="tx ko">그렉시안은 캡션이 아니라 포스터를 위해 만든 디스플레이 서체다. 리유니언이 MOXIE 시어터를 위해 만든 아이덴티티는 손으로 조판한 플레이빌, 진, 거리 전단에서 오고, 로고타입 하나로 붙잡아 각 작품이 온도를 바꿀 수 있게 한다. 리소그래프의 입자와 복사본의 대비가 포스터와 모션 루프 위에 앉는다. 서체가 닻이다. 작품의 아트 디렉션이 움직여도 헤드라인은 알아본다. 프로젝트 노트는 비주엘에 있다. 여기 적은 것은 그 서체를 둘러싼 시스템이다.</p><span class="acts"><a class="src" href="https://abduzeedo.com/moxie-theatre-zine-driven-brand-identity-reunion/" target="_blank" rel="noopener">abduzeedo &rarr;</a><button type="button" class="heart" data-id="2026-12-14-14" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-14" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article><article class="a-foot" data-tag="ai" data-id="2026-12-14-15"><figure class="ph ph-foot fb" style="background:#DB3A9C;color:#fff"><span>AI</span></figure><span class="tagrow" style="--cat:#DB3A9C"><span class="tag">AI</span></span><h3 class="hl">LUNA: describe a knob, get the panel</h3><p class="tx en">You describe a knob and the panel arrives. UA Universe, in public beta, lets a coding agent build Add-Ons inside LUNA from plain language. The sample line is "Create an ideal one-knob vocal chain." After that you pick a theme and move the controls. MIDI Creator writes chords, arpeggios or a Euclidean rhythm in key, and shows a preview before anything lands on the track. Two Timer A/Bs two plugin chains on the inserts and can hide which one you are hearing.</p><p class="tx zh">你描述一只旋钮，面板就来了。公开测试里的UA Universe让编程代理用白话在LUNA里做Add-On。示例那句是“做一条理想的单旋钮人声链”。然后你选一个主题，再去挪那些控件。MIDI Creator按调写出和弦、琶音或欧几里得节奏，在任何东西落到音轨之前先给预览。Two Timer在插入槽上把两条插件链做A/B，还可以把你正在听的那一条藏起来。</p><p class="tx ko">노브를 말로 적으면 패널이 도착한다. 공개 베타의 UA 유니버스는 코딩 에이전트가 평범한 말로 LUNA 안에 애드온을 만들게 한다. 예시 문장은 “이상적인 노브 하나의 보컬 체인을 만들어라.” 그다음 테마를 고르고 컨트롤을 옮긴다. MIDI 크리에이터는 키에 맞춰 코드, 아르페지오, 유클리드 리듬을 쓰고, 트랙에 닿기 전에 프리뷰를 보여 준다. 투 타이머는 인서트에서 플러그인 체인 둘을 A/B 하고, 지금 듣는 쪽이 어느 것인지 숨길 수 있다.</p><span class="acts"><a class="src" href="https://universe.uaudio.com/" target="_blank" rel="noopener">Universal Audio &rarr;</a><button type="button" class="heart" data-id="2026-12-14-15" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-15" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article><article class="a-foot" data-tag="industrial" data-id="2026-12-14-16"><figure class="ph ph-foot fb" style="background:#B08900;color:#fff"><span>Industrial</span></figure><span class="tagrow" style="--cat:#B08900"><span class="tag">Industrial</span></span><h3 class="hl">Unsecretary: ornament from empty houses</h3><p class="tx en">Ornament is the drawing, not a trim stuck on after. Andrejs Sosenko, at the University of Gothenburg, photographed vacant timber and masonry houses in his Latvian hometown in the summer of 2026 and cut those profiles into a secretary desk. Local timber, made in the school's workshop. The piece treats a pattern on wood as something that can still carry a place, the way a moulding once told you which street you were on. The desk is the record of the buildings.</p><p class="tx zh">纹样是画，不是事后贴上去的饰边。哥德堡大学的Andrejs Sosenko在2026年夏天拍下家乡拉脱维亚那些空着的木屋和砖石房子，把那些轮廓切进一张写字柜。本地木材，在学校工坊里做。这件作品把木头上的图案当成还能带走一个地方的东西，就像线脚曾经告诉你这是哪一条街。桌子是那些房子的记录。</p><p class="tx ko">장식은 그림이지, 나중에 붙인 트림이 아니다. 예테보리 대학교의 안드레이스 소센코는 2026년 여름 라트비아 고향의 빈 목조 집과 조적 집을 찍고, 그 윤곽을 비서 책상으로 잘랐다. 지역 목재, 학교 공방에서 만들었다. 이 작품은 나무 위의 패턴이 아직도 장소를 실어 나를 수 있다고 본다. 몰딩이 한때 어느 거리인지 알려 주던 방식이다. 책상은 그 건물들의 기록이다.</p><span class="acts"><a class="src" href="https://www.designboom.com/design/architectural-ornament-wooden-secretary-desk-historic-latvian-homes-andrejs-sosenko/" target="_blank" rel="noopener">designboom &rarr;</a><button type="button" class="heart" data-id="2026-12-14-16" aria-pressed="false" aria-label="Like"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg><span class="cnt"></span></button><button type="button" class="skip" data-id="2026-12-14-16" aria-pressed="false" aria-label="Not for me" title="Not for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span class="cnt"></span></button></span><span class="adate">2026-12-14</span></article></div></section><div class="datebar"><a class="arrow" href="20261211.html" aria-label="Previous edition">&larr;</a><button type="button" class="cur" id="calbtn" aria-expanded="false" aria-haspopup="dialog"><svg viewBox="0 0 16 16"><rect x="2" y="3" width="12" height="11" rx="1.5"/><path d="M2 7h12M5 1.5v3M11 1.5v3"/></svg>Mon 14 Dec 2026</button><a class="arrow" aria-disabled="true">&rarr;</a><div class="cal" id="cal" hidden role="dialog" aria-label="Pick an edition"></div></div>
+  <a class="morebar" href="#top">Back to top &uarr;</a>
+</div>
+</div>
+<footer class="foot"><div class="shell foot-grid">
+  <span class="wordmark">ADUX Daily</span>
+  <span class="note">Curated by Claude</span>
+</div></footer>
+<script>window.ADUX_LIKE_API="https://adux-likes.kinomeartemis.workers.dev";</script><script>
+(function(){
+  var root=document.documentElement;
+  var btns=[].slice.call(document.querySelectorAll('.langsw button'));
+  var sw=document.getElementById('themesw');
+  var mb=document.getElementById('menubtn'), menu=document.getElementById('menu');
+
+  /* ---- language: stored choice, else the device language ---- */
+  function applyLang(l,store){
+    root.setAttribute('data-lang',l);
+    btns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.set===l));});
+    if(store){try{localStorage.setItem('hmi-lang',l);}catch(e){}}
+  }
+  var lang=null;
+  try{lang=localStorage.getItem('hmi-lang');}catch(e){}
+  if(['en','zh','ko'].indexOf(lang)<0){
+    var nav=(navigator.language||'en').toLowerCase();
+    lang=nav.indexOf('ko')===0?'ko':nav.indexOf('zh')===0?'zh':'en';
+  }
+  applyLang(lang,false);
+  btns.forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.set,true);});});
+
+  /* ---- theme ---- */
+  function systemDark(){
+    try{return window.matchMedia('(prefers-color-scheme: dark)').matches;}catch(e){return false;}
+  }
+  function label(){
+    var cur=root.getAttribute('data-theme');
+    var dark=cur? cur==='dark' : systemDark();
+    if(sw) sw.textContent=dark?'Light':'Dark';
+  }
+  var th=null;
+  try{th=localStorage.getItem('hmi-theme');}catch(e){}
+  if(th==='dark'||th==='light'){ root.setAttribute('data-theme',th); }
+  label();
+  if(sw) sw.addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme');
+    var dark=cur? cur==='dark' : systemDark();
+    var next=dark?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('hmi-theme',next);}catch(e){}
+    label();
+  });
+
+  /* ---- hamburger ---- */
+  function setMenu(open){
+    if(!menu||!mb) return;
+    menu.hidden=!open;
+    mb.setAttribute('aria-expanded',String(open));
+  }
+  if(mb) mb.addEventListener('click',function(e){e.stopPropagation(); setMenu(menu.hidden);});
+  document.addEventListener('click',function(e){
+    if(menu&&!menu.hidden&&!menu.contains(e.target)) setMenu(false);
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') setMenu(false); });
+
+  /* ---- category filter ---- */
+  var fbtns=[].slice.call(document.querySelectorAll('.filters button'));
+  fbtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      if(b.dataset.f){ root.setAttribute('data-filter',b.dataset.f); }
+      else{ root.removeAttribute('data-filter'); }
+      fbtns.forEach(function(x){ x.setAttribute('aria-pressed',String(x===b)); });
+    });
+  });
+
+  /* ---- reactions: hearts + "not for me" — local lists (My page) + shared counts (Worker API) ---- */
+  var API=(window.ADUX_LIKE_API||'').replace(/\/+$/,'');
+  function loadJ(k){ try{ return JSON.parse(localStorage.getItem(k)||'{}')||{}; }catch(e){ return {}; } }
+  function saveJ(k,o){ try{ localStorage.setItem(k,JSON.stringify(o)); }catch(e){} }
+  function loadLikes(){ return loadJ('adux-likes'); }
+  function saveLikes(o){ saveJ('adux-likes',o); }
+  function loadSkips(){ return loadJ('adux-skips'); }
+  function saveSkips(o){ saveJ('adux-skips',o); }
+  function cid(){
+    try{
+      var c=localStorage.getItem('adux-cid');
+      if(!c){ c=Math.random().toString(36).slice(2,10)+Date.now().toString(36); localStorage.setItem('adux-cid',c); }
+      return c;
+    }catch(e){ return 'anon'; }
+  }
+  function post(path,body){
+    if(!API||!window.fetch) return Promise.reject(new Error('no api'));
+    return fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+      .then(function(r){ return r.json(); });
+  }
+  function badge(){
+    var b=document.getElementById('mybadge'); if(!b) return;
+    var n=Object.keys(loadLikes()).length; b.textContent=n?String(n):'';
+  }
+  function setCount(sel,id,n){
+    [].forEach.call(document.querySelectorAll(sel+'[data-id="'+id+'"] .cnt'),function(c){ c.textContent=n>0?String(n):''; });
+  }
+  function setPressed(sel,id,on){
+    [].forEach.call(document.querySelectorAll(sel+'[data-id="'+id+'"]'),function(x){ x.setAttribute('aria-pressed',String(on)); });
+  }
+  function setHidden(id,on){
+    [].forEach.call(document.querySelectorAll('article[data-id="'+id+'"]'),function(a){ a.classList.toggle('skipped',!!on); });
+  }
+  function bump(btn,d){
+    var c=btn.querySelector('.cnt'); var n=parseInt(c&&c.textContent||'0',10)||0; return Math.max(0,n+d);
+  }
+  function toggleLike(h){
+    var id=h.dataset.id, cur=loadLikes(), on=!cur[id];
+    if(on) cur[id]=Date.now(); else delete cur[id];
+    saveLikes(cur); badge(); setPressed('.heart',id,on);
+    if(on){ var sk=loadSkips(); if(sk[id]){ delete sk[id]; saveSkips(sk); setPressed('.skip',id,false); setHidden(id,false);
+      var sb=document.querySelector('.skip[data-id="'+id+'"]'); if(sb) setCount('.skip',id,bump(sb,-1)); } }
+    h.classList.add('pop'); setTimeout(function(){ h.classList.remove('pop'); },160);
+    setCount('.heart',id,bump(h,on?1:-1));
+    post('/like',{id:id,on:on,cid:cid()}).then(function(r){ if(r&&typeof r.count==='number') setCount('.heart',id,r.count); }).catch(function(){});
+    document.dispatchEvent(new CustomEvent('adux:like',{detail:{id:id,on:on}}));
+  }
+  function toggleSkip(b){
+    var id=b.dataset.id, cur=loadSkips(), on=!cur[id];
+    if(on) cur[id]=Date.now(); else delete cur[id];
+    saveSkips(cur); setPressed('.skip',id,on); setHidden(id,on);
+    if(on){ var lk=loadLikes(); if(lk[id]){ delete lk[id]; saveLikes(lk); badge(); setPressed('.heart',id,false);
+      var hb=document.querySelector('.heart[data-id="'+id+'"]'); if(hb) setCount('.heart',id,bump(hb,-1)); } }
+    b.classList.add('pop'); setTimeout(function(){ b.classList.remove('pop'); },160);
+    setCount('.skip',id,bump(b,on?1:-1));
+    post('/skip',{id:id,on:on,cid:cid()}).then(function(r){ if(r&&typeof r.count==='number') setCount('.skip',id,r.count); }).catch(function(){});
+    document.dispatchEvent(new CustomEvent('adux:skip',{detail:{id:id,on:on}}));
+  }
+  function wire(scope){
+    var likes=loadLikes(), skips=loadSkips();
+    var hearts=[].slice.call((scope||document).querySelectorAll('.heart[data-id]'));
+    var sks=[].slice.call((scope||document).querySelectorAll('.skip[data-id]'));
+    hearts.forEach(function(h){
+      if(h.dataset.wired) return; h.dataset.wired='1';
+      h.setAttribute('aria-pressed',String(!!likes[h.dataset.id]));
+      h.addEventListener('click',function(){ toggleLike(h); });
+    });
+    sks.forEach(function(b){
+      if(b.dataset.wired) return; b.dataset.wired='1';
+      b.setAttribute('aria-pressed',String(!!skips[b.dataset.id]));
+      if(skips[b.dataset.id]) setHidden(b.dataset.id,true);
+      b.addEventListener('click',function(){ toggleSkip(b); });
+    });
+    var ids=[]; hearts.concat(sks).forEach(function(h){ if(ids.indexOf(h.dataset.id)<0) ids.push(h.dataset.id); });
+    for(var i=0;i<ids.length;i+=150){
+      post('/counts',{ids:ids.slice(i,i+150)}).then(function(r){
+        var c=(r&&r.counts)||{}; Object.keys(c).forEach(function(k){ setCount('.heart',k,c[k]); });
+        var sk=(r&&r.skips)||{}; Object.keys(sk).forEach(function(k){ setCount('.skip',k,sk[k]); });
+      }).catch(function(){});
+    }
+  }
+  window.ADUX={wire:wire,likes:loadLikes,save:saveLikes,skips:loadSkips,saveSkips:saveSkips,badge:badge,heartSvg:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.5 7.7 3.6 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.2.7-1.1 2.1-2.2 4.1-2.2 3.3 0 5.4 3.2 4.2 6.6-1.8 4.8-9.3 9.4-9.3 9.4z"/></svg>',skipSvg:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.3A11 11 0 0 1 12 5.2c5 0 9 3.6 10.2 6.8-.5 1.3-1.4 2.7-2.6 3.9M6.6 6.6C4.3 8 2.6 10 1.8 12c1.2 3.2 5.2 6.8 10.2 6.8 1.8 0 3.4-.4 4.8-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>'};
+  badge(); wire(document);
+})();
+</script><script>window.ADUX_DATES=["2026-12-14", "2026-12-11", "2026-12-10", "2026-12-09", "2026-12-08", "2026-12-07", "2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01", "2026-11-30", "2026-11-27", "2026-11-26", "2026-11-25", "2026-11-24", "2026-11-23", "2026-11-20", "2026-11-19", "2026-11-18", "2026-11-17", "2026-11-16", "2026-11-13", "2026-11-12", "2026-11-11", "2026-11-10", "2026-11-09", "2026-11-06", "2026-11-05", "2026-11-04", "2026-11-03", "2026-11-02", "2026-10-29", "2026-10-28", "2026-10-27", "2026-10-26", "2026-10-23", "2026-10-22", "2026-10-21", "2026-10-20", "2026-10-19", "2026-10-16", "2026-10-15", "2026-10-14", "2026-10-13", "2026-10-12", "2026-10-09", "2026-10-06", "2026-10-05", "2026-10-02", "2026-10-01", "2026-09-30", "2026-09-29", "2026-09-28", "2026-09-25", "2026-09-24", "2026-09-23", "2026-09-22", "2026-09-21", "2026-09-18", "2026-09-17", "2026-09-16", "2026-09-15", "2026-09-14", "2026-09-11", "2026-09-10", "2026-09-09", "2026-09-08", "2026-09-07", "2026-09-04", "2026-09-03", "2026-09-02", "2026-09-01", "2026-08-31", "2026-08-28", "2026-08-27", "2026-08-26", "2026-08-25", "2026-08-24", "2026-08-21"];window.ADUX_CUR="2026-12-14";</script><script>
+(function(){
+  var btn=document.getElementById('calbtn'), cal=document.getElementById('cal'); if(!btn||!cal) return;
+  var dates=window.ADUX_DATES||[], cur=window.ADUX_CUR||'', latest=dates[0]||'';
+  var has={}; dates.forEach(function(d){ has[d]=1; });
+  var y=parseInt(cur.slice(0,4),10), m=parseInt(cur.slice(5,7),10)-1;
+  var MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function pad(n){ return (n<10?'0':'')+n; }
+  function draw(){
+    var first=new Date(y,m,1), start=(first.getDay()+6)%7, days=new Date(y,m+1,0).getDate();
+    var h='<div class="calhead"><button type="button" data-go="-1" aria-label="Previous month">&lsaquo;</button>'+
+      '<span class="mon">'+MON[m]+' '+y+'</span><button type="button" data-go="1" aria-label="Next month">&rsaquo;</button></div>'+
+      '<div class="calgrid">'+['Mo','Tu','We','Th','Fr','Sa','Su'].map(function(w){ return '<span class="wd">'+w+'</span>'; }).join('');
+    for(var i=0;i<start;i++) h+='<span class="d off"></span>';
+    for(var d=1;d<=days;d++){
+      var iso=y+'-'+pad(m+1)+'-'+pad(d);
+      if(has[iso]) h+='<a class="d has'+(iso===cur?' now':'')+'" href="'+iso.replace(/-/g,'')+'.html">'+d+'</a>';
+      else h+='<span class="d">'+d+'</span>';
+    }
+    h+='</div><div class="calfoot"><span>'+dates.length+' editions</span><a href="'+latest.replace(/-/g,'')+'.html">Latest &rarr;</a></div>';
+    cal.innerHTML=h;
+    [].forEach.call(cal.querySelectorAll('[data-go]'),function(b){
+      b.addEventListener('click',function(e){ e.stopPropagation(); m+=parseInt(b.dataset.go,10); if(m<0){m=11;y--;} if(m>11){m=0;y++;} draw(); });
+    });
+  }
+  function open(o){ cal.hidden=!o; btn.setAttribute('aria-expanded',String(o)); if(o){ y=parseInt(cur.slice(0,4),10); m=parseInt(cur.slice(5,7),10)-1; draw(); } }
+  btn.addEventListener('click',function(e){ e.stopPropagation(); open(cal.hidden); });
+  document.addEventListener('click',function(e){ if(!cal.hidden&&!cal.contains(e.target)) open(false); });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') open(false);
+    if(e.target&&/input|textarea/i.test(e.target.tagName)) return;
+    var i=dates.indexOf(cur);
+    if(e.key==='ArrowLeft'&&i+1<dates.length) location.href=dates[i+1].replace(/-/g,'')+'.html';
+    if(e.key==='ArrowRight'&&i>0) location.href=dates[i-1].replace(/-/g,'')+'.html';
+  });
+})();
+</script></body></html>
