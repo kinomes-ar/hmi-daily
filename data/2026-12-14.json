@@ -183,7 +183,8 @@
   "zh": "你描述一只旋钮，面板就来了。公开测试里的UA Universe让编程代理用白话在LUNA里做Add-On。示例那句是“做一条理想的单旋钮人声链”。然后你选一个主题，再去挪那些控件。MIDI Creator按调写出和弦、琶音或欧几里得节奏，在任何东西落到音轨之前先给预览。Two Timer在插入槽上把两条插件链做A/B，还可以把你正在听的那一条藏起来。",
   "ko": "노브를 말로 적으면 패널이 도착한다. 공개 베타의 UA 유니버스는 코딩 에이전트가 평범한 말로 LUNA 안에 애드온을 만들게 한다. 예시 문장은 “이상적인 노브 하나의 보컬 체인을 만들어라.” 그다음 테마를 고르고 컨트롤을 옮긴다. MIDI 크리에이터는 키에 맞춰 코드, 아르페지오, 유클리드 리듬을 쓰고, 트랙에 닿기 전에 프리뷰를 보여 준다. 투 타이머는 인서트에서 플러그인 체인 둘을 A/B 하고, 지금 듣는 쪽이 어느 것인지 숨길 수 있다.",
   "src": "Universal Audio",
-  "url": "https://universe.uaudio.com/"
+  "url": "https://universe.uaudio.com/",
+  "img_url": "https://universe.uaudio.com/seo/share.png"
  },
  {
   "tag": "Industrial",
