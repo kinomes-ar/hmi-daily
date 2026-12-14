@@ -9,7 +9,9 @@
   "ko": "5월에 보여 준 디자인이 베타 차량의 화면에 올라와 있다. 미니 쿠퍼 컨트리맨에서는 지도가 둥근 유리를 채우고, 음악 재생은 별도 창이 아니라 아래 가장자리에 붙는다. 머티리얼 3 익스프레시브는 구글 지도를 화면 모양에 맞추므로, 아우디 A1과 미니는 더 이상 같은 직사각형을 쓰지 않는다. 빠른 설정과 제미니 버튼은 들어 있다. 5월에 말한 위젯, 연락처와 차고 문은 이번 첫 파동에서 확인되지 않았다. 한 운전자는 라이트 모드가 헤드라이트를 따라가는 것을 봤다.",
   "src": "The Verge",
   "url": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta",
-  "img_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/android-auto-redesign.jpeg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200"
+  "img_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/android-auto-redesign.jpeg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+  "img": "assets/2026-12-14-1.jpg",
+  "img_src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/android-auto-redesign.jpeg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200"
  },
  {
   "tag": "Motion",
@@ -22,7 +24,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/",
   "video": "https://www.stashmedia.tv/coat-of-arms-crafts-collage-for-adobe-creative-cloud-pro/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Coat-of-Arms-Crafts-Collage-for-Adobe-Creative-Cloud-Pro-_-STASH-MAGAZINE6-640x360.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Coat-of-Arms-Crafts-Collage-for-Adobe-Creative-Cloud-Pro-_-STASH-MAGAZINE6-640x360.jpg",
+  "img": "assets/2026-12-14-2.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Coat-of-Arms-Crafts-Collage-for-Adobe-Creative-Cloud-Pro-_-STASH-MAGAZINE6-640x360.jpg"
  },
  {
   "tag": "AI",
@@ -43,7 +47,9 @@
   "zh": "一个玩家画地板，另一个得落在上面。Linebound里，Artist在关卡进行的时候把平台画进一本还活着的速写本，铅笔小人Sketch去跳。十五个手做的关卡，蜡笔颜色的平台，涂鸦出来的生物。线上要靠Steam Remote Play Together或Parsec。界面就是那幅画：一条线放下的那一刻就变成碰撞。",
   "ko": "한 사람은 바닥을 그리고, 다른 사람은 그 위에 착지해야 한다. 라인바운드에서 아티스트는 레벨이 진행되는 동안 살아있는 스케치북에 발판을 그리고, 연필 캐릭터 스케치가 그 위를 뛴다. 손으로 만든 레벨 열다섯, 크레용 색의 발판, 낙서된 생물. 온라인은 스팀 리모트 플레이 투게더나 파섹이 필요하다. 인터페이스는 그림 자체다. 선은 놓이는 순간 충돌이 된다.",
   "src": "80 Level",
-  "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time"
+  "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time",
+  "img": "assets/2026-12-14-4.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51404/images/6b1aa43a0e359/contain_1200x630.jpg"
  },
  {
   "tag": "Visual",
@@ -54,7 +60,9 @@
   "zh": "两种字体把一句话切开。Studio NARI按“We think. You eat.”重做了Graze。思考的一半是打字机字体STK Earl Mono，吃的一半是又软又圆的Focal Maxi，Serrif Condensed垫在后面。每个系列用一组深色和浅色，颜色从口味本身来。切开的跑马灯一边走功能，一边走情绪。几何吉祥物Sheepy代替从前的Grazers。",
   "ko": "서체 둘이 한 문장을 가른다. 스튜디오 나리는 그레이즈를 “We think. You eat.” 위에 다시 쌓았다. 생각 쪽은 타자기 서체 STK Earl Mono, 먹는 쪽은 부드럽고 둥근 Focal Maxi, 뒤에는 Serrif Condensed. 각 라인은 맛에서 가져온 어두운 색과 밝은 색을 한 쌍으로 쓴다. 갈라진 티커는 기능 문장과 감정 문장을 나란히 돌리고, 극사실 렌더는 간식을 물건처럼 다룬다. 기하 마스코트 쉬피가 옛 그레이저를 대신한다.",
   "src": "Studio NARI",
-  "url": "https://www.studionari.co.uk/projects/graze"
+  "url": "https://www.studionari.co.uk/projects/graze",
+  "img": "assets/2026-12-14-5.jpg",
+  "img_src": "https://www.studionari.co.uk/_next/image?url=https%3A%2F%2F8d802e697ffe53e4163cdf9e7cbe7f56-16499.sites.k-hosting.co.uk%2Fstudio-nari%2Fmedia%2Fpages%2Fprojects%2Fgraze%2F7a09898c6a-1792145182%2Fnari_graze_hero2.webp&w=3840&q=75"
  },
  {
   "tag": "Interaction",
@@ -64,7 +72,9 @@
   "zh": "效果是一种风格，不是你可以拆开的效果链。Teenage Engineering的KO-Amp 35用一只旋钮选预设：布鲁斯、独立、乡村颤音，第二只旋钮决定这个预设走多远。Twang从压缩的乡村开始，转到冲浪混响。Indie把过载、混响、颤音和镶边叠上去，镶边拿不掉。99美元的脚踏是两颗圆按钮，手或脚都能用，前后倾当作表情踏板，也是打开循环录音的唯一办法。音箱本身399美元，35瓦。",
   "ko": "이펙트는 편집할 수 있는 체인이 아니라 장르다. 틴에이지 엔지니어링의 KO-Amp 35, EP-35는 프리셋 다이얼이 있다. 블루스, 인디, 트왕. 두 번째 다이얼은 그 프리셋이 어디까지 가는지다. 트왕은 압축된 컨트리에서 시작해 서프 리버브가 된다. 인디는 드라이브, 리버브, 트레몰로, 플랜저를 쌓고, 플랜저는 빼낼 수 없다. 99달러 풋스위치는 둥근 버튼 두 개다. 손이나 발로 쓰고, 기울이면 익스프레션, 루퍼는 이것만 연다. 앰프는 399달러, 35와트.",
   "src": "The Verge",
-  "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review"
+  "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+  "img": "assets/2026-12-14-6.jpg",
+  "img_src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0%2C10.751163467132%2C100%2C78.497673065736&w=1200"
  },
  {
   "tag": "Motion",
@@ -75,7 +85,9 @@
   "ko": "모든 스틸은 3D 차이고, 연기는 무엇이 움직이기 전에 시뮬레이션된다. 마드리드 JVG의 하비에르 바예호가 아우디 레볼루트 F1 팀을 위해 바르셀로나-카탈루냐 그랑프리 디렉터스 컷을 만들었다. 연기는 후디니 것이고, 장면마다 밀도는 손으로 정해진다. 그다음 AI가 샷의 약 절반을 움직이되, 새 그림을 만들지 않고 스틸의 모습을 유지한다. 스코어는 내부에서 만들고, 효과음은 또 하나의 악기처럼 그 안에 앉는다. 에이전시는 OMC, 머셔룸을 통한다.",
   "src": "STASH",
   "url": "https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/",
-  "video": "https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/"
+  "video": "https://www.stashmedia.tv/jvg-smokes-the-barcelona-catalunya-grand-prix-for-audi/",
+  "img": "assets/2026-12-14-7.jpg",
+  "img_src": "http://www.stashmedia.tv/wp-content/uploads/scree1218dd257975111.6ae9afe4ccaf8.jpg"
  },
  {
   "tag": "Interaction",
@@ -85,7 +97,9 @@
   "zh": "165毫米的金属球上，一块2.73英寸的圆可以显示时钟、音乐画面或一只宠物，那些表情是小米已经用在车上的脸。麦克风、音量和播放的记号围着玻璃，像一只仪表的刻度。时钟的数字又粗又像糖果色。球体是纳米UV金属漆，没有织物，灰色、银色或樱花粉，大约1.2公斤。可选的郁金香底座托着它。对超级小爱说一句话，可以调暗灯、设定空调、把音量降下来。中国在售，599元，底座另买。",
   "ko": "165mm 금속 공 위의 2.73인치 원은 시계, 음악 비주얼, 또는 펫을 보여주고, 그 얼굴은 샤오미가 이미 차에 쓰는 표정이다. 마이크, 볼륨, 재생 표시가 유리를 계기판 다이얼처럼 두른다. 시계 숫자는 두툼하고 사탕색이다. 구체는 나노 UV 금속이고 천은 없으며, 회색, 은색, 벚꽃 분홍, 약 1.2kg이다. 선택인 튤립 받침대가 받친다. 슈퍼 샤오아이에게 한 문장이면 조명, 에어컨, 볼륨이 같이 움직인다. 중국, 599위안.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/13/xiaomis-smart-speaker-2-pro-looks-like-a-homepod-mini-that-grew-a-personality/"
+  "url": "https://www.yankodesign.com/2026/12/13/xiaomis-smart-speaker-2-pro-looks-like-a-homepod-mini-that-grew-a-personality/",
+  "img": "assets/2026-12-14-8.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/xiaomis-smart-speaker-2-pro-looks-like-a-homepod-mini-that-grew-a-personality/xiaomi_smart_speaker_1.jpg"
  },
  {
   "tag": "Interaction",
@@ -95,7 +109,9 @@
   "zh": "USB接收器就住在手柄上。8BitDo的SN30 Pro 2.4G留着超级任天堂的轮廓，大约5.7英寸宽、4.4盎司，透明黑或透明白。2.4 GHz接收器靠磁铁吸在背面。方向键被调成更重的一响。摇杆用TMR磁感应，外面有耐磨环。接收器或USB-C都是1000 Hz回报率，电池标称30小时。34.99美元，这一版是Windows 10 1903及更新版本。能连Switch的是蓝牙那一只。",
   "ko": "USB 수신기는 컨트롤러 위에 산다. 8BitDo SN30 Pro 2.4G는 슈퍼 닌텐도 윤곽을 유지하고, 너비 약 5.7인치, 4.4온스, 투명 검정 또는 하양이다. 2.4GHz 동글은 자석으로 뒤에 붙는다. D패드는 더 단단한 클릭에 맞춰져 있다. 스틱은 TMR 자기 센서로 읽고, 마모 링 안에 앉는다. 동글이나 USB-C 모두 폴링 1000Hz, 배터리는 30시간으로 적혀 있다. 34.99달러, 윈도우 10 1903 이상. 스위치는 블루투스 쪽이 맡는다.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/13/8bitdo-brings-snes-style-to-pc-gaming-without-the-cord/"
+  "url": "https://www.yankodesign.com/2026/12/13/8bitdo-brings-snes-style-to-pc-gaming-without-the-cord/",
+  "img": "assets/2026-12-14-9.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/8bitdo-brings-snes-style-to-pc-gaming-without-the-cord/sn30-01.jpg"
  },
  {
   "tag": "Micromobility",
@@ -105,7 +121,9 @@
   "zh": "后轮是一只环。雅加达的MWM Custom拿了一台雅马哈XMAX 250，30天的挑战做到第32天，用摇臂换掉前叉，把后轮打开到轮毂消失。绿色的结构从银色面板后面露出来。车把朝内指，它们框出的座舱里有青色的灯。它在日惹Kustomfest 2026的改装车展上拿了第二。更早的M-MAX已经借过《Tokyo Override》里的雅马哈Y/AI。这只无毂轮怎么驱动，页面上没有写。",
   "ko": "뒷바퀴는 고리다. 자카르타의 MWM 커스텀은 야마하 XMAX 250을 가져와, 30일 빌드를 32일까지 끌고 가며 포크를 스윙암으로 바꾸고 허브가 사라질 때까지 뒷바퀴를 열었다. 녹색 구조가 은색 패널 사이로 보인다. 바는 안쪽을 가리키고, 그 바가 프레임한 콕핏에 시안 조명이 앉는다. 욕야카르타 쿠스텀페스트 2026에서 2위. 앞선 M-MAX는 도쿄 오버라이드의 야마하 Y/AI를 빌렸다. 구동 방식은 페이지에 없다.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/13/a-yamaha-xmax-scooter-just-became-a-custom-hubless-alien-spaceship/"
+  "url": "https://www.yankodesign.com/2026/12/13/a-yamaha-xmax-scooter-just-became-a-custom-hubless-alien-spaceship/",
+  "img": "assets/2026-12-14-10.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/a-yamaha-xmax-scooter-just-became-a-custom-hubless-alien-spaceship/mwm_custom_yamaha_xmax_1.jpeg"
  },
  {
   "tag": "Realtime",
@@ -115,7 +133,9 @@
   "zh": "污渍按每一栋楼生成，然后再去染瓷砖。Andrea Riccardi的程序生成器在Houdini里搭中国住宅塔楼，再用他自己写成生产工具的C++插件送进Unreal。材质在Base、Blend和可选的Replace之间混合，驱动力是烘焙的遮蔽和那张按楼生成的污渍图，所以锈长在栏杆接头上，不会出现一块重复的贴片。Age、Dirt、Rust是Substance里的旋钮。",
   "ko": "때은 건물마다 생성되고, 그다음 타일을 물들인다. 안드레아 리카르디의 절차 생성기는 후디니에서 중국 주거 타워를 만들고, 제작 도구처럼 쓴 C++ 플러그인으로 언리얼에 넣는다. 머티리얼은 Base, Blend, 선택인 Replace를 섞고, 구운 오클루전과 건물별 때 맵이 그것을 민다. 그래서 녹은 난간 이음에 앉고, 반복되는 패치는 없다. Age, Dirt, Rust가 서브스턴스 노브다. 같은 그래프가 셰이더가 기대하는 믹스맵을 내보낸다.",
   "src": "80 Level",
-  "url": "https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5"
+  "url": "https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5",
+  "img": "assets/2026-12-14-11.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51405/images/6b1ab57d9a7fc/contain_1200x630.jpg"
  },
  {
   "tag": "Design",
@@ -126,7 +146,9 @@
   "zh": "大灯像眼皮一样睁开。从宝马2008年的GINA写起：Chris Bangle手下，织物蒙在会动的骨架上，尾翼从布下面升起来。2016年Vision Next 100的Alive Geometry把这件事带进座舱：三角形会动，车内可以回答驾驶者。Esther Mahlangu的i5 Flow NOSTOKANA用1349块电子薄膜，颜料在动，没有发光屏。iX3 Flow把这种膜放进发动机盖。",
   "ko": "헤드라이트는 눈꺼풀처럼 열린다. 디자인붐이 차의 표면을 따라간 글은 2008년 BMW GINA에서 시작한다. 크리스 뱅글 아래, 움직이는 프레임 위의 직물, 스포일러는 천 아래에서 올라온다. 2016 비전 넥스트 100의 얼라이브 지오메트리는 그 생각을 실내로 가져온다. 삼각형이 움직여 캐빈이 운전자에게 답할 수 있다. 에스더 말랑구의 i5 플로 노스토카나는 전자 필름 1349구역이다. 안료가 화면 없이 움직인다. iX3 플로는 그 필름을 후드에 넣는다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/technology/car-breathe-bend-change-color-evolution-living-automotive-skin/"
+  "url": "https://www.designboom.com/technology/car-breathe-bend-change-color-evolution-living-automotive-skin/",
+  "img": "assets/2026-12-14-12.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/car-living-skin-automotive-designboom-FB.jpg"
  },
  {
   "tag": "Visual",
@@ -136,7 +158,9 @@
   "zh": "十七米的敞开框架，用LED霓虹画出来。Atelier Haute Cuisine的Bernd Tyskens和Benny Conings为阿姆斯特丹灯光节，把The Leap放在Amstel河上、H'ART博物馆前面。380米霓虹沿着粉末喷涂的钢走。九个模块吊上去，在现场接起来。平台一级级升高，停在一块悬挑上，那是跳下去之前的停顿。它从2026年11月26日留到2027年1月17日。",
   "ko": "17미터의 열린 프레임을 LED 네온으로 그렸다. 아틀리에 오트 퀴진의 베른트 티스컨스와 베니 코닝스가 암스테르담 라이트 페스티벌을 위해 The Leap을 암스텔 강, H'ART 미술관 앞에 세웠다. 네온 380미터가 분체 도장 강재를 따라간다. 모듈 아홉을 들어 올려 현장에서 이었다. 발판은 계단처럼 올라가다 오버행에서 멈춘다. 다이빙 전의 멈춤. 2026년 11월 26일부터 2027년 1월 17일까지 서 있다. 그림이 구조다. 선 위에 껍질은 없다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/art/17-meter-tall-led-neon-diving-tower-atelier-haute-cuisine-amsterdam-amstel-river-leap/"
+  "url": "https://www.designboom.com/art/17-meter-tall-led-neon-diving-tower-atelier-haute-cuisine-amsterdam-amstel-river-leap/",
+  "img": "assets/2026-12-14-13.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/11/17-meter-tall-LED-neon-diving-tower-atelier-haute-cuisine-amsterdam-river-leap-designboom-1200.jpg"
  },
  {
   "tag": "Visual",
@@ -147,7 +171,9 @@
   "ko": "그렉시안은 캡션이 아니라 포스터를 위해 만든 디스플레이 서체다. 리유니언이 MOXIE 시어터를 위해 만든 아이덴티티는 손으로 조판한 플레이빌, 진, 거리 전단에서 오고, 로고타입 하나로 붙잡아 각 작품이 온도를 바꿀 수 있게 한다. 리소그래프의 입자와 복사본의 대비가 포스터와 모션 루프 위에 앉는다. 서체가 닻이다. 작품의 아트 디렉션이 움직여도 헤드라인은 알아본다. 프로젝트 노트는 비주엘에 있다. 여기 적은 것은 그 서체를 둘러싼 시스템이다.",
   "src": "abduzeedo",
   "url": "https://abduzeedo.com/moxie-theatre-zine-driven-brand-identity-reunion/",
-  "img_url": "https://cms.abduzeedo.com/sites/default/files/originals/hero_moxie-visuelle.jpg"
+  "img_url": "https://cms.abduzeedo.com/sites/default/files/originals/hero_moxie-visuelle.jpg",
+  "img": "assets/2026-12-14-14.jpg",
+  "img_src": "https://cms.abduzeedo.com/sites/default/files/originals/hero_moxie-visuelle.jpg"
  },
  {
   "tag": "AI",
@@ -167,6 +193,8 @@
   "zh": "纹样是画，不是事后贴上去的饰边。哥德堡大学的Andrejs Sosenko在2026年夏天拍下家乡拉脱维亚那些空着的木屋和砖石房子，把那些轮廓切进一张写字柜。本地木材，在学校工坊里做。这件作品把木头上的图案当成还能带走一个地方的东西，就像线脚曾经告诉你这是哪一条街。桌子是那些房子的记录。",
   "ko": "장식은 그림이지, 나중에 붙인 트림이 아니다. 예테보리 대학교의 안드레이스 소센코는 2026년 여름 라트비아 고향의 빈 목조 집과 조적 집을 찍고, 그 윤곽을 비서 책상으로 잘랐다. 지역 목재, 학교 공방에서 만들었다. 이 작품은 나무 위의 패턴이 아직도 장소를 실어 나를 수 있다고 본다. 몰딩이 한때 어느 거리인지 알려 주던 방식이다. 책상은 그 건물들의 기록이다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/design/architectural-ornament-wooden-secretary-desk-historic-latvian-homes-andrejs-sosenko/"
+  "url": "https://www.designboom.com/design/architectural-ornament-wooden-secretary-desk-historic-latvian-homes-andrejs-sosenko/",
+  "img": "assets/2026-12-14-16.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/architectural-ornament-wooden-unsecretary-desk-historic-latvian-homes-Andrejs-Sosenko-designboom-1200-1.jpg"
  }
 ]
