@@ -1,0 +1,89 @@
+{
+ "week": "2026-W50",
+ "from": "2026-12-07",
+ "to": "2026-12-11",
+ "title": {
+  "en": "A leisure ornithopter, light across the glass, titles gone thin",
+  "zh": "一架休闲扑翼机，整块玻璃上的浅色，标题变细了",
+  "ko": "여가용 오니솝터, 유리 전체를 덮은 라이트, 가늘어진 제목"
+ },
+ "intro": {
+  "en": "The week opened on Irulan's leisure ornithopter, Cicada, in the colour of a 1981 Porsche 911, and closed on YouTube Marquee, a thinner condensed title closer to the 2005–2015 wordmark than to YouTube Sans. Android Auto's light theme covered the whole glass and had not shipped. Spotify Wrapped turned topographic lines into a globe only in motion. Guangzhou ran through Thursday: a wave that moves the map, a ceiling of nine panes, seats that turn on one key. No story took a heart. None was marked not for me. The controls you could see without a spec sheet were the Rivian R2's two haptic halos, the Melency's screen keys with a face, and the pigeon inside the Philharmonic wordmark.",
+  "zh": "这一周从伊茹兰的休闲扑翼机Cicada开场，车身是1981年保时捷911的颜色，收到YouTube Marquee，一种更细的窄体标题，比YouTube Sans更接近2005到2015年的字标。Android Auto的浅色铺满整块玻璃，还没有推送。Spotify Wrapped的等高线只有在动的时候才变成地球。广州车展写到周四：一挥手把地图送走，顶棚九块窗，一颗键让座椅转身。没有故事得到红心。也没有故事被标成不想看。不用看规格就能看见的控制，是Rivian R2的两圈触觉光环、Melency带一张脸的屏幕键，以及爱乐乐团字标里那只弹竖琴的鸽子。",
+  "ko": "이번 주는 이룰란의 여가용 오니솝터 시카다로 열렸다. 차체 색은 1981년 포르쉐 911. 끝은 유튜브 마키, 유튜브 산스보다 2005–2015년 워드마크에 가까운 더 가는 압축 제목이다. 안드로이드 오토의 라이트 테마는 유리 전체를 덮었고, 아직 배포되지 않았다. 스포티파이 랩드의 등고선은 움직일 때만 지구가 된다. 광저우는 목요일까지다. 지도를 옮기는 손짓, 지붕의 아홉 창, 키 하나로 도는 시트. 하트를 받은 이야기는 없다. 마음에 안 든다고 표시된 것도 없다. 제원표 없이 보이는 조작은 리비안 R2의 햅틱 헤일로 둘, 얼굴이 있는 멜렌시의 스크린 키, 그리고 필하모닉 워드마크 안의 하프 치는 비둘기다."
+ },
+ "cats": [
+  {
+   "tag": "Cockpit",
+   "en": "Ten cabins, none hearted. Rivian's R2 puts temperature and fan speed on two haptic halos in an ordinary wheel, with no CarPlay and no Android Auto. Hyundai's Santa Fe drops the curved cockpit: a larger centre screen, a low cluster by the glass, a double-D wheel, Pleos. Shark keeps a lever that still looks mechanical. At Guangzhou, Mercedes VLE hangs a cinema screen from the headliner, Epicland gives each front seat a 17.2-inch wing, Audi's Q9 roof is nine dimmable panes, and one key on the N70 rotates the front seats. The halos are the control. The rest is glass finding a new place.",
+   "zh": "十个座舱，没有红心。Rivian R2把温度和风量放在普通方向盘上的两圈触觉光环里，没有CarPlay，也没有Android Auto。现代Santa Fe拿掉曲面座舱：更大的中控，贴着玻璃的矮仪表，双D方向盘，Pleos。Shark留着一根看起来仍是机械的拉杆。广州车展上，奔驰VLE从头顶吊下一块影院屏，Epicland给每个前排座椅一块17.2英寸的翼，奥迪Q9的顶棚是九块可调光的窗，N70上一颗键让前排座椅转身。光环是那个控制。其余是玻璃在找新的位置。",
+   "ko": "콕핏 열, 하트 없음. 리비안 R2는 온도와 풍량을 평범한 휠의 햅틱 헤일로 둘에 두고, 카플레이도 안드로이드 오토도 없다. 현대 싼타페는 곡면 콕핏을 버린다. 더 큰 센터 스크린, 유리 옆의 낮은 클러스터, 더블 D 휠, 플레오스. 샤크는 아직 기계처럼 보이는 레버를 남긴다. 광저우에서 메르세데스 VLE는 헤드라이너에 시네마 스크린을 매달고, 에픽랜드는 앞좌석마다 17.2인치 날개를 주며, 아우디 Q9 지붕은 조광 가능한 창 아홉, N70의 키 하나는 앞좌석을 돌린다. 헤일로가 그 조작이다. 나머지는 유리가 새 자리를 찾는 일이다.",
+   "items": ["2026-12-11-2", "2026-12-11-8", "2026-12-07-7", "2026-12-07-17", "2026-12-07-19", "2026-12-10-18", "2026-12-10-19", "2026-12-09-18"]
+  },
+  {
+   "tag": "Interaction",
+   "en": "Twenty-three controls, none hearted. Android Auto 18.3 paints the whole UI light, not only Maps, with Quick Settings for Do Not Disturb and Theme, and up to six widgets. It had not shipped. YouTube Marquee thins the titles. Plus X lays glass over Eyes so the sentence under your eyes goes sharp. Melency's keys are screens, and the status strip has a face. WORKS changes the hands when you touch an ear. Nipkow shows the time on four LEDs. AITO's wave throws navigation from the passenger side to the centre. Xbox draws a dynamic background, then moves it over USB.",
+   "zh": "二十三条控制，没有红心。Android Auto 18.3把整个界面涂成浅色，不只是地图，快捷设置是勿扰和主题，最多六块小组件。还没有推送。YouTube Marquee把标题变细。Plus X在Eyes上盖一层玻璃，眼睛底下的句子变清楚。Melency的键是屏幕，状态条上有一张脸。WORKS在你碰到一只耳朵时换掉手上的东西。Nipkow用四颗LED显示时间。问界的一挥，把导航从副驾送到中控。Xbox先画出动态背景，再经USB送走。",
+   "ko": "조작 스물셋, 하트 없음. 안드로이드 오토 18.3은 지도만이 아니라 UI 전체를 라이트로 칠하고, 빠른 설정은 방해 금지와 테마, 위젯은 최대 여섯이다. 아직 배포되지 않았다. 유튜브 마키는 제목을 가늘게 한다. 플러스 엑스는 아이즈 위에 유리를 깔아 눈 아래 문장만 선명해지게 한다. 멜렌시의 키는 화면이고, 상태 줄에 얼굴이 있다. WORKS는 귀를 만지면 손의 것이 바뀐다. 닙코는 LED 넷으로 시각을 보여 준다. 아이토의 손짓은 내비를 조수석에서 센터로 던진다. 엑박스는 다이내믹 배경을 그린 뒤 USB로 옮긴다.",
+   "items": ["2026-12-08-1", "2026-12-11-1", "2026-12-11-7", "2026-12-10-2", "2026-12-07-2", "2026-12-09-2", "2026-12-09-17", "2026-12-10-5"]
+  },
+  {
+   "tag": "AI",
+   "en": "Nine tool stories, none hearted. Figma's agent draws the wires between frames, and easing and timing become variables on the interaction. A clip can go up to 50 MB. Canva's Cora is one agent across every file. Xiaomi's AI Glasses Pro point a question with the gaze, and the ambient camera leaves no trace. Nano Banana 3 isolates an object with a tap and returns layers, a hex recolor, and SVG text. Dotmail is one address, and it cannot be changed. Drift replaces the token with a hex. A workspace skill can move from one agent to another.",
+   "zh": "九条工具，没有红心。Figma的代理在画框之间画连线，缓动和时长变成挂在交互上的变量。一段剪辑可以到50 MB。Canva的Cora是一个代理，走过每一个文件。小米AI眼镜Pro用视线指向问题，环境摄像头不留痕迹。Nano Banana 3点一下就分离一个物体，回来的是图层、十六进制重新上色，以及SVG里的活文字。Dotmail是一个地址，而且不能改。Drift用十六进制换掉token。工作区里的一项技能可以从一个代理换到另一个。",
+   "ko": "도구 아홉, 하트 없음. 피그마의 에이전트는 프레임 사이에 선을 긋고, 이징과 타이밍은 인터랙션의 변수가 된다. 클립은 50MB까지다. 캔바의 코라는 모든 파일을 가로지르는 에이전트 하나다. 샤오미 AI 글래스 프로는 시선으로 질문을 가리키고, 앰비언트 카메라는 흔적을 남기지 않는다. 나노 바나나 3는 탭으로 물체를 떼어 내고, 레이어와 헥스 재색, SVG 텍스트를 돌려준다. 닷메일은 주소 하나이고, 바꿀 수 없다. 드리프트는 토큰을 헥스로 바꾼다. 워크스페이스 스킬은 한 에이전트에서 다른 에이전트로 옮길 수 있다.",
+   "items": ["2026-12-11-5", "2026-12-07-4", "2026-12-10-4", "2026-12-10-7", "2026-12-11-11", "2026-12-09-4", "2026-12-07-14", "2026-12-08-4"]
+  },
+  {
+   "tag": "Micromobility",
+   "en": "Five rider pieces, none hearted. Indian's 12.3-inch dash keeps your layout and draws Mapbox in 3D. TVS iQube puts maps on eight inches and plays video only when the scooter has stopped. Yamaha's WN7 bonds a 5-inch glass down to the dash. Foray, from a designer who worked on Dyson's cancelled car, treats a folding bike's steering column as a chassis: a carbon tube, flex about three times a full-size bike, one beam to the seatpost. Pedal 4 spins a generator from the pedals. The screens are the two that a rider actually looks at. The column is the one a chassis person would steal.",
+   "zh": "五件骑行，没有红心。印第安的12.3英寸仪表留着你的布局，Mapbox画成三维。TVS iQube把地图放在八英寸上，视频只在踏板停住时播放。雅马哈WN7把一块5英寸玻璃贴死在仪表上。Foray来自做过戴森那辆被取消的车的设计师，他把折叠车的转向柱当成底盘：一根碳纤维管，挠度大约是整车的三倍，一根梁连到座管。Pedal 4用脚踏去转一台发电机。屏幕是骑手真会看的那两块。转向柱是底盘的人会拿走的那一根。",
+   "ko": "라이더 다섯, 하트 없음. 인디언의 12.3인치 대시는 레이아웃을 남기고 맵박스를 3D로 그린다. TVS 아이큐브는 지도를 8인치에 두고, 영상은 스쿠터가 멈췄을 때만 튼다. 야마하 WN7은 5인치 유리를 대시에 붙여 내린다. 포레이는 취소된 다이슨 차에서 일한 디자이너의 것이고, 접이식의 스티어링 칼럼을 섀시로 다룬다. 카본 튜브, 휨은 풀사이즈의 약 세 배, 시트포스트까지 보 하나. 페달 4는 페달로 발전기를 돌린다. 화면은 라이더가 실제로 보는 둘이다. 칼럼은 섀시 사람이 가져갈 하나다.",
+   "items": ["2026-12-08-10", "2026-12-10-16", "2026-12-09-14", "2026-12-11-15", "2026-12-07-13"]
+  },
+  {
+   "tag": "Visual",
+   "en": "Twenty graphic stories, none hearted. Spotify Wrapped 2026 draws topographic lines that become a globe only in motion, iridescent green, blue, pink and lilac on black. JKR's New York Philharmonic wordmark splits for a harp-playing pigeon, a cup, and a walk signal, set in NYP Display from a 1960s Sibelius box. Public Letters' Sans AI keeps Courier's width so a screenplay does not rebreak, and a scraper copies tofu. Manual's Social Hub is a twelve-sided clock and Hour Font. Notre-Dame gets six new windows. Pantone lacquer sits on a Porsche hood. Casa Macha's wordmark is poured chilli oil. Ojala's names are painted by a signpainter.",
+   "zh": "二十条图形，没有红心。Spotify Wrapped 2026的等高线只有在动的时候才变成地球，黑底上是虹彩的绿、蓝、粉和淡紫。JKR给纽约爱乐的字标会分开，让出一只弹竖琴的鸽子、一只杯子和一盏行人灯，字是NYP Display，来自一张1960年代的西贝柳斯盒套。Public Letters的Sans AI守住Courier的字宽，剧本换行不动，爬虫复制到的是豆腐块。Manual的Social Hub是一只十二边形的钟，加上Hour Font。巴黎圣母院得到六扇新玻璃。Pantone的漆落在保时捷的机盖上。Casa Macha的字标是倒出来的辣椒油。Ojala的品名是招牌画师画的。",
+   "ko": "그래픽 스물, 하트 없음. 스포티파이 랩드 2026의 등고선은 움직일 때만 지구가 되고, 검정 위에 무지갯빛 초록, 파랑, 분홍, 라일락이다. JKR의 뉴욕 필하모닉 워드마크는 갈라져 하프 치는 비둘기, 컵, 보행 신호를 들이고, 서체는 1960년대 시벨리우스 상자에서 온 NYP 디스플레이다. 퍼블릭 레터스의 산스 AI는 쿠리어 폭을 지켜 시나리오의 줄바꿈이 움직이지 않고, 스크레이퍼는 두부를 복사한다. 매뉴얼의 소셜 허브는 12각형 시계와 아워 폰트다. 노트르담은 새 유리 여섯을 받는다. 팬톤 래커는 포르쉐 후드 위에 앉는다. 카사 마차의 워드마크는 부은 칠리 오일이다. 오할라의 이름은 간판 화가가 그렸다.",
+   "items": ["2026-12-09-1", "2026-12-10-1", "2026-12-11-4", "2026-12-11-10", "2026-12-08-2", "2026-12-07-12", "2026-12-08-9", "2026-12-11-12"]
+  },
+  {
+   "tag": "Motion",
+   "en": "Eleven films, none hearted. Impactist's PRNDL builds each gear from foil and Blackwrap, photographed as stills. Sebastian Marek's Bubblegum Plant has no face: a gum flower cuts its own roots, Houdini and Redshift. Sarofsky and João Vaz Oliveira pitch The Altruists with iron filings in camera. Illogic's wolf returns for Unloved 2. D&AD turns process sounds into one voice. Studio Moebius paints House of Malhotra like street signs. Trizz sends attacks up as a particle swarm for Oylo. Aardman puts Gromit and Strictly in clay for the BBC. Plains of Yonder open Rings of Power with clay and a power tool. Nexus leans Arsenal's streets, then lifts.",
+   "zh": "十一条片子，没有红心。Impactist的PRNDL用箔纸和Blackwrap搭每一个挡位，再当静物拍下来。Sebastian Marek的泡泡糖花没有脸：一朵口香糖做的花自己切断根，Houdini和Redshift。Sarofsky和João Vaz Oliveira用镜头里的铁屑去提案The Altruists。Illogic的狼为Unloved 2回来。D&AD把过程的声音收成一个声音。Studio Moebius把House of Malhotra画得像路牌。Trizz为Oylo把攻击做成一群粒子升上去。Aardman给BBC用黏土做了Gromit和Strictly。Plains of Yonder用黏土和电动工具打开《指环王：力量之戒》。Nexus先让阿森纳的街道倾斜，再把它抬起来。",
+   "ko": "필름 열하나, 하트 없음. 임팩티스트의 PRNDL은 기어마다 포일과 블랙랩으로 만들고 스틸로 찍는다. 세바스티안 마레크의 버블검 플랜트는 얼굴이 없다. 풍선껌 꽃이 제 뿌리를 자르고, 후디니와 레드시프트다. 사로프스키와 주앙 바스 올리베이라는 카메라 앞의 철가루로 더 알트루이스츠를 피칭한다. 일로직의 늑대는 언러브드 2를 위해 돌아온다. D&AD는 과정 소리를 하나의 목소리로 모은다. 스튜디오 뫼비우스는 하우스 오브 말호트라를 거리 표지처럼 그린다. 트리즈는 오일로를 위해 공격을 입자 떼로 올린다. 아드만은 BBC를 위해 그로밋과 스트릭틀리를 점토로 만든다. 플레인스 오브 욘더는 점토와 전동 공구로 반지의 제왕을 연다. 넥서스는 아스널의 거리를 기울인 뒤 들어 올린다.",
+   "items": ["2026-12-11-3", "2026-12-11-9", "2026-12-10-3", "2026-12-09-3", "2026-12-07-3", "2026-12-07-6", "2026-12-08-3", "2026-12-08-13"]
+  },
+  {
+   "tag": "Realtime",
+   "en": "Nine real-time pieces, none hearted. Tawan Sunflower's free comic shader for Blender 5.3 is a printed look you can assign. Jenny Liu's ground slam in Unreal desaturates the frame, then draws radial speed lines, with debris from RayFire. A Metahuman study of Angelina Jolie lets thirty percent of the hair clumps stray. A stylized tiger carries brush strokes in the normals. RenderMan 28 turns points into lights. JACKCITY is a portfolio you drive, not a PDF. Iron Man splits one suit into four quadrants. Spider-Verse puts Miles facing Miles. A fastener row can be clicked along the edge of a model.",
+   "zh": "九条实时，没有红心。Tawan Sunflower给Blender 5.3的免费漫画着色器，是可以指定给模型的印刷感。Jenny Liu在虚幻里的落地一击先把画面去饱和，再画放射状的速度线，碎块来自RayFire。安吉丽娜·朱莉的Metahuman习作让百分之三十的发簇偏离。一只风格化的老虎把笔触放进法线。RenderMan 28让点变成灯。JACKCITY是一座可以开进去的作品集，不是一份PDF。钢铁侠把一套战衣分成四个象限。《蜘蛛侠：平行宇宙》让Miles面对Miles。一排紧固件可以沿着模型的边缘点选。",
+   "ko": "리얼타임 아홉, 하트 없음. 타완 선플라워의 블렌더 5.3용 무료 만화 셰이더는 모델에 할당할 수 있는 인쇄된 룩이다. 제니 류의 그라운드 슬램은 언리얼에서 프레임의 채도를 뺀 뒤 방사형 스피드 라인을 그리고, 파편은 레이파이어에서 온다. 안젤리나 졸리의 메타휴먼 스터디는 머리카락 덩어리의 30퍼센트를 흐트러뜨린다. 양식화된 호랑이는 노멀에 붓질을 담는다. 렌더맨 28은 점을 조명으로 바꾼다. 잭시티는 PDF가 아니라 운전해서 들어가는 포트폴리오다. 아이언맨은 슈트 하나를 사분면 넷으로 가른다. 스파이더버스는 마일스를 마일스와 마주 보게 한다. 파스너 줄은 모델 가장자리를 따라 클릭할 수 있다.",
+   "items": ["2026-12-11-6", "2026-12-11-13", "2026-12-10-6", "2026-12-10-10", "2026-12-09-5", "2026-12-09-9", "2026-12-07-5", "2026-12-08-5"]
+  },
+  {
+   "tag": "Design",
+   "en": "One design story, and it led Monday. Cicada is Irulan's leisure ornithopter for Dune Part Three, still on the cranes. The body colour is a 1981 Porsche 911. The hull takes the Lotus Esprit. It is a vehicle you look at before you ask what it drives, which is why it opened the week ahead of the cabins. Guangzhou's other objects, the turning seats and the ceiling panes, were filed with the cockpits. Nothing else in the five days sat in Design. No heart, and no skip. The ornithopter was the picture. The rest of the week answered it with type.",
+   "zh": "一条设计，而且它领了周一。Cicada是《沙丘3》里伊茹兰的休闲扑翼机，还在吊车上。车身颜色是一辆1981年的保时捷911。船体取自莲花Esprit。你还没问它怎么开，就已经在看它，所以它排在那些座舱前面，打开了这一周。广州的其他物件，会转的座椅和顶棚的窗，归到了座舱里。这五天里没有别的故事落在设计。没有红心，也没有“不想看”。扑翼机是那张图。这一周剩下的时间用字体去接它。",
+   "ko": "디자인 하나, 그리고 그것이 월요일을 열었다. 시카다는 듄 파트 3에서 이룰란의 여가용 오니솝터이고, 아직 크레인 위에 있다. 차체 색은 1981년 포르쉐 911이다. 선체는 로터스 에스프리에서 왔다. 어떻게 달리는지 묻기 전에 이미 보고 있게 되고, 그래서 콕핏들보다 앞에 서서 주를 열었다. 광저우의 다른 물건, 도는 시트와 천장 창은 콕핏으로 넣었다. 닷새 동안 디자인에 앉은 다른 이야기는 없다. 하트도, 스킵도 없다. 오니솝터가 그 그림이었다. 주의 나머지는 서체로 받았다.",
+   "items": ["2026-12-07-1"]
+  },
+  {
+   "tag": "Industrial",
+   "en": "Four objects, none hearted. Daniel Arsham's Leica Q3 refuses colour: the A leaves the dial, 999 bodies at $9,900. Sihoo's Doro C300 Pro V2 locks at 105, 120 and 135 degrees, and on the white chair the spring column stays in view, a spine bolted to the shell. Analogue's DAC puts a Game Boy on a tube for $90. A Hot Wheels chronograph wears Spectraflame on the dial. The Leica is the one you would photograph. The chair is the one that shows its mechanism. The DAC is a picture of a signal changing format.",
+   "zh": "四件物品，没有红心。Daniel Arsham的徕卡Q3拒绝彩色：表盘上的A没了，999台，9900美元。Sihoo的Doro C300 Pro V2锁在105、120和135度，白色那把把弹簧柱留在外面，像一根拧在壳体上的脊柱。Analogue的DAC用90美元把一台Game Boy接到显像管上。一块Hot Wheels计时码表把Spectraflame放在表盘上。徕卡是你会拍下来的那一台。椅子是把机构露出来的那一把。DAC是一张信号在换格式的图。",
+   "ko": "사물 넷, 하트 없음. 대니얼 아샴의 라이카 Q3는 색을 거절한다. 다이얼에서 A가 빠지고, 999대, 9900달러. 시후의 도로 C300 프로 V2는 105, 120, 135도에서 잠기고, 흰색 의자에서는 스프링 기둥이 밖에 남아 셸에 볼트로 고정된 척추처럼 보인다. 아날로그의 DAC는 90달러로 게임보이를 브라운관에 올린다. 핫휠 크로노그래프는 다이얼에 스펙트라플레임을 얹는다. 라이카는 찍고 싶어지는 하나다. 의자는 기구를 보여주는 하나다. DAC는 신호가 형식을 바꾸는 그림이다.",
+   "items": ["2026-12-10-14", "2026-12-11-16", "2026-12-09-16", "2026-12-08-16"]
+  }
+ ],
+ "top": [],
+ "feedback": {
+  "skipped": [],
+  "actions": {
+   "en": "This week drew no hearts and no skips, so the five editions did not say which kind of story to repeat or to drop. The rolling window is the same: \"0 reaction(s) in the window (< 5): not enough signal, base quotas apply.\" Next week stays on the base mix: HMI 4, Micromobility 1, AI 2, Visual 6, Realtime 2, Product 1. No source is favoured, and none is deprioritised.",
+   "zh": "这一周没有红心，也没有“不想看”，五期没有说明该多做或少做哪一类。滚动窗口一样：“0 reaction(s) in the window (< 5): not enough signal, base quotas apply.”下周维持基础配比：HMI 4、微出行 1、AI 2、视觉 6、实时 2、产品 1。没有来源被优先，也没有来源被降权。",
+   "ko": "이번 주는 하트도 스킵도 없어서, 다섯 판이 어떤 이야기를 더 하거나 덜 할지 말하지 않는다. 굴리는 창도 같다. “0 reaction(s) in the window (< 5): not enough signal, base quotas apply.” 다음 주는 기본 배분이다. HMI 4, 마이크로모빌리티 1, AI 2, 비주얼 6, 리얼타임 2, 제품 1. 우선하는 출처도, 뒤로 미는 출처도 없다."
+  }
+ }
+}
