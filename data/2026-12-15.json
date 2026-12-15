@@ -9,7 +9,9 @@
   "ko": "앞좌석 둘이 한 화면에 그려지고, 쿠션마다 점이 있다. 점을 끌면 그 부분이 움직인다. 시트 버튼이 없는 사이버캡과 같은 제스처다. 스티어링과 미러가 시트 옆에 있고, 휠의 스크롤이 탭을 바꾼다. 스티어링은 휠을 정면과 측면에서 그려 기울기와 거리를 맞춘다. 미러는 화살표와 후진 틸트, 자동 딤, 자동 폴드다. 안내가 자세를 프로필에 저장하거나 이전으로 되돌린다. 수동 칼럼인 기본 모델 3과 모델 Y는 시트와 미러만 받는다.",
   "src": "Not a Tesla App",
   "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video",
-  "img_url": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/tesla-holiday-update-seat-mirror-steering-controls-2.webp/f1f4c82b3fd9869750139b06b6e21f75/tesla-holiday-update-seat-mirror-steering-controls-2.jpg"
+  "img_url": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/tesla-holiday-update-seat-mirror-steering-controls-2.webp/f1f4c82b3fd9869750139b06b6e21f75/tesla-holiday-update-seat-mirror-steering-controls-2.jpg",
+  "img": "assets/2026-12-15-1.jpg",
+  "img_src": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/tesla-holiday-update-seat-mirror-steering-controls-2.webp/f1f4c82b3fd9869750139b06b6e21f75/tesla-holiday-update-seat-mirror-steering-controls-2.jpg"
  },
  {
   "tag": "Motion",
@@ -22,7 +24,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/andre-pires-crafts-cg-tribute-to-japanese-performance-cars/",
   "video": "https://www.stashmedia.tv/andre-pires-crafts-cg-tribute-to-japanese-performance-cars/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Digital-Artist-Andre-Pires-animates-a-CG-Tribute-to-Japanese-Performance-Cars-in-the-short-film-Rising-Legacy-_-STASH-MAGAZINE8-1-640x360.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Digital-Artist-Andre-Pires-animates-a-CG-Tribute-to-Japanese-Performance-Cars-in-the-short-film-Rising-Legacy-_-STASH-MAGAZINE8-1-640x360.jpg",
+  "img": "assets/2026-12-15-2.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Digital-Artist-Andre-Pires-animates-a-CG-Tribute-to-Japanese-Performance-Cars-in-the-short-film-Rising-Legacy-_-STASH-MAGAZINE8-1-640x360.jpg"
  },
  {
   "tag": "Realtime",
@@ -34,7 +38,9 @@
   "ko": "검은 보드, 붉은 숫자가 가동 한계를 세고, 동기율과 AT 필드, 플러그 깊이가 있다. 소함의 에반게리온 UI는 MIT의 리액트 컴포넌트 42개다. 경보, AT 필드 모니터라는 벌집, 녹적 블록의 뉴럴 커넥션, 겹친 파형. 일본어 민초가 수치 옆에 있고 검정과 주황 줄이 깐다. 오리지널은 1995년 팔레트다. 모던은 어두운 회색 패널이다. 모노는 카운트다운을 한 색으로 내린다. 조각은 shadcn으로 복사되므로 줄과 서체를 파일에서 고친다.",
   "src": "GIGAZINE",
   "url": "https://gigazine.net/gsc_news/en/20261214-evangelion-ui/",
-  "img_url": "https://i.gzn.jp/img/2026/12/14/evangelion-ui/00.png"
+  "img_url": "https://i.gzn.jp/img/2026/12/14/evangelion-ui/00.png",
+  "img": "assets/2026-12-15-3.png",
+  "img_src": "https://i.gzn.jp/img/2026/12/14/evangelion-ui/00.png"
  },
  {
   "tag": "AI",
@@ -44,7 +50,9 @@
   "zh": "精选连接器在Figma社区有了架子。页面上的Try in会问打开哪个文件，然后登录那项服务。智能体对话里，架子在加号下，先Connectors再Manage。智能体可以读连接器里的内容并写回，覆盖Design、FigJam、Slides、Specs和Make。核验过的一组里有Notion、Linear、Slack和GitHub。每个人自己登录。",
   "ko": "추천 커넥터가 피그마 커뮤니티에 선반을 가진다. 페이지의 Try in은 어느 파일을 열지 묻고 그 서비스에 로그인시킨다. 에이전트 채팅에서 선반은 더하기 아래, 커넥터, 그리고 관리다. 에이전트는 커넥터의 내용을 읽고 다시 쓰며, 디자인, 피그잼, 슬라이드, 스펙, 메이크를 가로지른다. 노션, 리니어, 슬랙, 깃허브가 검증 목록에 있다. 로그인은 사람마다 한다.",
   "src": "Figma",
-  "url": "https://www.figma.com/release-notes/?title=discover-connectors-in-the-community"
+  "url": "https://www.figma.com/release-notes/?title=discover-connectors-in-the-community",
+  "img": "assets/2026-12-15-4.png",
+  "img_src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
  },
  {
   "tag": "Cockpit",
@@ -56,7 +64,9 @@
   "ko": "기계식 열쇠, 이어서 조작부가 대시에서 올라오고, 화면은 떠날 수 있다. 마세라티 트리덴테는 12월 10일 모데나 마세라티 데이에서 휠과 계기를 대시에서 앞으로 자라는 한 덩어리로 둔다. 1971년 주지아로 부메랑은 다이얼을 휠 안에 넣었다. 여기서는 유리가 숨어도 클러스터가 보인다. 적갈 가죽, 알칸타라, 맨 금속이 손으로 세 겹 올린 Blu Nettuno와 맞선다. 트라이던트는 통금속 밀링이다. 걸윙 넷, 둘은 좌석, 둘은 짐. 실 글씨는 알피에리의 필적이다. 부세가 붙인 이름은 에모셔널 모더니티다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/14/maseratis-tridente-concept-brings-back-the-mechanical-key-and-makes-its-screen-disappear/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/maseratis-tridente-concept-brings-back-the-mechanical-key-and-makes-its-screen-disappear/maserati_tridente_concept_1.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/maseratis-tridente-concept-brings-back-the-mechanical-key-and-makes-its-screen-disappear/maserati_tridente_concept_1.jpg",
+  "img": "assets/2026-12-15-5.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/maseratis-tridente-concept-brings-back-the-mechanical-key-and-makes-its-screen-disappear/maserati_tridente_concept_1.jpg"
  },
  {
   "tag": "Visual",
@@ -68,7 +78,9 @@
   "ko": "밤의 테니스 코트는 로고에 묶이지 않고 그려져 있다. 루카스 도라도는 시포트 라켓 클럽의 세계를 만들었다. US 오픈 동안 사우스 스트리트 시포트를 삼 주 차지하는 풀 사이즈 코트, 클럽하우스, 시네마다. 잡지는 마크가 이미 있었고, 그 주변의 세계를 원했다. 문장 나이트 세션은 일 년치의 고요와 멜랑콜리, 그리고 자정을 넘는 경기다. 그는 보통 방을 그린다. 빅토리아 음보코와 라파엘 나달의 이전 표지가 민 초상은 새것이었다. 나달은 자신의 표지를 올렸다. 화면과 인쇄는 크기마다 파일을 다시 만들었다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/inspiration/lucas-dorados-visual-world-for-racquet-magazine-is-full-of-beauty-mystery-and-nostalgia",
-  "img_url": "https://media.creativeboom.com/ac3548d2-5ad5-4d43-829f-0b91f577a4ea/conversions/b000d34662fa0bf2ca2ea7620f5fb5eaf4f0db6a-medium.webp"
+  "img_url": "https://media.creativeboom.com/ac3548d2-5ad5-4d43-829f-0b91f577a4ea/conversions/b000d34662fa0bf2ca2ea7620f5fb5eaf4f0db6a-medium.webp",
+  "img": "assets/2026-12-15-6.webp",
+  "img_src": "https://media.creativeboom.com/ac3548d2-5ad5-4d43-829f-0b91f577a4ea/conversions/b000d34662fa0bf2ca2ea7620f5fb5eaf4f0db6a-medium.webp"
  },
  {
   "tag": "Micromobility",
@@ -79,7 +91,9 @@
   "ko": "코브 450RR에서 지도가 계기판을 채우고, 기어와 속도는 오른쪽 띠에 남는다. 모토덱은 전화 앱을 그 계기판의 픽셀로 올린다. 눌러 맞춘 자동차 카드가 아니다. 전화는 잠가도 지도가 남고, 잘린 자동차 위젯이 아니라 가오더의 이륜 안내를 쓴다. 바로가기가 앱을 바꾼다. 12월 9일에 탔고 13일에도 유지됐다. 프로토콜 여섯, 차종 42, 그 안에 나인봇. 개발자 스위치는 켜 두어야 하고, 작은 계기판에서는 글자가 줄어든다.",
   "src": "GitHub",
   "url": "https://github.com/zhanxin-xu/MotoDeck",
-  "img_url": "https://raw.githubusercontent.com/zhanxin-xu/MotoDeck/main/docs/images/kove-450rr.gif"
+  "img_url": "https://raw.githubusercontent.com/zhanxin-xu/MotoDeck/main/docs/images/kove-450rr.gif",
+  "img": "assets/2026-12-15-7.gif",
+  "img_src": "https://raw.githubusercontent.com/zhanxin-xu/MotoDeck/main/docs/images/kove-450rr.gif"
  },
  {
   "tag": "Interaction",
@@ -90,7 +104,9 @@
   "ko": "손뼉이 작은 컬러 화면에서 파형이 된다. 거기서 잘라 패드 12개 중 하나에 올리거나 한 테이크를 여러 패드에 나눈다. REC가 루프를 유지해 박수는 가고, 베이스와 멜로디가 뒤에 쌓인다. 모드 버튼 넷이 패드를 바꾸고 화면이 세트를 적는다. PLAY는 루프에 쓰지 않고 시험한다. FX는 타격을 반복하고, 필터를 열거나, 테이프처럼 늦춘다. 조와 스케일이 내장 베이스, 멜로디, 코드를 그 음에 둔다. 인스타콘의 상자는 스피커와 배터리가 있고, 하드웨어는 KANTAN Play와 같다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/14/kantan-sampler-turns-a-handclap-into-a-beat-without-a-computer/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/kantan-sampler-turns-a-handclap-into-a-beat-without-a-computer/kantan-sampler-05.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/kantan-sampler-turns-a-handclap-into-a-beat-without-a-computer/kantan-sampler-05.jpg",
+  "img": "assets/2026-12-15-8.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/kantan-sampler-turns-a-handclap-into-a-beat-without-a-computer/kantan-sampler-05.jpg"
  },
  {
   "tag": "Motion",
@@ -102,7 +118,9 @@
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/news/lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-chaotic-campaign/",
   "video": "https://lbbonline.com/work/189986",
-  "img_url": "https://media.creativeboom.com/18ff362b-2a74-4cb9-87be-9b2ceb931897/conversions/eba564db2be058e79cc4cf1937ac68ce519ae230-medium.webp"
+  "img_url": "https://media.creativeboom.com/18ff362b-2a74-4cb9-87be-9b2ceb931897/conversions/eba564db2be058e79cc4cf1937ac68ce519ae230-medium.webp",
+  "img": "assets/2026-12-15-9.webp",
+  "img_src": "https://media.creativeboom.com/18ff362b-2a74-4cb9-87be-9b2ceb931897/conversions/eba564db2be058e79cc4cf1937ac68ce519ae230-medium.webp"
  },
  {
   "tag": "AI",
@@ -123,7 +141,9 @@
   "ko": "보위라는 닥스훈트는 그림처럼 늘어나고, 동시에 3D 메시다. 다니엘 마르티네스 라라의 클레이 펜슬은 블렌더 스튜디오 랩에서 그리스 펜슬 움직임으로 메시를 만든다. 릭 슈터는 첫 스컬프트에서 숏까지의 경로를 적었다. 스티키GP는 다른 반쪽이다. 그리스 펜슬 선이 아래 메시와 함께 변형되고, 파블로 푸르니에의 NPR 테스트에서 왔다. 시몬 토메스는 내장을 기다리지 않고 셋업 파일을 냈다. 둘 다 블렌더 스튜디오 구독이 필요하다. 남겨 둘 것은 몸에서 벗겨지지 않는 선이다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/blender-studio-opens-up-its-experimental-grease-pencil-workflows",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51459/images/6b20178dc1491/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51459/images/6b20178dc1491/contain_1200x630.jpg",
+  "img": "assets/2026-12-15-11.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51459/images/6b20178dc1491/contain_1200x630.jpg"
  },
  {
   "tag": "Visual",
@@ -134,7 +154,9 @@
   "ko": "인물은 저지 위에 잉크로 그려지고, 벽에 찍힌 뒤, 몸이 일그러질 때까지 당겨진다. 그다음에야 유화가 올라간다. 멕시코시티의 엘런 핸슨은 물감 전에 젤을 열다섯 겹 깐다. 포소 데 라 무에르테의 Wishing Well 2는 두 번 늘어나고, 밑그림이 겹치며, 산성 초록과 마젠타라 두 번째 인물이 뒤에 탄다. 스펙테이터스는 작은 그림 일곱이 빈 가운데를 두른다. 글리터와 라인스톤이 수영과 스케이트 위에 앉는다. 일그러짐이 구도다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head/",
-  "img_url": "https://media.creativeboom.com/b87068d7-dbe4-4fa9-a6b8-23f811b7db32/conversions/88b33f2db55ee180eda103d98ddb40b8ce105128-medium.webp"
+  "img_url": "https://media.creativeboom.com/b87068d7-dbe4-4fa9-a6b8-23f811b7db32/conversions/88b33f2db55ee180eda103d98ddb40b8ce105128-medium.webp",
+  "img": "assets/2026-12-15-12.webp",
+  "img_src": "https://media.creativeboom.com/b87068d7-dbe4-4fa9-a6b8-23f811b7db32/conversions/88b33f2db55ee180eda103d98ddb40b8ce105128-medium.webp"
  },
  {
   "tag": "Interaction",
@@ -144,7 +166,9 @@
   "zh": "原本有Android Auto天气卡片的车上，卡片没了，播放器更宽。这就是让地图铺满圆屏的那版Cielo测试。包括天气的小组件这一波没有，没有东西能把卡片放回去。从Coolwalk以来，预报做过卡片、图标、空白，然后又是卡片。小组件没有日期。已经上路的测试的后续：这一波拿掉天气卡片，歌占住它的位置。",
   "ko": "날씨 카드가 있던 차에서 카드는 없어지고 플레이어는 더 넓다. 지도가 둥근 화면을 채우게 한 그 시엘로 베타다. 날씨를 포함한 위젯은 이번 파동에 없어, 카드를 되돌릴 것이 없다. 쿨워크 이후 예보는 카드, 아이콘, 빈칸, 다시 카드였다. 위젯의 날짜는 없다. 이미 도로에 있는 베타의 후속이다. 이번 파동은 날씨 카드를 빼고, 노래가 그 자리를 차지한다.",
   "src": "9to5Google",
-  "url": "https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/"
+  "url": "https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/",
+  "img": "assets/2026-12-15-13.jpg",
+  "img_src": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/YouTube-Music-sidebar-widget-on-Android-Auto.jpg?quality=82&strip=all&resize=1200,628"
  },
  {
   "tag": "Visual",
@@ -154,7 +178,9 @@
   "zh": "新古典拱廊正面是一枚霓虹第六环。Tim Etchells把Aristotle Onassis想给奥林匹克航空加的第六奥运环，做成Six Rings的标志和立面，在雅典Patission 99号。Loukas Bakas用脚手架连接两层。每个房间是一套家：厨房有花，客厅有衣服，健身房有运动装。Yohji Yamamoto在雅典的第一间店中店坐在雕塑般的金属柜上。一辆旧宝马作为Pressure的装置停在室内。拱廊是Matala。从街上望，霓虹就是招牌。",
   "ko": "신고전 아케이드 정면에 네온 여섯 번째 고리. 팀 에철스는 올림픽 항공을 위한 오나시스의 여섯 번째 고리를 아테네 파티시온 99번지 식스 링스의 마크와 파사드로 만들었다. 루카스 바카스는 비계로 층을 잇는다. 방은 집이다. 부엌에 꽃, 거실에 옷, 체육관에 운동복. 요지 야마모토의 아테네 첫 샵인샵은 조각 같은 금속 카운터 위다. 빈티지 BMW가 프레셔의 설치로 실내에 있다. 아케이드는 마탈라. 거리에서 네온이 간판이다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/architecture/onassis-foundation-global-fashion-greek-creativity-historic-athens-arcade-six-rings-tim-etchells-loukas-bakas/"
+  "url": "https://www.designboom.com/architecture/onassis-foundation-global-fashion-greek-creativity-historic-athens-arcade-six-rings-tim-etchells-loukas-bakas/",
+  "img": "assets/2026-12-15-14.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/11/onassis-foundation-global-fashion-greek-creativity-historic-athens-arcade-six-rings-tim-etchells-loukas-bakas-designboom-1200-2.jpg"
  },
  {
   "tag": "Industrial",
@@ -164,7 +190,9 @@
   "zh": "一条长凳、一把椅子、一个柜子和墙纸，印着还不存在的动物。BGGB的Sara Bologna和Luca Gruber在卢布尔雅那Center Rog做了Arquà Manuscript。七种生物被写成已经适应数据中心和锂矿。Proteus sitiens是瞎眼洞穴龙，住在服务器冷却水里。Silvoteuthis perennis是章鱼，住在被废热捂暖的森林。形象由提示生成，故障被留下，再切进木材和织物。纹样是那张图。家具只是托住它。",
   "ko": "벤치, 의자, 캐비닛, 벽지에 아직 없는 동물이 찍혀 있다. BGGB의 사라 볼로냐와 루카 그루버가 류블랴나 센터 로그에서 아르쿠아 매뉴스크립트를 만들었다. 생물 일곱은 데이터 센터와 리튬 갱에 적응한 듯 적혀 있다. Proteus sitiens는 서버 냉각수에 사는 눈먼 동굴 용이다. Silvoteuthis perennis는 배기열로 데운 숲의 문어다. 형상은 프롬프트로 나왔고 글리치는 남긴 채 목재와 천에 새겼다. 장식이 그림이다. 가구는 받칠 뿐이다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/design/medieval-folklore-ecologies-ai-bggb-studio-furniture-textile-arqua-manuscript-collection/"
+  "url": "https://www.designboom.com/design/medieval-folklore-ecologies-ai-bggb-studio-furniture-textile-arqua-manuscript-collection/",
+  "img": "assets/2026-12-15-15.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/arqua-manuscript-collection-bggb-studio-artificial-intelligence-furniture-textiles-designboom-1200.jpg"
  },
  {
   "tag": "Design",
@@ -174,6 +202,8 @@
   "zh": "圆镜用线吊在不同高度，柱子是镜面钢，树被读两遍。LZA的LUNER Coffee在成都麓湖一座岛上，弯曲的玻璃亭，208平方米，中庭留给原有的树。风口在地板里，天花是一整片米白，只接影子。柜台混着哑光、抛光和穿孔钢，接缝看得见。木材铺地面、桌子和手碰到的地方。圆形洗手间重复那条曲线，直到一只三角形的盆。",
   "ko": "둥근 거울이 높이를 달리해 철사에 매달리고, 기둥은 거울 연마 강이라 나무가 두 번 읽힌다. LZA의 루너 커피는 청두 룩스레이크스 섬의 굽은 유리 파빌리온, 208제곱미터, 안뜰은 이미 있던 나무에 열려 있다. 환기구는 바닥에 있어 천장은 그림자를 받는 한 장의 오프화이트다. 카운터는 무광, 연마, 타공 강이고 이음은 보인다. 목재는 바닥과 테이블, 손이 닿는 곳을 덮는다. 둥근 세면실은 곡선을 반복하고 세모 세면대까지 간다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/architecture/mirror-polished-stainless-steel-curved-glazing-chengdu-cafe-lza-lakeside-foliage-luner-coffee/"
+  "url": "https://www.designboom.com/architecture/mirror-polished-stainless-steel-curved-glazing-chengdu-cafe-lza-lakeside-foliage-luner-coffee/",
+  "img": "assets/2026-12-15-16.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/luner-coffee-lza-curved-glazing-mirrors-steel-interior-lake-china-designboom-1200-1.jpg"
  }
 ]
