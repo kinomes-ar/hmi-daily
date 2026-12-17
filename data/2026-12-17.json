@@ -9,7 +9,9 @@
   "ko": "운전자 30명(평균 약 20세)이 시뮬레이터에서 65 mph로 차 화면의 단어를 읽었다. Neue Frutiger, Eurostile, Roboto를 같은 x높이로 두 화면에 올렸다. 네모난 Eurostile은 Neue Frutiger보다 읽기 오류가 약 60% 많고, 반응은 18% 느리며, 화면을 보는 시간이 9.1% 길었다. Android Auto의 Roboto는 그 사이에 있다. 화면을 비워도 격차는 줄지 않는다. 같은 시험이 HUD로 넘어간다.",
   "src": "Monotype",
   "url": "https://www.monotype.com/company/press-release/typeface-legibility-car-screens",
-  "img_url": "https://www.monotype.com/sites/default/files/2026-12/TRC-Assets.png"
+  "img_url": "https://www.monotype.com/sites/default/files/2026-12/TRC-Assets.png",
+  "img": "assets/2026-12-17-1.png",
+  "img_src": "https://www.monotype.com/sites/default/files/2026-12/TRC-Assets.png"
  },
  {
   "tag": "Motion",
@@ -22,7 +24,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/",
   "video": "https://www.stashmedia.tv/watch-media-works-latest-motion-research-windborne/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Media-Work-short-CG-motion-film-Windborne-_-STASH-MAGAZINE8.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Media-Work-short-CG-motion-film-Windborne-_-STASH-MAGAZINE8.jpg",
+  "img": "assets/2026-12-17-2.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Media-Work-short-CG-motion-film-Windborne-_-STASH-MAGAZINE8.jpg"
  },
  {
   "tag": "Interaction",
@@ -34,7 +38,9 @@
   "ko": "이마의 카메라 두 대가 수술 부위를 3x에서 4x로 찍어 투명 OLED에 올린다. 확대된 조각은 시선 안에 있고, 수술실의 나머지는 실제 빛이다. 영남대 YUPD의 명훈 천이 만든 옵티비전 AR은 시선으로 줌을 바꾼다. 두 손은 환자에게 남는다. 패널의 경로는 가변 렌즈, 고속 CMOS, 그다음 프레임 버퍼를 줄이려는 FPGA와 이미지 프로세서다. 바이저는 세척을 위해 분리된다. 렌더는 은백과 올블랙이다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/16/a-student-designed-ar-surgical-loupes-with-a-see-through-hud-that-could-change-medicine-forever/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/a-student-designed-ar-surgical-loupes-with-a-see-through-hud-that-could-change-medicine-forever/optivision_ar_1.jpeg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/a-student-designed-ar-surgical-loupes-with-a-see-through-hud-that-could-change-medicine-forever/optivision_ar_1.jpeg",
+  "img": "assets/2026-12-17-3.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/a-student-designed-ar-surgical-loupes-with-a-see-through-hud-that-could-change-medicine-forever/optivision_ar_1.jpeg"
  },
  {
   "tag": "AI",
@@ -45,7 +51,9 @@
   "ko": "포토샵 28.1, 라이트룸 10.1, 라이트룸 클래식 16.1의 환경설정에 한 줄이 생긴다. 생성형 AI 기능 사용. 끄면 생성형 채우기, 생성형 확장 등은 메뉴에 남고 회색이 되어, 어떤 도구가 생성 모델인지 보인다. 라이트룸에서는 위치에 따라 회색이 되거나 숨는다. 피사체 선택과 마스킹은 생성형이 아니라서 남는다. 스위치는 기본으로 켜져 있다. 파일에 이미 있는 메타데이터는 지우지 않고, 서드파티 플러그인도 건드리지 않는다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/",
-  "img_url": "https://media.creativeboom.com/22a36756-c2ab-4e57-82b3-ff4add2b637e/conversions/1b88bf7d22c6cfded0149b4d5b3b94b0f31a208f-medium.webp"
+  "img_url": "https://media.creativeboom.com/22a36756-c2ab-4e57-82b3-ff4add2b637e/conversions/1b88bf7d22c6cfded0149b4d5b3b94b0f31a208f-medium.webp",
+  "img": "assets/2026-12-17-4.webp",
+  "img_src": "https://media.creativeboom.com/22a36756-c2ab-4e57-82b3-ff4add2b637e/conversions/1b88bf7d22c6cfded0149b4d5b3b94b0f31a208f-medium.webp"
  },
  {
   "tag": "Visual",
@@ -57,7 +65,9 @@
   "ko": "DNCO가 케틀스 야드 기념을 위해 만든 마크는 점으로 쌓은 70이다. 케임브리지 역 포스터에서 정원까지 크기가 바뀌고, 때로는 가장자리 밖으로 잘려 추상 형태가 된다. 음각, 다이컷, 또는 모션 속에서 그림을 감싸는 틀로 쓴다. 등장은 짐 이드의 돌 나선을 따른다. 느리고, 조금 돌 뿐, 터지지 않는다. 색은 세 전시에서 온다. 라일락과 짙은 남색, 코랄과 핏빛, 하늘색과 숲 녹색. 크리스토퍼 우드, 모나 하툼, 미로의 서커스.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/",
-  "img_url": "https://media.creativeboom.com/405f8982-ca04-44ad-b56a-a1c83fc80844/conversions/46bd48a3248bb710dd4e1c0580b248edc6810810-medium.webp"
+  "img_url": "https://media.creativeboom.com/405f8982-ca04-44ad-b56a-a1c83fc80844/conversions/46bd48a3248bb710dd4e1c0580b248edc6810810-medium.webp",
+  "img": "assets/2026-12-17-5.webp",
+  "img_src": "https://media.creativeboom.com/405f8982-ca04-44ad-b56a-a1c83fc80844/conversions/46bd48a3248bb710dd4e1c0580b248edc6810810-medium.webp"
  },
  {
   "tag": "Realtime",
@@ -68,7 +78,9 @@
   "ko": "블렌드애니씽은 동작을 인코딩하고, 관절을 프레임마다 벡터 하나로 모은 뒤, 다른 스켈레톤에 디코딩한다. 블렌더 NLA 에디터에서 두 스트립을 원하는 길이만큼 겹치고, 인플루언스 커브가 블렌드를 만든 다음, 클립은 파일로 돌아와 고칠 수 있다. 관절 이름은 오른쪽 무릎이 오른쪽 무릎을 찾게 한다. 트루본즈 주에서 나는 새의 동작이 뱀에 앉는다. 날갯짓은 머리와 꼬리로 간다. SIGGRAPH 2026 포스터이고, 플러그인은 오픈 소스다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/how-blendanything-transfers-motion-between-different-character-rigs",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51069/images/6afcab6814550/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51069/images/6afcab6814550/contain_1200x630.jpg",
+  "img": "assets/2026-12-17-6.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51069/images/6afcab6814550/contain_1200x630.jpg"
  },
  {
   "tag": "Motion",
@@ -79,7 +91,9 @@
   "ko": "산타의 기본 메시는 생성 패스에서 나온다. 프레임스토어 아티스트가 그것을 다듬고, 리그하고, 연기를 손으로 애니메이트한다. 릭 콤라인이 2026년 연말 필름을 연출했다. 콘셉트 드로잉이 공간을 정하고, 최종 프레임은 전통 합성이다. 리드 AI 아티스트 웨이잉 진이 존 우리아르테 사스트레, 마테오 콜로넬리, 리언 린, 테오필 파랑과 작업했다. 타이틀 CD는 샤론 록. 스튜디오는 같은 파이프라인의 메이킹도 잘랐다. STASH가 12월 16일에 둘 다 올렸다.",
   "src": "STASH",
   "url": "https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/",
-  "video": "https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/"
+  "video": "https://www.stashmedia.tv/heres-how-the-framestore-crew-spared-a-thought-for-santa/",
+  "img": "assets/2026-12-17-7.jpg",
+  "img_src": "http://www.stashmedia.tv/wp-content/uploads/Spare-a-Thought-for-Santa-2026-Framestore-Holiday-film-_-STASH-MAGAZINE8.jpg"
  },
  {
   "tag": "Interaction",
@@ -90,7 +104,9 @@
   "ko": "캄바스 12 Gen 3는 12.2인치 펜 디스플레이다. 1920×1200, 16:10이라 같은 너비의 16:9보다 세로 캔버스가 길다. 유리는 합착되어 펜촉과 그림 사이 틈을 줄이고, 에칭으로 난반사와 마찰을 만든다. 배터리 없는 펜은 16,384단계 압력과 기울기를 읽는다. 한쪽에 다이얼 두 개와 단축키 다섯 개가 빈손 거리에 있다. 하나는 브러시 크기, 하나는 줌. 화면을 끄면 같은 면이 모니터를 보는 펜 타블렛이 된다. 컴퓨터나 안드로이드 기기가 필요하다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/16/this-compact-huion-drawing-display-keeps-your-keyboard-from-interrupting-your-art/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-compact-huion-drawing-display-keeps-your-keyboard-from-interrupting-your-art/huion-kamvas-12-gen3-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-compact-huion-drawing-display-keeps-your-keyboard-from-interrupting-your-art/huion-kamvas-12-gen3-01.jpg",
+  "img": "assets/2026-12-17-8.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/this-compact-huion-drawing-display-keeps-your-keyboard-from-interrupting-your-art/huion-kamvas-12-gen3-01.jpg"
  },
  {
   "tag": "Visual",
@@ -102,7 +118,9 @@
   "ko": "거칠게 그린 검은 미소가 붙은 거대한 노란 풍선이 회색 거리 위에 떠 있다. 부서진 건물, 잔해, 기울어진 전봇대, 작은 사람. 뱅크시가 12월 16일 이 그림을 올렸고, 캡션은 The office party다. 벽은 뉴포트 스키너 스트리트, 데이비스 플로리스트 옆이다. 11월 20일 저녁 가게가 문을 닫을 때는 없었고, 다음 날 아침에 있었다. 노랑은 화면에서 유일한 채도다. 미소는 파티 장식이고, 그 아래 거리는 아니다.",
   "src": "designboom",
   "url": "https://www.designboom.com/art/banksy-latest-mural-giant-yellow-smiley-balloon-city-ruins-newport/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/banksy-latest-mural-giant-yellow-smiley-balloon-city-ruins-newport-designboom-1200.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/banksy-latest-mural-giant-yellow-smiley-balloon-city-ruins-newport-designboom-1200.jpg",
+  "img": "assets/2026-12-17-9.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/banksy-latest-mural-giant-yellow-smiley-balloon-city-ruins-newport-designboom-1200.jpg"
  },
  {
   "tag": "AI",
@@ -112,7 +130,9 @@
   "zh": "在Slack线程里，@Figma读消息和附件，然后去改关联的文件。它可以按这条线程里的意见改稿，把某个人打出来的想法做成可交互原型，把对话收成一块写着决定和下一步的FigJam，或者找出文件和组件发回来。它边做边在线程里贴进度。同事在同一条里接着问。管理员要安装或升级Figma for Slack，并批准新权限。这些回合消耗Figma AI额度。",
   "ko": "슬랙 스레드에서 @Figma는 메시지와 첨부를 읽고, 연결된 파일을 고친다. 그 스레드의 메모를 반영하고, 누군가 친 아이디어로 인터랙티브 프로토타입을 만들며, 대화를 결정과 다음 단계가 적힌 피그잼으로 바꾸거나, 파일과 컴포넌트를 찾아 다시 올린다. 작업 중 스레드에 진행을 쓴다. 동료는 같은 곳에서 답한다. 관리자가 Figma for Slack을 설치하거나 올리고, 새 권한을 승인해야 한다. 이 턴은 피그마 AI 크레딧을 쓴다.",
   "src": "Figma",
-  "url": "https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack"
+  "url": "https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack",
+  "img": "assets/2026-12-17-10.png",
+  "img_src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
  },
  {
   "tag": "Visual",
@@ -123,7 +143,9 @@
   "ko": "스쿼시드는 먼저 스케치하고, 잡지와 조각의 스캔으로 화면에서 콜라주를 만든 뒤, 인쇄하고, 붙이고, 연필을 더한 다음, 다시 스캔해 색을 고친다. 테니스는 갈라진 코트다. 두 선수가 몸을 던지고, 라켓을 들었으며, 빛나는 노란 공이 패널 사이 홈에 앉는다. 복싱은 남색 하늘과 노란 폭발 앞에 빨간 종이 반바지의 두 선수를 두고, 뒤에 POW를 둔다. 두 번째 초상은 노란 가발, 파란 아이섀도, 빨간 입술이다. 연필은 스캔이 아닌 마지막 자국이다.",
   "src": "Creative Boom",
   "url": "https://www.creativeboom.com/inspiration/not-taking-everything-quite-so-seriously-inside-sqwasheds-bold-comic-book-collages/",
-  "img_url": "https://media.creativeboom.com/4929001d-91dc-484d-94d8-c8b5091b744c/conversions/2279a43eb75b261a698a8df38826ecffe8417fac-medium.webp"
+  "img_url": "https://media.creativeboom.com/4929001d-91dc-484d-94d8-c8b5091b744c/conversions/2279a43eb75b261a698a8df38826ecffe8417fac-medium.webp",
+  "img": "assets/2026-12-17-11.webp",
+  "img_src": "https://media.creativeboom.com/4929001d-91dc-484d-94d8-c8b5091b744c/conversions/2279a43eb75b261a698a8df38826ecffe8417fac-medium.webp"
  },
  {
   "tag": "Micromobility",
@@ -134,7 +156,9 @@
   "ko": "새 타이거 900은 GT Pro와 랠리 Pro에 7인치 보쉬 터치스크린을 두고, 무선 애플 카플레이와 안드로이드 오토를 받는다. 유리는 1.2 mph, 곧 2 km/h 아래에서만 터치를 받는다. 그 위에서는 핸들바 컨트롤이 맡는다. 전화는 USB-C 충전이 있는 수납함에 둔다. 카플레이와 안드로이드 오토를 끝까지 쓰려면 블루투스 헤드셋이 필요하다. Pro에는 앞뒤 레이더가 있다. 어댑티브 크루즈, 사각지대 보조, 차간거리 보조.",
   "src": "Triumph",
   "url": "https://www.triumphmotorcycles.com/motorcycles/adventure/tiger-900/tiger-900-compare",
-  "img_url": "https://media.triumphmotorcycles.co.uk/image/upload/v1796673912/Tiger_900_Rally_Pro_Portrait_3x4.jpg"
+  "img_url": "https://media.triumphmotorcycles.co.uk/image/upload/v1796673912/Tiger_900_Rally_Pro_Portrait_3x4.jpg",
+  "img": "assets/2026-12-17-12.jpg",
+  "img_src": "https://media.triumphmotorcycles.co.uk/image/upload/v1796673912/Tiger_900_Rally_Pro_Portrait_3x4.jpg"
  },
  {
   "tag": "Realtime",
@@ -145,7 +169,9 @@
   "ko": "릴리 브뢰인은 언리얼 엔진 5에서 웨이파인더를 보고 일본 토끼 신사를 지었다. 더 차가운 그림자, 지붕 기와 위의 더 차가운 보라. 덤불은 복제하고 돌려 수관을 막는다. 포리지 셰이더의 NormalPower와 NormalAdd를 올리면 배경이 평평해져 떠들지 않는다. 안개는 평면 위의 셰이더이고, 밀도, 노이즈, 방향을 조절한다. 나이아가라가 잎을 천천히 떨어뜨린다. 술은 타임라인으로 회전한다. 빛줄기는 직선 이미시브 텍스처가 흐르는 것이다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/how-to-build-stylized-wayfinder-inspired-japanese-hare-shrine-in-unreal-engine-5",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51457/images/6b22b3c428c14/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51457/images/6b22b3c428c14/contain_1200x630.jpg",
+  "img": "assets/2026-12-17-13.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51457/images/6b22b3c428c14/contain_1200x630.jpg"
  },
  {
   "tag": "Motion",
@@ -156,7 +182,9 @@
   "ko": "매끈한 포르쉐 필름을 공동 연출한 올레 페테르스가, 사치 앤 사치 오스트레일리아를 통해 토요타 가주 레이싱의 더 거친 스팟을 연출했다. 속도와 출력 대신, 차고의 태도로 간다. 한계는 밀리고, 약점은 프레임에 남는다. 가드닝 클럽이 CG, VFX, AI를 맡았다. AI 아티스트는 스파이크 잭슨, CG는 찰스 커밍스. 제작은 스위트숍. 음악과 사운드는 슈타우브 오디오. STASH가 12월 15일에 올렸다.",
   "src": "STASH",
   "url": "https://www.stashmedia.tv/ole-peters-the-gardening-go-gonzo-for-gazoo-racing/",
-  "video": "https://www.stashmedia.tv/ole-peters-the-gardening-go-gonzo-for-gazoo-racing/"
+  "video": "https://www.stashmedia.tv/ole-peters-the-gardening-go-gonzo-for-gazoo-racing/",
+  "img": "assets/2026-12-17-14.jpg",
+  "img_src": "http://www.stashmedia.tv/wp-content/uploads/Toyota-GAZOO-Racing-video-by-Ole-Peters-The-Gardening-Club-STASH-MAGAZINE.jpg"
  },
  {
   "tag": "Interaction",
@@ -166,7 +194,9 @@
   "zh": "PaperPop在浏览器里打开，一次画一帧。洋葱皮和传统曝光表放在笔刷旁边。相机可以拍纸上的铅笔测试，或一段定格。导出是4K视频或动态GIF。曾在迪士尼做《美女与野兽》《阿拉丁》《狮子王》《花木兰》的Aaron Blaise和制片人Nick Burch一起做的。应用里没有生成工具。免费版不需要账号。Pro一次$25，加上音频编辑和课程，从弹球和面粉袋开始。12月17日开放。",
   "ko": "페이퍼팝은 브라우저에서 열리고, 한 프레임씩 그린다. 어니언 스킨과 전통 노출 시트가 브러시 옆에 있다. 카메라 캡처는 종이 위의 연필 테스트나 스톱모션을 찍는다. 내보내기는 4K 영상 또는 애니메이션 GIF다. 디즈니에서 미녀와 야수, 알라딘, 라이온 킹, 뮬란을 그린 에런 블레이즈가 프로듀서 닉 버치와 만들었다. 앱 안에 생성 도구는 없다. 무료 버전은 계정이 필요 없다. Pro는 한 번 $25, 오디오 편집과 레슨 두 개가 붙고, 12월 17일에 열린다.",
   "src": "80 Level",
-  "url": "https://80.lv/articles/former-disney-animator-launches-web-based-2d-animation-app"
+  "url": "https://80.lv/articles/former-disney-animator-launches-web-based-2d-animation-app",
+  "img": "assets/2026-12-17-15.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51500/images/6b2282653d154/contain_1200x630.jpg"
  },
  {
   "tag": "Industrial",
@@ -177,6 +207,8 @@
   "ko": "홍익대 졸업 작품, 재홍 전의 아르곤은 아침 식사 가구 안에 약 루틴을 숨긴다. 파우더 블루의 네스트 램프는 따뜻한 빛을 내고, 약 통은 기둥 안에 있다. 기울이면 알약 하나가 받침대의 컵으로 떨어지고, 그 컵에 물을 받는다. 3개월마다 채우는 뚜껑은 한국 옹기 항아리 모양이다. 퍼치 스툴은 앉으면 하체 조성을 읽고, 좌판 아래에서 꺼낸 손잡이가 전신 측정을 끝낸다. 조용욱의 앱은 카메라 컷아웃 옆의 작은 상태 아이콘으로 기록을 확인한다.",
   "src": "designboom",
   "url": "https://www.designboom.com/design/lamp-stool-pill-dispenser-body-monitor-people-daily-medication-argon-jaehong-jeon/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/argon-jaehong-jeon-daily-medication-table-ensemble-lamp-stool-designboom-1200-1.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/argon-jaehong-jeon-daily-medication-table-ensemble-lamp-stool-designboom-1200-1.jpg",
+  "img": "assets/2026-12-17-16.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/argon-jaehong-jeon-daily-medication-table-ensemble-lamp-stool-designboom-1200-1.jpg"
  }
 ]
