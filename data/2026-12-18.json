@@ -9,7 +9,9 @@
   "ko": "OLED 한 장이 실내 중앙에 있고 그림이 둘이다. 패널 앞의 얇은 섀도 마스크가 시선 각도만으로 경로는 운전자에게, 영상은 동승자에게 보낸다. 유리는 터치의 전기 주파수를 읽어 어느 손인지 가리고, 지향 스피커가 각 소리를 한 좌석으로 보낸다. AUMOVIO는 2027년 1월 6일부터 9일까지 라스베이거스 르네상스 호텔의 비공개 룸에서 시연한다. 이음새는 보는 각도다.",
   "src": "AUMOVIO",
   "url": "https://www.aumovio.com/en/company/press/press-releases/20261217-dualviewdisplay.html",
-  "img_url": "https://aumovio.scene7.com/is/image/aumovio/aumovio-pp-dualviewdisplay?qlt=95&wid=1040"
+  "img_url": "https://aumovio.scene7.com/is/image/aumovio/aumovio-pp-dualviewdisplay?qlt=95&wid=1040",
+  "img": "assets/2026-12-18-1.webp",
+  "img_src": "https://aumovio.scene7.com/is/image/aumovio/aumovio-pp-dualviewdisplay?qlt=95&wid=1040"
  },
  {
   "tag": "Motion",
@@ -22,7 +24,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/",
   "video": "https://www.stashmedia.tv/bts-bears-heres-how-nick-ball-untold-studios-made-christmas-just-right-for-morrisons/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Morrisons-holiday-ad-2026-Christmas-Made-Just-Right-by-MJZ-Nick-Ball-Untold-Studios-_-STASH-MAGAZINE8-640x360.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Morrisons-holiday-ad-2026-Christmas-Made-Just-Right-by-MJZ-Nick-Ball-Untold-Studios-_-STASH-MAGAZINE8-640x360.jpg",
+  "img": "assets/2026-12-18-2.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Morrisons-holiday-ad-2026-Christmas-Made-Just-Right-by-MJZ-Nick-Ball-Untold-Studios-_-STASH-MAGAZINE8-640x360.jpg"
  },
  {
   "tag": "Interaction",
@@ -45,7 +49,9 @@
   "ko": "산업용 팔 네 개가 LED 기둥을 둘러싸고, 끝에는 3D 프린트한 도구가 있다. 볼복스 랩스가 끝좌표를 터치디자이너로 보내 입자를 실시간으로 움직인다. 넓은 면을 떠난 입자는 좁은 면에 남는다. 그 가장자리가 방금 한 일의 기록이라, 늦게 와도 일부를 본다. 그 띠의 셰이더는 프롬프트가 거들었다. 팔은 안무되어 있고, 프로그램 사이는 아무도 예측하지 못한다. 모션그래퍼가 12월 16일에 실었다.",
   "src": "Motionographer",
   "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
-  "img_url": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp?fit=1200%2C900&quality=80&ssl=1"
+  "img_url": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp?fit=1200%2C900&quality=80&ssl=1",
+  "img": "assets/2026-12-18-4.jpg",
+  "img_src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp?fit=1200%2C900&quality=80&ssl=1"
  },
  {
   "tag": "AI",
@@ -55,7 +61,9 @@
   "zh": "12月17日更新的Figma Specs可以把一行字加下划线或高亮，要求看起来像页面上的记号。@某人就把队友叫到那一处。规格里可以放一段视频来演示交互，也可以拖进一个代码层，行为要改时从规格里打开它。贴上的Figma链接可以保持短链，或变成能预览的嵌入。Cmd+F能搜画布上的规格，也能搜独立页。整份规格可以导出成PDF。",
   "ko": "12월 17일에 갱신된 피그마 스펙은 한 줄에 밑줄이나 하이라이트를 넣어, 요구사항이 문단이 아니라 표시로 읽히게 한다. @멘션은 동료를 그 지점으로 부른다. 상호작용을 보여 주는 영상을 스펙에 두고, 코드 레이어를 끌어넣은 뒤 동작을 바꿀 때 스펙에서 연다. 붙여 넣은 피그마 링크는 짧은 링크로 남거나 미리 보는 임베드가 된다. Cmd+F는 캔버스와 단독 페이지의 스펙을 찾고, 전체는 PDF로 나간다.",
   "src": "Figma",
-  "url": "https://www.figma.com/release-notes/?title=figma-specs-updates"
+  "url": "https://www.figma.com/release-notes/?title=figma-specs-updates",
+  "img": "assets/2026-12-18-5.png",
+  "img_src": "https://cdn.sanity.io/images/599r6htc/regionalized/342e17642c7afa81206490b0dd21c3e5724ae040-2400x1260.png?w=1200&q=70&fit=max&auto=format"
  },
  {
   "tag": "Visual",
@@ -66,7 +74,9 @@
   "zh": "Evi O做书时先放下已有的认识。Tony Albert的Not a Souvenir只要求一套Tony字体，字成了能走进去的声音。曹斐的My City is Yours用唐人街电话簿网格、金属箔封面和印刷书口。Fondazione Prada的Dash用混纸、多种油墨和六条丝带。Full Throttle在黑纸上印金属墨和局部UV，在光纸上印银墨，取车身的光。Creative Boom刊出。",
   "ko": "에비 오는 책을 시작할 때 이미 아는 것을 내려놓는다. 토니 앨버트의 Not a Souvenir는 토니 폰트가 전부여서, 글자가 독자가 들어가는 목소리가 된다. 차오 페이의 My City is Yours는 차이나타운 전화번호부 그리드, 금속 박 표지, 인쇄된 책가장이다. 프라다 재단의 Dash는 여러 종이와 잉크를 리본 여섯 개로 묶는다. Full Throttle은 검은 종이에 금속 잉크와 스폿 UV를, 광택지에 은색을 찍어 차의 광을 낸다.",
   "src": "Creative Boom",
-  "url": "https://www.creativeboom.com/inspiration/following-an-alien-philosophy-evi-o-believes-that-every-book-needs-its-own-language/"
+  "url": "https://www.creativeboom.com/inspiration/following-an-alien-philosophy-evi-o-believes-that-every-book-needs-its-own-language/",
+  "img": "assets/2026-12-18-6.webp",
+  "img_src": "https://media.creativeboom.com/f5fbf30c-35cf-4900-aa7c-bfa6aae55240/conversions/43560a00e7c478316815543785bc8c6210798886-medium.webp"
  },
  {
   "tag": "Motion",
@@ -88,7 +98,9 @@
   "ko": "해리어 어설트의 메인 메뉴는 조종석이다. 제이슨 테이텀의 오픈해리어에서 왔고, 시선은 고른 컨트롤로 미끄러진다. 키패드와 마스터 암이 임무 설정을 열고, 한 번 더 누르면 이륙한다. 왼쪽은 점수와 설정, 오른쪽은 이번 주 임무와 대공포 아래의 초계다. 크레딧은 니보드, 국기 스티커는 언어다. 사출 손잡이를 두 번 당기면 종료되고, 브라우저에서는 다시 탄다. 빌드는 0.66.0. noufany가 12월 17일에 올렸다.",
   "src": "itch.io",
   "url": "https://noufany.itch.io/harrier-assault/devlog/1873925/immersion-cockpit-view-in-the-main-menu",
-  "img_url": "https://img.itch.zone/aW1nLzIyMDYzOTA5LnBuZw==/original/ZFVQYX.png"
+  "img_url": "https://img.itch.zone/aW1nLzIyMDYzOTA5LnBuZw==/original/ZFVQYX.png",
+  "img": "assets/2026-12-18-8.png",
+  "img_src": "https://img.itch.zone/aW1nLzIyMDYzOTA5LnBuZw==/original/ZFVQYX.png"
  },
  {
   "tag": "AI",
@@ -98,7 +110,9 @@
   "zh": "12月17日上线的Firefly Model Showcase是一排超过200个模板，每个都已经绑在一个指名的模型上。按模型版本筛选，架子上只剩那个模型的例子。对比视图把三个模型对同一个想法预先生成的结果并排放好，你看见的差别是画面，不是还要再写的第二条提示。这是这个架子的第一版。Adobe在问接下来该加哪个模型、补哪一项细节。",
   "ko": "12월 17일에 올라온 파이어플라이 모델 쇼케이스는 템플릿 200개 이상의 선반이고, 각각은 이미 이름이 있는 모델 위에 만들어져 있다. 모델 버전으로 거르면 그 모델의 예만 남는다. 비교 화면은 같은 아이디어에 대해 세 모델이 미리 만든 결과를 나란히 놓아, 보이는 차이는 그림이지 아직 써야 할 두 번째 프롬프트가 아니다. 선반의 첫 버전이다. 어도비는 다음에 어느 모델과 어느 빠진 디테일을 넣을지 묻고 있다.",
   "src": "Adobe",
-  "url": "https://community.adobe.com/announcements-402/compare-models-side-by-side-with-the-new-firefly-model-showcase-1660786"
+  "url": "https://community.adobe.com/announcements-402/compare-models-side-by-side-with-the-new-firefly-model-showcase-1660786",
+  "img": "assets/2026-12-18-9.webp",
+  "img_src": "https://uploads-us-west-2.insided.com/adobedme-en/attachment/1440x640/30086db7-59f7-44c5-9a97-f708edf84966_thumb.png"
  },
  {
   "tag": "Realtime",
@@ -108,7 +122,9 @@
   "zh": "Maxime Gerardin用大约五天做了一条像指环王的山谷，把电影和他家附近的韦尔东峡谷、卡西斯陡崖混在一起。水没有跑模拟。几层动态噪波叠在一起，冰岛河流的卫星图当作遮罩，决定噪波出现在哪里。场景在Blender里。DaVinci Resolve只加了胶片模拟和几处颜色。更长的拆解还没来。80 Level于12月17日发出。",
   "ko": "막심 제라르댕은 약 닷새 동안 반지의 제왕 같은 계곡을 만들었고, 영화에 자기가 사는 곳 근처의 베르동 협곡과 카시스 칼랑크를 섞었다. 물은 시뮬레이션을 돌리지 않았다. 애니메이션된 노이즈 텍스처를 겹치고, 아이슬란드 강의 위성 사진이 노이즈가 어디에 보일지 정하는 마스크다. 장면은 블렌더다. 다빈치 리졸브는 필름 에뮬레이션과 색 몇 가지만 더한다. 더 긴 브레이크다운은 아직이다. 80 레벨이 12월 17일에 올렸다.",
   "src": "80 Level",
-  "url": "https://80.lv/articles/this-stunning-lord-of-the-rings-inspired-environment-was-made-in-blender"
+  "url": "https://80.lv/articles/this-stunning-lord-of-the-rings-inspired-environment-was-made-in-blender",
+  "img": "assets/2026-12-18-10.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51530/images/6b241be739df9/contain_1200x630.jpg"
  },
  {
   "tag": "Interaction",
@@ -118,7 +134,9 @@
   "zh": "Pixelmods的DOTTS是一台透明相机，不用墨，也不用手机。0.3百万像素的传感器对着一颗能转180度的镜头，自拍是转动镜头，不是把机身翻过来。背后2.4英寸的屏幕两边都能看取景。热敏纸以灰阶或点阵印出，大约10到20秒。未修的静帧和低帧率视频也会进一张16GB的SD卡。印出来的是那张东西。文件可有可无。",
   "ko": "픽셀모드의 DOTTS는 잉크도 휴대폰도 없이 인화하는 투명 카메라다. 0.3메가픽셀 센서가 180도 돌아가는 렌즈를 보므로, 셀피는 몸을 뒤집는 일이 아니라 렌즈를 돌리는 일이다. 뒤의 2.4인치 화면은 어느 쪽이든 프레임을 보여 준다. 감열지는 그레이스케일이나 점 패턴으로 10초에서 20초 안에 나온다. 보정하지 않은 정지 화면과 낮은 프레임의 영상은 16GB SD 카드에도 남는다. 인화가 물건이고, 파일은 선택이다.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/17/dotts-camera-prints-lo-fi-photos-without-ink-or-a-smartphone/"
+  "url": "https://www.yankodesign.com/2026/12/17/dotts-camera-prints-lo-fi-photos-without-ink-or-a-smartphone/",
+  "img": "assets/2026-12-18-11.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/dotts-camera-prints-lo-fi-photos-without-ink-or-a-smartphone/dotts-0.jpg"
  },
  {
   "tag": "Micromobility",
@@ -129,7 +147,9 @@
   "ko": "데코 RZ5는 12월 16일 태국에서 나왔고, 핸들 위에 컬러 TFT 터치스크린을 두어 애플 카플레이와 구글 지도를 붙인다. 카메라는 앞을 봐서, 지도가 그리는 길을 화면으로 남길 수 있다. 윈드스크린은 두 단이고, 디스플레이는 내비게이션과 전화가 머무는 자리다. 색은 글레이셔 화이트, 미스티 그레이, 옵시디언 블랙. USB-A와 USB-C가 화면 곁에 있고, 키는 리모트다. 가져갈 부분은 이 인터페이스다.",
   "src": "Paul Tan",
   "url": "https://paultan.org/2026/12/16/deco-rz5-thai-e-bike-with-130-km-range-110-km-h-top-speed/",
-  "img_url": "https://paultan.org/image/2026/12/2027-DECO-RZ5-electric-motorcycle-Thailand-11-1200x563.jpg"
+  "img_url": "https://paultan.org/image/2026/12/2027-DECO-RZ5-electric-motorcycle-Thailand-11-1200x563.jpg",
+  "img": "assets/2026-12-18-12.jpg",
+  "img_src": "https://paultan.org/image/2026/12/2027-DECO-RZ5-electric-motorcycle-Thailand-11-1200x563.jpg"
  },
  {
   "tag": "Visual",
@@ -139,7 +159,9 @@
   "zh": "Yota Tasaki重做了最终幻想6的盒绘：Terra Branford骑着魔导装甲飞过城市，让三维场景读成一幅画。底色把紫和粉铺进镜头。烟雾分层，做出工业空气，窗户里有小灯，建筑后面是神光。天空在屋顶下方还有云，城市像离开了地面。资产来自Tripo。贴图、绘画滤镜和动作在Blender里。80 Level于12月17日发出拆解。",
   "ko": "요타 타사키는 파이널 판타지 6 박스 아트를 다시 만들었다. 마도 장갑 위의 테라 브랜포드가 도시 위를 지나고, 3D 장면이 그림처럼 읽힌다. 기본색이 보라와 분홍을 샷에 깐다. 연기와 안개가 겹쳐 공업 지대의 공기를 만들고, 창에 작은 불이 보이며, 건물 뒤에 빛줄기가 있다. 지붕 아래에도 구름이 있는 하늘이 도시를 땅에서 띄운다. 에셋은 트리포. 텍스처, 페인트 필터, 움직임은 블렌더다. 80 레벨이 12월 17일에 브레이크다운을 올렸다.",
   "src": "80 Level",
-  "url": "https://80.lv/articles/see-how-this-mesmerizing-2d-like-painterly-final-fantasy-inspired-animation-was-made-in-3d"
+  "url": "https://80.lv/articles/see-how-this-mesmerizing-2d-like-painterly-final-fantasy-inspired-animation-was-made-in-3d",
+  "img": "assets/2026-12-18-13.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51519/images/6b23e4661ebc0/contain_1200x630.jpg"
  },
  {
   "tag": "Visual",
@@ -150,7 +172,9 @@
   "ko": "슈퍼옐로스는 발리스틱카드 스프라이트를 크리타에서 그리고, 스팀 캡슐은 포토샵이 아니라 고도에서 조립했다. 궤적은 연결된 앵커라 한 번 밀어도 호를 다시 그리지 않는다. 물체는 3D에서 움직이고 원근은 정직하다. 상속 씬의 수정 한 번이 모든 비율에 들어간다. 에셋이 바뀌면 캡슐도 바뀐다. 씬은 텍스트라 기록은 diff이고, 클릭 한 번이 모든 크기를 보낸다. 80 레벨이 12월 17일에 올렸다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/godot-game-developer-creates-steam-capsule-art-using-3d",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51523/images/6b241071035ab/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51523/images/6b241071035ab/contain_1200x630.jpg",
+  "img": "assets/2026-12-18-14.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51523/images/6b241071035ab/contain_1200x630.jpg"
  },
  {
   "tag": "Visual",
@@ -160,7 +184,9 @@
   "zh": "在莱尔丹的荷兰国家玻璃博物馆，Jorge Mañes Rubio把篮球做成玻璃。Heat Check有24个为展览吹制的篮球，还有用珠子和亮片绣过的球衣。Many Worlds用成千上万颗玻璃珠织成的网托住一只球，尺寸75×25×25厘米。一颗珠子什么都不是。串起来才是那张网。展览从2026年11月22日到2027年4月18日。designboom于12月17日写了它。值得拿走的是珠网，不是比分。",
   "ko": "레르담의 네덜란드 국립 유리 박물관에서 호르헤 마녜스 루비오는 농구공을 유리로 바꾼다. 히트 체크에는 전시를 위해 입으로 분 공 24개와, 구슬과 스팽글로 수놓은 유니폼이 있다. 매니 월즈는 유리 구슬 수천 개로 짠 그물에 공 하나를 둔다. 크기는 75×25×25센티미터. 구슬 하나는 아무것도 아니다. 꿰어야 그물이 된다. 전시는 2026년 11월 22일부터 2027년 4월 18일까지다. 디자인붐이 12월 17일에 썼다. 가져갈 것은 구슬 그물이다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/art/blown-glass-beadwork-embroidery-basketball-culture-jorge-manes-rubio-exhibition-heat-check/"
+  "url": "https://www.designboom.com/art/blown-glass-beadwork-embroidery-basketball-culture-jorge-manes-rubio-exhibition-heat-check/",
+  "img": "assets/2026-12-18-15.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/Heat-Check-Jorge-Manes-Rubio-basketball-glassmaking-beadwork-embroidery-blown-glass-designboom-1200-1.jpg"
  },
  {
   "tag": "Design",
@@ -170,6 +196,8 @@
   "zh": "Microlino的Microverdi是一具2.93米的双座车身，顶可以换四种。Hard Top是门、玻璃和硬顶。Soft Top折起布篷。Buggy敞开。Pickup把后部变成货斗。套件以后再买，装在同一壳体上。四只灯来自1976年的Monteverdi Safari。为碎石路和农道而画。Yanko Design于12月17日写了它。要看的是四种轮廓。",
   "ko": "마이크로리노의 마이크로베르디는 2.93미터의 2인승 차체 하나이고, 지붕은 네 가지로 바꾼다. 하드톱은 문과 유리, 단단한 뚜껑이다. 소프트톱은 천을 접는다. 버기는 열어 둔다. 픽업은 뒤를 적재함으로 바꾼다. 키트는 나중에 같은 껍질에 사서 다는 구조다. 얼굴의 헤드램프 네 개는 1976년 몬테베르디 사파리에서 왔다. 자갈길과 농로를 위해 그렸고, 바위밭을 위한 것은 아니다. 얀코 디자인이 12월 17일에 썼다. 볼 것은 네 가지 실루엣이다.",
   "src": "Yanko Design",
-  "url": "https://www.yankodesign.com/2026/12/17/microlinos-tiny-electric-suv-can-turn-into-a-pickup-a-buggy-or-a-convertible/"
+  "url": "https://www.yankodesign.com/2026/12/17/microlinos-tiny-electric-suv-can-turn-into-a-pickup-a-buggy-or-a-convertible/",
+  "img": "assets/2026-12-18-16.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/665439/microverdi_1.jpeg"
  }
 ]
