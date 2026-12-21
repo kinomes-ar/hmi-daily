@@ -65,7 +65,8 @@
   "ko": "어도비가 ChatGPT for Marketing의 출시 파트너가 됐고, 일은 플러그인 둘로 온다. CX 엔터프라이즈 코워커는 커스터머 저니 애널리틱스에서 캠페인 숫자를 가져와 브리프를 쓰고, 익스피리언스 매니저에서 승인된 에셋을 찾은 뒤 워크프론트로 검토를 보낸다. Adobe for ChatGPT는 만드는 쪽이다. 포토샵, 익스프레스, 파이어플라이로 그 브리프에 맞춰 그림을 만들고 고친다. 어도비 계정으로 로그인한다. 그림과 브리프는 같은 대화에 남는다.",
   "src": "Adobe",
   "url": "https://business.adobe.com/blog/adobe-expands-end-to-end-marketing-in-chatgpt",
-  "img_url": "https://business.adobe.com/blog/media_150acbafd19d42cad9c0e0b9242e47d7cf4bfd032.png?width=1200&format=pjpg&optimize=medium"
+  "img_url": "https://business.adobe.com/blog/media_150acbafd19d42cad9c0e0b9242e47d7cf4bfd032.png?width=1200&format=pjpg&optimize=medium",
+  "img_from": "https://blog.adobe.com/en/publish/2026/12/09/adobe-openai-advance-creativity-productivity-customer-experience-agentic-ai"
  },
  {
   "tag": "Realtime",
