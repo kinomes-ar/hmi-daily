@@ -1,0 +1,89 @@
+{
+ "week": "2026-W51",
+ "from": "2026-12-14",
+ "to": "2026-12-18",
+ "title": {
+  "en": "Maps in a circle, a crane on the euro, one glass split in two",
+  "zh": "圆屏里的地图，欧元上的一只鹤，一块玻璃分成两幅画",
+  "ko": "원 안의 지도, 유로 위의 학, 유리 한 장이 두 그림으로"
+ },
+ "intro": {
+  "en": "The week opened on Android Auto filling a Mini Cooper Countryman's circle, and closed on AUMOVIO's Dual-View: one OLED, a shadow mask, nav for the driver and a film for the passenger. In between, Tesla let a finger drag a point on the seat, the new euro notes ran a river through six denominations, and Monotype's simulator put Eurostile about 60 percent more errors on a glance than Neue Frutiger. No story took a heart. None was marked not for me. The pictures people would send were the round map, the crane over the river, and one pane of glass holding two views.",
+  "zh": "这一周从Android Auto铺进Mini Cooper Countryman的圆屏开场，收到AUMOVIO的Dual-View：一块OLED，一层遮罩，导航给驾驶者，影片给乘客。中间，特斯拉让手指在座椅上拖一个点，新欧元让一条河穿过六种面额，Monotype的模拟器里，Eurostile比Neue Frutiger在一瞥中大约多出六成错误。没有故事得到红心。也没有故事被标成不想看。会被转发的画面，是圆里的地图、河上的鹤，以及一块玻璃里的两幅画。",
+  "ko": "이번 주는 안드로이드 오토가 미니 쿠퍼 컨트리맨의 원을 채우는 장면으로 열렸고, 아우모비오의 듀얼뷰로 닫혔다. OLED 한 장, 섀도 마스크, 내비는 운전자에게, 영상은 동승자에게. 그사이 테슬라는 손가락이 시트 위의 점을 끌게 했고, 새 유로 지폐는 강 하나를 여섯 액면에 흘렸으며, 모노타입의 시뮬레이터에서 유로스틸은 노이에 프루티거보다 한눈에 오류가 약 60퍼센트 더 많았다. 하트를 받은 이야기는 없다. 마음에 안 든다고 표시된 것도 없다. 보내게 되는 그림은 원 안의 지도, 강 위의 학, 그리고 유리 한 장 안의 두 시선이다."
+ },
+ "cats": [
+  {
+   "tag": "Cockpit",
+   "en": "Three cabins, none hearted. Maserati's Tridente brings back a mechanical key, lets controls rise at start, and hides the screen when it is not needed; the wheel and the cluster sit forward of the dash as one piece. Mercedes-AMG's electric GLC 53 lights racing stripes and an AMG mark in the glass roof, with nine dimmable panes on Exclusive Sky Control. AUMOVIO's Dual-View puts one central OLED in the cabin and splits it by seat angle, then tells the two hands apart by the frequency of a tap. The key and the split glass are the controls. The stripes are light used as trim.",
+   "zh": "三个座舱，没有红心。玛莎拉蒂Tridente带回机械钥匙，启动时让控制升起，不用时把屏幕藏起来；方向盘和仪表作为一整块伸到仪表台前方。梅赛德斯-AMG的电动GLC 53在玻璃车顶上点亮赛车条纹和AMG标志，Exclusive Sky Control有九块可调光的窗。AUMOVIO的Dual-View把一块中央OLED放进座舱，按座位角度切开，再用点击的频率分辨两只手。钥匙和切开的玻璃是控制。条纹是被当成饰条的光。",
+   "ko": "콕핏 셋, 하트 없음. 마세라티 트리덴테는 기계식 키를 되돌리고, 시동 때 조작부를 올리며, 필요 없을 때 화면을 숨긴다. 휠과 클러스터는 대시 앞의 한 덩어리다. 메르세데스-AMG의 전기 GLC 53은 유리 지붕에 레이싱 스트라이프와 AMG 마크를 켜고, 익스클루시브 스카이 컨트롤에 조광 창이 아홉이다. 아우모비오의 듀얼뷰는 중앙 OLED 한 장을 좌석 각도로 가르고, 탭의 주파수로 두 손을 가린다. 키와 갈라진 유리가 조작이다. 스트라이프는 트림으로 쓰인 빛이다.",
+   "items": ["2026-12-15-5", "2026-12-16-5", "2026-12-18-1"]
+  },
+  {
+   "tag": "Interaction",
+   "en": "Seventeen controls, none hearted. Android Auto's maps filled a Countryman's round screen, with music on the bottom edge. Tesla's holiday screen lets a finger drag a point on the seat, and the scroll wheel changes tabs. KO-Amp piles effects on one dial. 8BitDo's Riviera keyboard borrows a Buick dash: three metal knobs, red keys, a finned mouse. Pura X Max keeps both screens on one ratio. Kamvas 12 puts two dials and five keys beside a 12.2-inch glass. DOTTS turns a lens 180 degrees and prints a dotted thermal picture. The round map and the dragged seat point are the two you can try in your head.",
+   "zh": "十七条控制，没有红心。Android Auto的地图铺进Countryman的圆屏，音乐贴在底边。特斯拉的节日界面让手指在座椅上拖一个点，滚轮换标签。Teenage Engineering的KO-Amp把效果堆在一只旋钮上。8BitDo的Riviera键盘借来别克的仪表台：三只金属旋钮、红色键、带鳍的鼠标。华为Pura X Max让两块屏幕保持同一比例。绘王Kamvas 12在12.2英寸玻璃旁放两只旋钮和五颗键。DOTTS把镜头转180度，打出点阵或灰度热敏照片。圆里的地图和被拖动的座椅点，是脑子里就能试的两件。",
+   "ko": "조작 열일곱, 하트 없음. 안드로이드 오토의 지도는 컨트리맨의 둥근 화면을 채웠고, 음악은 아래 가장자리에 붙었다. 테슬라의 홀리데이 화면은 손가락이 시트 위의 점을 끌게 하고, 스크롤 휠이 탭을 바꾼다. 틴에이지 엔지니어링의 KO-Amp는 이펙트를 다이얼 하나에 쌓는다. 에잇비또의 리비에라 키보드는 뷰익 대시를 빌린다. 금속 노브 셋, 빨간 키, 핀이 달린 마우스. 화웨이 퓨라 X 맥스는 두 화면을 같은 비율로 둔다. 휴이온 캄바스 12는 12.2인치 유리 옆에 다이얼 둘과 키 다섯을 둔다. DOTTS는 렌즈를 180도 돌려 점 또는 회색 감열 사진을 뽑는다. 원 안의 지도와 끌리는 시트 점이 머릿속으로 시험할 수 있는 둘이다.",
+   "items": ["2026-12-14-1", "2026-12-15-1", "2026-12-14-6", "2026-12-16-2", "2026-12-16-13", "2026-12-17-8", "2026-12-18-11", "2026-12-15-13"]
+  },
+  {
+   "tag": "AI",
+   "en": "Ten tool stories, none hearted. Midjourney V9 draws the picture in the prompt bar as you type. Figma put connectors on a Community shelf, let the agent watch a clip, and opened the canvas inside a ChatGPT thread. Claude Design's standalone site closed, and moved files open as one page. Adobe greyed out generative tools in Photoshop and left Select Subject on. The Figma agent arrived in Slack behind an @Figma mention. Figma Specs gained underline, video, a code layer, and a PDF. Firefly sets three models side by side on one idea. The useful ones change what is on the canvas.",
+   "zh": "十条工具，没有红心。Midjourney V9在你打字时就把图画在提示栏里。Figma先把连接器放上社区架子，再让代理看一段片子，后来又把画布开进ChatGPT的对话。Claude Design的独立站点关了，迁走的文件打开成一页。Adobe把Photoshop里的生成工具涂灰，留下Select Subject。Figma代理进了Slack，入口是一句@Figma。Figma Specs加上了下划线、视频、代码层和PDF。Firefly的Model Showcase把三个模型并排放在同一个想法上。有用的那些改的是画布上的东西，不是席位的价格。",
+   "ko": "도구 열, 하트 없음. 미드저니 V9는 타이핑하는 동안 프롬프트 바에 그림을 그린다. 피그마는 커넥터를 커뮤니티 선반에 올리고, 에이전트가 클립을 보게 한 뒤, 나중에 캔버스를 ChatGPT 대화 안에 열었다. 클로드 디자인의 단독 사이트는 닫혔고, 옮긴 파일은 한 페이지로 열린다. 어도비는 포토샵의 생성 도구를 회색으로 두고 Select Subject는 남겼다. 피그마 에이전트는 @Figma 멘션으로 슬랙에 들어왔다. 피그마 스펙스는 밑줄, 영상, 코드 레이어, PDF를 더했다. 파이어플라이의 모델 쇼케이스는 한 아이디어 위에 모델 셋을 나란히 둔다. 쓸모 있는 것들은 캔버스 위의 것을 바꾸지, 좌석 가격을 바꾸지 않는다.",
+   "items": ["2026-12-14-3", "2026-12-15-4", "2026-12-16-4", "2026-12-16-10", "2026-12-15-10", "2026-12-17-4", "2026-12-17-10", "2026-12-18-5"]
+  },
+  {
+   "tag": "Micromobility",
+   "en": "Five rider pieces, none hearted. A custom Yamaha XMAX leaves a hole where the hub should be, with a swingarm at the front and cyan in the cockpit. MotoDeck keeps a Kove 450RR map on the phone with gear and speed on the right, and the phone can lock. Lambretta's Elettra S floats the saddle over a 5-inch TFT. Triumph's Tiger 900 locks the 7-inch Bosch glass above 2 km/h, and CarPlay still runs. DECO's RZ5 puts CarPlay and Google Maps beside a front camera. The screens are the ones a rider looks at. The missing hub is the one a chassis person would photograph.",
+   "zh": "五件骑行，没有红心。一台定制雅马哈XMAX在轮毂该在的地方留了一个洞，前面是摇臂，座舱里是青色。MotoDeck把Kove 450RR的地图留在手机上，挡位和速度在右边，手机可以锁屏。Lambretta的Elettra S把鞍座浮在一块5英寸TFT和三种模式上面。凯旋Tiger 900在时速超过2公里后锁住7英寸博世玻璃，CarPlay仍可运行。DECO RZ5在一块彩色TFT上把CarPlay和谷歌地图放在前摄像头旁边。屏幕是骑手会看的那些。缺掉的轮毂是底盘的人会拍下来的那个。",
+   "ko": "라이더 다섯, 하트 없음. 커스텀 야마하 XMAX는 허브가 있어야 할 자리에 구멍을 남기고, 앞은 스윙암, 콕핏은 시안이다. 모토덱은 코브 450RR 지도를 폰에 두고 기어와 속도를 오른쪽에 두며, 폰은 잠글 수 있다. 람브레타 엘레트라 S는 안장을 5인치 TFT와 모드 셋 위에 띄운다. 트라이엄프 타이거 900은 시속 2킬로미터를 넘으면 7인치 보쉬 유리를 잠그고, 카플레이는 그대로 돈다. 데코 RZ5는 컬러 TFT에 카플레이와 구글 지도를 전방 카메라 옆에 둔다. 화면은 라이더가 보는 것들이다. 빠진 허브는 섀시 사람이 찍을 하나다.",
+   "items": ["2026-12-14-10", "2026-12-15-7", "2026-12-16-9", "2026-12-17-12", "2026-12-18-12"]
+  },
+  {
+   "tag": "Visual",
+   "en": "Seventeen graphic stories, none hearted. The new euro notes put a crane over a river and run that river through €5 to €200, with buildings on the backs. Graze sets a mono that thinks beside a round face that eats. Racquet paints a court after dark. Basel bends the letter B with the Rhine. Evi O gives each book its own voice. Kettle's Yard builds a 70 from dots. Banksy's Office Party leaves a yellow smile in the grey. Heat Check hangs twenty-four mouth-blown basketballs, one in a net of glass beads. The notes and the smile are the two a designer would forward without a caption.",
+   "zh": "十七条图形，没有红心。新欧元把一只鹤放在河上，让这条河穿过5欧元到200欧元，背面是建筑。Graze把一个在想的等宽字，放在一张在吃的圆脸旁边。Racquet在天黑后画一座球场。巴塞尔的城市品牌用莱茵河把字母B弯过去。Evi O给每本书一种自己的声音。Kettle's Yard用点组成一个70。Banksy的Office Party在灰色里留下一个黄色的笑。Heat Check挂起二十四只口吹的篮球，其中一只落在玻璃珠织成的网里。纸币和那个笑，是设计师不用配字就会转发的两张。",
+   "ko": "그래픽 열일곱, 하트 없음. 새 유로 지폐는 강 위에 학을 두고 그 강을 5유로에서 200유로까지 흘리며, 뒷면은 건물이다. 그레이즈는 생각하는 고정폭 글자를 먹는 둥근 얼굴 옆에 둔다. 라켓은 해가 진 뒤의 코트를 그린다. 바젤의 도시 브랜드는 라인강으로 글자 B를 굽힌다. 에비 오는 책마다 제 목소리를 준다. 케틀스 야드는 점으로 70을 쌓는다. 뱅크시의 오피스 파티는 회색 안에 노란 미소를 남긴다. 히트 체크는 입으로 분 농구공 스물넷을 걸고, 그중 하나는 유리 구슬 그물 안에 있다. 지폐와 그 미소는 디자이너가 캡션 없이 보낼 두 장이다.",
+   "items": ["2026-12-16-1", "2026-12-14-5", "2026-12-15-6", "2026-12-16-6", "2026-12-18-6", "2026-12-17-5", "2026-12-17-9", "2026-12-18-15"]
+  },
+  {
+   "tag": "Motion",
+   "en": "Eleven films, none hearted. Coat of Arms passes a yo-yo from hand to hand for Creative Cloud. JVG builds Audi's F1 smoke, then moves it. Rising Legacy lines four Japanese performance cars into one night. Lurpak cuts flash, mess, and a butter couch. HABITACULUM keeps classical reliefs moving. Windborne never repeats the same gust twice. Framestore generates Santa's mesh, then rigs it by hand. Morrisons builds the bears first, then matches the faces. Sky's idents sit fifteen seconds inside a snow globe. The bears and the wind are the two with a process you can steal.",
+   "zh": "十一条片子，没有红心。Coat of Arms为Creative Cloud让一只悠悠球在手之间传递。JVG先做出奥迪F1的烟，再让它动。Rising Legacy把四台日本性能车排进同一个夜晚。Lurpak剪进闪光、狼藉和一张黄油沙发。HABITACULUM让古典浮雕在金斯堡的朗读下一直动。ATF的开场按节目的拍子来剪。Windborne从不把同一阵风重复两次。Framestore先生成圣诞老人的网格，再由人手绑定。GAZOO把土撒在惯常的赛车片上。Morrisons先把熊做出来，再去对脸。Sky的台标在雪球里待十五秒。熊和风，是能偷走做法的两部。",
+   "ko": "필름 열하나, 하트 없음. 코트 오브 암스는 크리에이티브 클라우드를 위해 요요를 손에서 손으로 넘긴다. JVG는 아우디 F1의 연기를 만든 뒤 움직인다. 라이징 레거시는 일본 퍼포먼스 카 넷을 하룻밤에 세운다. 루어팍은 플래시, 엉망, 버터 소파를 자른다. 아비타쿨룸은 긴즈버그의 낭독 아래 고전 부조를 계속 움직이게 한다. ATF 오프너는 쇼의 박자에 맞춰 자른다. 윈드본은 같은 돌풍을 두 번 반복하지 않는다. 프레임스토어는 산타의 메시를 생성한 뒤 손으로 리깅한다. 가주는 늘 보던 레이싱 필름에 흙을 올린다. 모리슨스는 곰을 먼저 만들고 얼굴을 맞춘다. 스카이의 아이덴트는 스노 글로브 안에 15초 머문다. 곰과 바람은 과정을 가져갈 수 있는 둘이다.",
+   "items": ["2026-12-14-2", "2026-12-14-7", "2026-12-15-2", "2026-12-15-9", "2026-12-16-3", "2026-12-17-2", "2026-12-17-7", "2026-12-18-2"]
+  },
+  {
+   "tag": "Realtime",
+   "en": "Ten real-time pieces, none hearted. Linebound is a co-op where one player draws the floor and the other jumps. High-rise grime is treated as a map, not a tile. Evangelion's interface is forty-two panels in three looks. A clay pencil turns a dachshund into a drawn mesh. Golden Hour sits a market at last light. A 128 by 128 shallow-water grid runs in 0.054 ms. BlendAnything walks one cycle onto two skeletons. Astral Twin lets four arms paint, and the narrow edges keep the last move. The drawn floor and the narrow edge are the two interface ideas.",
+   "zh": "十条实时，没有红心。Linebound是一种合作：一个人画地板，另一个人跳。一次Houdini加虚幻的做法把高层住宅的污渍当成地图，而不是一张贴图。福音战士的界面是四十二块面板、三种样子。Blender Studio的黏土铅笔把一只腊肠犬变成画出来的网格。虚幻里一座像巫师的市集停在最后的光里，有定制的水和Niagara灯笼。Unity里一块128乘128的浅水网格，在GTX 1650上跑0.054毫秒。BlendAnything把一段行走接到两副骨架上。一座兔子神社用雾卡和飘落的Niagara叶子。Astral Twin让四条手臂去画，窄边留下刚才的动作。Verdon的河是叠起来的噪声，再用冰岛卫星图做遮罩。画出来的地板和那条窄边，是两个界面想法。",
+   "ko": "리얼타임 열, 하트 없음. 라인바운드는 한 사람이 바닥을 그리고 다른 사람이 뛰는 협동이다. 후디니와 언리얼의 한 작업은 고층 주택의 때를 타일이 아니라 지도로 다룬다. 에반게리온의 인터페이스는 패널 마흔둘, 룩 셋이다. 블렌더 스튜디오의 클레이 펜슬은 닥스훈트를 그린 메시로 바꾼다. 언리얼의 위처 같은 시장은 마지막 빛에 머물고, 맞춤 물과 나이아가라 등불이 있다. 유니티의 128 곱하기 128 얕은 물 격자는 GTX 1650에서 0.054밀리초에 돈다. 블렌드애니띵은 한 번의 걷기를 골격 둘에 옮긴다. 토끼 신사는 안개 카드와 떠다니는 나이아가라 잎을 쓴다. 아스트랄 트윈은 팔 넷이 그리고, 좁은 가장자리는 방금의 움직임을 남긴다. 베르동의 강은 쌓인 노이즈이고, 아이슬란드 위성 사진으로 마스크한다. 그린 바닥과 그 좁은 가장자리가 인터페이스 아이디어 둘이다.",
+   "items": ["2026-12-14-4", "2026-12-14-11", "2026-12-15-3", "2026-12-15-11", "2026-12-16-7", "2026-12-16-12", "2026-12-17-6", "2026-12-18-4"]
+  },
+  {
+   "tag": "Design",
+   "en": "Three design stories, none hearted. A living-skin survey starts with GINA's headlights opening like eyelids, then Esther Mahlangu's i5 uses 1,349 sections of electronic film that shift pigment without a glowing screen. LUNER, a cafe in Chengdu, sets mirror-polished steel columns against curved glass so the trees read twice. Microlino's Microverdi puts four roofs on one 2.93 m body: hard top, soft top, buggy, pickup, with four headlights from a 1976 Safari. The eyelids are the one a cabin designer would pause on. The little SUV changes job without changing chassis.",
+   "zh": "三条设计，没有红心。会活的皮肤从GINA说起，大灯像眼睑一样打开；Esther Mahlangu的i5用1349块电子薄膜，颜料在变，却没有一块发光的屏。成都的咖啡馆LUNER用镜面抛光的钢柱对着曲面玻璃，树被读两遍。Microlino的Microverdi把四种车顶放在同一个2.93米车身上：硬顶、软顶、越野、皮卡，四只大灯来自1976年的Safari。眼睑是座舱设计师会停一下的那个。小SUV不换底盘就能换工作。",
+   "ko": "디자인 셋, 하트 없음. 살아 있는 피부의 이야기는 지나의 헤드라이트가 눈꺼풀처럼 열리는 데서 시작하고, 에스터 말랑구의 i5는 전자 필름 1349조각으로 안료를 바꾸며 빛나는 화면은 없다. 청두의 카페 루너는 거울처럼 닦은 강철 기둥을 곡면 유리에 세워 나무가 두 번 읽히게 한다. 미크로리노의 마이크로베르디는 2.93미터 차체 하나에 지붕 넷을 올린다. 하드톱, 소프트톱, 버기, 픽업이고, 헤드라이트 넷은 1976년 사파리에서 왔다. 눈꺼풀은 콕핏 디자이너가 멈출 하나다. 작은 SUV는 섀시를 바꾸지 않고 일을 바꾼다.",
+   "items": ["2026-12-14-12", "2026-12-15-16", "2026-12-18-16"]
+  },
+  {
+   "tag": "Industrial",
+   "en": "Four objects, none hearted. Unsecretary builds a wooden secretary desk from ornament taken off empty Latvian houses. Arquà sets a bestiary of furniture for a server room: seven creatures, prompted, then cut into timber and cloth. Twist 'n' Roll is a 9 by 6 cm tabletop piece in 1.5 mm steel: one bend, then it walks. Argon's lamp tips out a single pill, and the matching stool reads the body. The desk is the one made from other buildings. The lamp is the one with a job besides light.",
+   "zh": "四件物品，没有红心。Unsecretary用从拉脱维亚空房子上取下的装饰，做了一张木秘书桌。Arquà为一间机房摆出一套家具兽谱：七种生物先被提示出来，再切进木材和织物。Twist 'n' Roll是一件9乘6厘米的桌面物件，1.5毫米钢：弯一次，然后它开始走。Argon的灯倒出一粒药，配套的凳子读取身体。桌子是用别的建筑做成的那一件。灯是除了照明还有一件差事的那一盏。",
+   "ko": "사물 넷, 하트 없음. 언세크러테리는 라트비아의 빈집에서 떼어 온 장식으로 나무 비서 책상을 만든다. 아르콰는 서버실을 위해 가구 짐승도를 놓는다. 생물 일곱이 먼저 프롬프트로 나오고, 나무와 천에 잘린다. 트위스트 앤 롤은 9 곱하기 6센티미터의 탁상 물건이고, 1.5밀리미터 강철이다. 한 번 굽히면 걷기 시작한다. 아르곤의 램프는 알약 하나를 기울여 내놓고, 짝이 되는 스툴은 몸을 읽는다. 책상은 다른 건물로 만든 하나다. 램프는 빛 말고 할 일이 있는 하나다.",
+   "items": ["2026-12-14-16", "2026-12-15-15", "2026-12-16-16", "2026-12-17-16"]
+  }
+ ],
+ "top": [],
+ "feedback": {
+  "skipped": [],
+  "actions": {
+   "en": "This week drew no hearts and no skips, so the five editions did not say which kind of story to repeat or to drop. The rolling window is the same: \"0 reaction(s) in the window (< 5): not enough signal, base quotas apply.\" Next week stays on the base mix: HMI 4, Micromobility 1, AI 2, Visual 6, Realtime 2, Product 1. No source is favoured, and none is deprioritised.",
+   "zh": "这一周没有红心，也没有“不想看”，五期没有说明该多做或少做哪一类。滚动窗口一样：“0 reaction(s) in the window (< 5): not enough signal, base quotas apply.”下周维持基础配比：HMI 4、微出行 1、AI 2、视觉 6、实时 2、产品 1。没有来源被优先，也没有来源被降权。",
+   "ko": "이번 주는 하트도 스킵도 없어서, 다섯 판이 어떤 이야기를 더 하거나 덜 할지 말하지 않는다. 굴리는 창도 같다. “0 reaction(s) in the window (< 5): not enough signal, base quotas apply.” 다음 주는 기본 배분이다. HMI 4, 마이크로모빌리티 1, AI 2, 비주얼 6, 리얼타임 2, 제품 1. 우선하는 출처도, 뒤로 미는 출처도 없다."
+  }
+ }
+}
