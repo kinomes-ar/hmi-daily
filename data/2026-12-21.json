@@ -9,7 +9,9 @@
   "ko": "LG의 45인치 울트라기어 에보 GX9는 5120×2160 OLED, 곡률 800R, 최대 1700니트, 165Hz다. 다시 짜는 부분은 사이드스테이지다. 16:9 메인 옆에 5:9 칸을 두거나 반으로 가르면, 공략이 게임 옆에 앉고 스탠드가 하나 더 필요 없다. AIbyME는 물을 때 메인 화면을 보는 선택 소프트웨어이고, OpenAI나 제미나이 키가 필요하다. 옆 칸이 열리면 게임은 울트라와이드 전체를 내준다. CES 2027에서 미리 보여 준다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/18/lgs-new-45-inch-oled-gaming-monitor-has-an-ai-chatbot-sitting-inside-it/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/lgs-new-45-inch-oled-gaming-monitor-has-an-ai-chatbot-sitting-inside-it/lg_ultragear_evo_gx9_ai_monitor_1.jpeg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/lgs-new-45-inch-oled-gaming-monitor-has-an-ai-chatbot-sitting-inside-it/lg_ultragear_evo_gx9_ai_monitor_1.jpeg",
+  "img": "assets/2026-12-21-1.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/lgs-new-45-inch-oled-gaming-monitor-has-an-ai-chatbot-sitting-inside-it/lg_ultragear_evo_gx9_ai_monitor_1.jpeg"
  },
  {
   "tag": "Motion",
@@ -22,7 +24,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/",
   "video": "https://www.stashmedia.tv/heres-a-peek-at-vallee-duhamels-new-series-the-strays/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Preview-of-New-Series-THE-STRAYS-by-Vallee-Duhamel-_-STASH-MAGAZINE8.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Preview-of-New-Series-THE-STRAYS-by-Vallee-Duhamel-_-STASH-MAGAZINE8.jpg",
+  "img": "assets/2026-12-21-2.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Preview-of-New-Series-THE-STRAYS-by-Vallee-Duhamel-_-STASH-MAGAZINE8.jpg"
  },
  {
   "tag": "Cockpit",
@@ -34,7 +38,9 @@
   "ko": "부가티 투르비용 실내를 보면 스피커 그릴이 없다. 아우모비오의 Ac2ated Sound는 작은 가진기로 문, 대시, 다른 면을 떨어, 실내가 울림통이 되게 한다. 바이올린 몸통이 현을 받는 방식이다. 부가티는 무게와 공간을 80에서 90퍼센트 줄일 수 있다고 한다. 3에서 5킬로그램 서브우퍼는 1킬로그램을 조금 넘는 저음 액추에이터 하나 또는 둘로 바꿀 수 있다. 면마다 따로 맞춘다. 전기로만 달릴 때는 같은 가진기가 보행자 경고를 맡고, 자기 소리로 쓴다.",
   "src": "Motor1",
   "url": "https://www.motor1.com/news/819441/bugatti-tourbillon-door-panels-music/",
-  "img_url": "https://cdn.motor1.com/images/mgl/YAbeZW/s1/bugatti-tourbillon-sound.jpg"
+  "img_url": "https://cdn.motor1.com/images/mgl/YAbeZW/s1/bugatti-tourbillon-sound.jpg",
+  "img": "assets/2026-12-21-3.jpg",
+  "img_src": "https://cdn.motor1.com/images/mgl/YAbeZW/s1/bugatti-tourbillon-sound.jpg"
  },
  {
   "tag": "Visual",
@@ -46,7 +52,9 @@
   "ko": "샤프 타입이 Mr. Shrimp를 냈다. 마르크 루오가 에릭 카터와 그린 단일 스타일 디스플레이 서체다. 출처는 폰드리 워너리 1922년 견본의 장식 비네트 Les Fantasques다. 아르누보의 흐름이 있고, 글자마다 공유하는 구조가 거의 없다. 루오는 U가 배처럼 읽히고, 대문자 R과 D는 거칠며, 소문자 x조차 자신이 그리지 않았을 형태라고 한다. 스캔이 불완전해서 열두 자를 새로 그렸다. 워너리의 손자가 아카이브에서 두 줄을 더 보냈다.",
   "src": "Sharp Type",
   "url": "https://www.sharptype.co/news/mrshrimp-lore",
-  "img_url": "https://dcym8fthxf5uu.cloudfront.net/images/aba4b0683154db9844a6ae4b26286821.jpg"
+  "img_url": "https://dcym8fthxf5uu.cloudfront.net/images/aba4b0683154db9844a6ae4b26286821.jpg",
+  "img": "assets/2026-12-21-4.jpg",
+  "img_src": "https://dcym8fthxf5uu.cloudfront.net/images/aba4b0683154db9844a6ae4b26286821.jpg"
  },
  {
   "tag": "AI",
@@ -69,7 +77,9 @@
   "ko": "카티전 캐러멜이 스파이더맨 유니버스의 적 더 스팟을 블렌더에서 통째로 다시 만들었고, 합성은 최대한 줄였다. 지오메트리 노드가 점을 옮기고 평면을 인스턴스하며, 빌보드 파티클이 잉크 같은 튀김을 뿌려 캐릭터가 읽히게 한다. 영화는 2D와 3D를 섞지만, 이번 작업은 3D 장면에 남는다. 그는 라이브에서 이 구성을 풀었고, 옆에는 프롬소프트웨어 화면에 더 가까운 실험이 있었다. 같은 주에 무지갯빛 나비 셰이더도 올렸다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/cartesian-caramel-recreates-spider-verse-s-the-spot-with-geometry-nodes",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51550/images/6b253b66bea58/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51550/images/6b253b66bea58/contain_1200x630.jpg",
+  "img": "assets/2026-12-21-6.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51550/images/6b253b66bea58/contain_1200x630.jpg"
  },
  {
   "tag": "Cockpit",
@@ -80,7 +90,9 @@
   "ko": "리비안의 D2는 R2를 우버용 로보택시로 다시 만든 차이고, 2028년에 달리며 스티어링 휠은 남긴다. 자율주행 책임자 제임스 필빈은 펑크 뒤에 사람이 차를 옮겨야 하고, 우버도 휠을 요청했다고 한다. 실내는 앞문 포켓을 빼 휴대폰이 덜 남게 하고, 뒷좌석 터치스크린을 더한다. 뒤 쿼터 유리는 투명 디스플레이라 승객의 이니셜을 띄울 수 있다. 추가 센서는 차체 안에 남는다. 이후 스티어 바이 와이어가 계획돼 있고, 그때는 휠을 빼기 쉬워진다.",
   "src": "InsideEVs",
   "url": "https://insideevs.com/news/819453/why-rivian-r2-d2-robotaxi-keeps-steering-wheel/",
-  "img_url": "https://cdn.motor1.com/images/mgl/3WBeVR/s1/rivian-d2.jpg"
+  "img_url": "https://cdn.motor1.com/images/mgl/3WBeVR/s1/rivian-d2.jpg",
+  "img": "assets/2026-12-21-7.jpg",
+  "img_src": "https://cdn.motor1.com/images/mgl/3WBeVR/s1/rivian-d2.jpg"
  },
  {
   "tag": "Motion",
@@ -92,7 +104,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/steelworks-hops-to-it-for-oakleys-2026-holiday-campaign/",
   "video": "https://www.stashmedia.tv/steelworks-hops-to-it-for-oakleys-2026-holiday-campaign/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Oakley-2026-Holiday-Campaign-Brutalist-Hive-by-Steelworks-_-STASH-MAGAZINE6.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Oakley-2026-Holiday-Campaign-Brutalist-Hive-by-Steelworks-_-STASH-MAGAZINE6.jpg",
+  "img": "assets/2026-12-21-8.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Oakley-2026-Holiday-Campaign-Brutalist-Hive-by-Steelworks-_-STASH-MAGAZINE6.jpg"
  },
  {
   "tag": "Visual",
@@ -103,7 +117,9 @@
   "ko": "AREA 17이 스펠북을 한 문장으로 다시 지었다. 세계는 계약으로 돌아간다. 시길은 한꺼번에 네 가지로 읽힌다. 두 당사자의 이중 다이아몬드, 숨은 모래시계, S, 그리고 블랙레터. 스펠북 산스는 중립적인 본문이다. 샤프 타입과 만든 스펠북 스크라이브는 로툰다 블랙레터이고, 다이아몬드가 마크를 되받는다. 팔레트는 낡은 종이, 잉크, Ore, Copper, Iron, Pewter에 진행을 뜻하는 초록을 더한다. 제품 안에서는 두 다이아몬드가 만나 비교를 보인다.",
   "src": "The Brand Identity",
   "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
-  "img_url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-01.jpg"
+  "img_url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-01.jpg",
+  "img": "assets/2026-12-21-9.jpg",
+  "img_src": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-01.jpg"
  },
  {
   "tag": "Realtime",
@@ -115,7 +131,9 @@
   "src": "80 Level",
   "url": "https://80.lv/articles/breakdown-creating-optimus-prime-awakening-3d-animated-short-film",
   "video": "https://www.youtube.com/watch?v=GsJo7jUTYSA",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51544/images/6b251ec7301aa/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51544/images/6b251ec7301aa/contain_1200x630.jpg",
+  "img": "assets/2026-12-21-10.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51544/images/6b251ec7301aa/contain_1200x630.jpg"
  },
  {
   "tag": "Interaction",
@@ -126,7 +144,9 @@
   "ko": "벨앤로스가 BR-03 아스트로 문의 바늘을 행성으로 바꿨다. 화성은 시를 가리키고 열두 시간에 다이얼을 한 바퀴 돈다. 지구는 분을 가리키고 한 시간에 같은 길을 돈다. 작은 소행성이 초를 간다. 가운데에는 큰 달이 있고, 표면은 달 사진에서 가져왔으며 사파이어의 홈이 깊이를 주고, 무브를 가려 작은 천체들이 자유롭게 보이게 한다. 다이얼은 검은 아벤추린이다. 이전 아스트로는 지구를 가운데 두었다. 이번에는 지구가 찾아야 하는 파란 점이다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/18/bell-ross-watch-uses-planets-to-tell-time-without-hands/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/bell-ross-watch-uses-planets-to-tell-time-without-hands/astro-moon-02.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/bell-ross-watch-uses-planets-to-tell-time-without-hands/astro-moon-02.jpg",
+  "img": "assets/2026-12-21-11.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/bell-ross-watch-uses-planets-to-tell-time-without-hands/astro-moon-02.jpg"
  },
  {
   "tag": "Visual",
@@ -137,7 +157,9 @@
   "ko": "앤드루 힐리가 자신의 수직 난시를 위해 코딩 서체를 키웠다. 아스티그모는 글리프 538개에 볼드와 이탤릭이 있고, 거의 수직인 짧은 번짐 뒤에도 il1I와 0Oo 같은 짝이 갈라지게 맞췄다. 실제 서체 465개로 학습한 작은 신경망이 흐린 세 글자 줄의 가운데 글자를 읽고 그림을 채점한다. 글자는 켜고 끄는 스위치가 있는 펜 획이고, 경사 하강이 숫자를 민다. 초기 결과는 협박 편지처럼 보여, 이후에는 고정폭 서체 여섯 쪽으로 당겼다가 그 힘을 뺐다.",
   "src": "Andrew Healey",
   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-  "img_url": "https://healeycodes.com/posts/evolving-a-coding-font-for-astigmatism/og.png"
+  "img_url": "https://healeycodes.com/posts/evolving-a-coding-font-for-astigmatism/og.png",
+  "img": "assets/2026-12-21-12.png",
+  "img_src": "https://healeycodes.com/posts/evolving-a-coding-font-for-astigmatism/og.png"
  },
  {
   "tag": "AI",
@@ -148,7 +170,9 @@
   "ko": "보쉬와 마이크로소프트가 Ally.Cockpit 위에 음성 비서를 올린다. 달력만 읽는 것이 아니라 차를 움직일 수 있다. 그들이 드는 예는 말로 하는 한 줄이다. 빨간 SUV 뒤에 주차해. 비서는 인지 시스템과 이야기하고 자동 주차를 시작한다. 요청마다 먼저 주행 상황을 보므로, 안전과 관련된 변경은 어떤 순간에는 받아들여지고 다른 순간에는 거절된다. 작은 언어 모델은 차에 남고, 큰 모델은 클라우드에 있다. CES 2027에서 현장 시연, 1월 6일부터 9일.",
   "src": "Bosch",
   "url": "https://www.bosch-presse.de/pressportal/us/en/press-release-33216.html",
-  "img_url": "https://www.bosch-presse.de/pressportal/us/media/dam_images_us/pi327_usus/bosch_2026_ai_cockpit_werbefilm_motiv_parken_bubbles_en_img_w1280.jpg"
+  "img_url": "https://www.bosch-presse.de/pressportal/us/media/dam_images_us/pi327_usus/bosch_2026_ai_cockpit_werbefilm_motiv_parken_bubbles_en_img_w1280.jpg",
+  "img": "assets/2026-12-21-13.jpg",
+  "img_src": "https://www.bosch-presse.de/pressportal/us/media/dam_images_us/pi327_usus/bosch_2026_ai_cockpit_werbefilm_motiv_parken_bubbles_en_img_w1280.jpg"
  },
  {
   "tag": "Micromobility",
@@ -159,7 +183,9 @@
   "ko": "요즈마의 IN 11 Pro는 전동 더트 바이크이고, 이름의 조작은 오토 휠리 어시스트다. 대시에서 모드 4, 스턴트를 고르면 숫자 4가 깜빡인다. 앞바퀴는 직접 들고, 보조는 당신이 올린 각도를 15도에서 40도 사이에서 붙잡는다. 브랜드는 LCD에 각도를 저장하지 않는다고 한다. 붙잡는 높이는 들어 올린 높이를 따른다. 에코, 스포츠, 레이스에서는 보조가 꺼진다. 후진은 R을 누른 채 스로틀을 연다. 자석 랜야드는 떨어지면 전원을 끊는다.",
   "src": "Electrek",
   "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
-  "img_from": "https://yozmasport.com/products/in-11-pro"
+  "img_from": "https://yozmasport.com/products/in-11-pro",
+  "img": "assets/2026-12-21-14.png",
+  "img_src": "http://yozmasport.com/cdn/shop/files/IN_11_pro_7d79cb9b-cb24-4510-8380-8eb8ec439b96.png?v=1797306511&width=2048"
  },
  {
   "tag": "Visual",
@@ -170,7 +196,9 @@
   "ko": "마리 슈모랭은 정물을 젤라틴 안에 짓는다. 꽃, 조개, 뼈, 천, 채소가 투명한 층에 매달리고, 어떤 작품은 유리 케이스에 들어간다. 틀을 층층이 채우고 각 층이 굳을 때까지 몇 시간을 기다린 뒤, 뜨거운 물로 바깥을 데워 빼낸다. 그녀는 그 순간 재료가 제 형태를 잡는다고 한다. 완성된 구성은 사흘에서 나흘만 가서, 남는 것은 사진이다. 에르메스를 위해서는 색 젤라틴으로 작은 말 머리를 만들고 투명한 피라미드 안에 주얼리를 매달았다.",
   "src": "designboom",
   "url": "https://www.designboom.com/art/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview-designboom-1200.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview-designboom-1200.jpg",
+  "img": "assets/2026-12-21-15.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview-designboom-1200.jpg"
  },
  {
   "tag": "Industrial",
@@ -181,6 +209,8 @@
   "ko": "스위튼 세이보리 스튜디오가 THROUGH EVERYTHING (999)를 유리섬유 나일론 한 덩어리로 출력했다. 경첩도 나사도 없다. 템플 끝의 자석이 프레임을 닫힌 고리로 붙여, 케이스 대신 클라이밍 로프, 레이스 베스트, 가방에 걸 수 있다. 프레임은 접히지 않고 휜다. 눈썹 쪽 구멍은 렌즈 뒤로 공기가 흐르게 한다. 스튜디오는 마리보르에서 시제품 100개 이상을 찍고 자석의 하중을 시험했다. 알콤 렌즈는 갈색, 오렌지 미러, 실버 미러다.",
   "src": "designboom",
   "url": "https://www.designboom.com/design/sweet-n-savoury-studio-3d-print-hingeless-sunglasses-magnetic-loop-through-everything-999/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/through-everything-999-one-piece-sunglass-3d-print-magnetic-temple-tips-sweet-n-savoury-studio-designboom-1200-1.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/through-everything-999-one-piece-sunglass-3d-print-magnetic-temple-tips-sweet-n-savoury-studio-designboom-1200-1.jpg",
+  "img": "assets/2026-12-21-16.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/through-everything-999-one-piece-sunglass-3d-print-magnetic-temple-tips-sweet-n-savoury-studio-designboom-1200-1.jpg"
  }
 ]
