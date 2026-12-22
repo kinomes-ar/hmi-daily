@@ -9,7 +9,9 @@
   "ko": "Wenxuan Zhao의 FH.9는 정체에서 완전한 원이고, 트랙 모드에서는 C자 반쪽 둘이 된다. 12시와 6시의 자석 이음마다 작은 삼색 LED가 있고, 벌어진 끝은 맞닿던 자리에서 빛난다. 허브에는 육각 디스플레이, 그 위 카메라, 양쪽 날개 포드가 방향지시등이다. SCAD 학생이 탁상 리그에서 실물을 시험했다. 자료는 두 반쪽이 어떻게 움직이는지 보여 주지 않는다. 요크는 주문하는 두 번째 휠이 아니라 모드다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/21/this-honda-civic-steering-wheel-splits-into-a-yoke-whenever-you-feel-like-it/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/665724/fh9_steering_wheel_1.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/665724/fh9_steering_wheel_1.jpg",
+  "img": "assets/2026-12-22-1.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/665724/fh9_steering_wheel_1.jpg"
  },
  {
   "tag": "Motion",
@@ -22,7 +24,9 @@
   "src": "PrayStation",
   "url": "https://praystation.substack.com/p/hype-hud-walls",
   "video": "https://praystation.substack.com/p/hype-hud-walls",
-  "img_url": "https://substack-post-media.s3.amazonaws.com/public/images/c76b52d4-2e39-4026-a7cc-b66374693f7a_2560x1440.png"
+  "img_url": "https://substack-post-media.s3.amazonaws.com/public/images/c76b52d4-2e39-4026-a7cc-b66374693f7a_2560x1440.png",
+  "img": "assets/2026-12-22-2.png",
+  "img_src": "https://substack-post-media.s3.amazonaws.com/public/images/c76b52d4-2e39-4026-a7cc-b66374693f7a_2560x1440.png"
  },
  {
   "tag": "Cockpit",
@@ -34,7 +38,9 @@
   "ko": "AGC와 디스턴스가 한 앞유리에 그림 둘을 올렸다. 아래 어두운 띠는 속도, 주행거리, 내비게이션, 보조 상태를 한 가상 깊이에 두어 클러스터가 대시를 떠날 수 있다. 그 위는 유리 뒤 라이다를 3D 라이트필드로 그린다. 픽셀은 실제 거리에 앉고, 범퍼 앞에서 수평선까지다. 위험은 물체가 있는 자리에서 켜지고, 경로는 도로 위에 놓일 수 있다. CES 2027, 1월 6일부터 9일, 웨스트 홀 AGC 부스 4152다.",
   "src": "Auganix",
   "url": "https://www.auganix.org/ar-news-agc-distance-technologies-hybrid-windshield-hud/",
-  "img_url": "https://www.auganix.org/wp-content/uploads/2026/12/Distance-AGC.jpg"
+  "img_url": "https://www.auganix.org/wp-content/uploads/2026/12/Distance-AGC.jpg",
+  "img": "assets/2026-12-22-3.jpg",
+  "img_src": "https://www.auganix.org/wp-content/uploads/2026/12/Distance-AGC.jpg"
  },
  {
   "tag": "AI",
@@ -46,7 +52,9 @@
   "ko": "외제르 괴칼프세제르의 크래프트는 브라우저 컨트롤이고, 물건처럼 행동한다. 확인은 작은 당구대다. 누르고 있으면 큐볼이 포켓으로 떨어진다. 토글 손잡이는 레코드라 끌면 돈다. 토스트는 픽셀로 타고, 그 소멸이 타이머다. 로딩은 이케아 설명서처럼 그려지고 육각 렌치가 있다. 조각마다 Copy for AI가 있다. 클립보드는 제목과 한 줄, 타이밍, 크기, 색, 그리고 소스로, 도우미가 그 움직임을 다른 프로젝트에 다시 짓게 한다.",
   "src": "Codrops",
   "url": "https://tympanus.net/codrops/discover/craft/",
-  "img_url": "https://tympanus.net/codrops/wp-content/uploads/2026/12/craft-cover.jpg"
+  "img_url": "https://tympanus.net/codrops/wp-content/uploads/2026/12/craft-cover.jpg",
+  "img": "assets/2026-12-22-4.jpg",
+  "img_src": "https://tympanus.net/codrops/wp-content/uploads/2026/12/craft-cover.jpg"
  },
  {
   "tag": "Visual",
@@ -58,7 +66,9 @@
   "ko": "그래픽 디자이너 지미 야콥센이 레고 아이디어스의 저보아로 윈앰프 2.0을 벽돌 1856개로 다시 지었다. 1998년 창은 275×116픽셀의 베벨 버튼, LED 숫자, 스테레오인 척하는 스펙트럼이다. 버튼은 튀어나오고, 아이콘은 면에 박히며, 슬라이더 셋은 실제로 움직인다. 모형은 720×304밀리미터, 90×38스터드다. 뒤의 테크닉 프레임으로 벽에 걸면 너비가 28인치를 조금 넘는다. 12월 22일 지지자는 353명, 1000까지 420일이다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/21/someone-built-winamp-out-of-lego-and-now-i-miss-owning-my-music/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/665870/lego_winamp_1.jpeg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/665870/lego_winamp_1.jpeg",
+  "img": "assets/2026-12-22-5.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/665870/lego_winamp_1.jpeg"
  },
  {
   "tag": "Realtime",
@@ -69,7 +79,9 @@
   "ko": "드림에스에프엑스의 빌드 브러시 프로는 블렌더 격자에 평면도를 칠하고, 방을 그 자리에서 짓는다. 벽, 문, 창, 계단, 소품은 모듈 키트에서 온다. 칸을 지우면 벽이 구멍 둘레로 다시 붙는다. 벽을 누르면 문, 넓은 문, 창이 된다. 계단을 넣고 위층을 칠하면 계단실을 뚫고 난간을 넣는다. 공상과학 키트가 들어 있고, 열여섯을 같은 평면에 갈아 끼운다. 결과는 인스턴스로 남거나, 구운 텍스처와 조명, 충돌과 함께 언리얼로 간다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/paint-modular-interiors-directly-in-blender-with-this-tool",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51579/images/6b2934067f60e/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51579/images/6b2934067f60e/contain_1200x630.jpg",
+  "img": "assets/2026-12-22-6.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51579/images/6b2934067f60e/contain_1200x630.jpg"
  },
  {
   "tag": "Interaction",
@@ -80,7 +92,9 @@
   "ko": "새 제네시스 G90는 12.3인치 LCD를 18인치급 OLED로 바꾼다. 대각선이 약 46퍼센트 늘고, 패널은 시야에서 빠질 수 있다. 유연한 기판이 대시 안의 좁은 슬롯으로 굽어 들어가며, 수납 때 평평해야 하는 팝업이 아니다. 어려운 것은 타이밍이다. 화면이 숨은 채 후진에 넣으면, 후방 카메라는 패널이 올라오는 동안 나타나야 한다. 모터, 기어, 위치 센서, 영상 경로가 맞아야 하고, 어긋나면 그림이 늦는다. 그 기구를 확인하는 동안 양산은 1월로 밀린다.",
   "src": "MK",
   "url": "https://www.mk.co.kr/en/business/12239155",
-  "img_url": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.bf204d12d7d04c1a9f88ea2270ef4cbd_R.jpg"
+  "img_url": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.bf204d12d7d04c1a9f88ea2270ef4cbd_R.jpg",
+  "img": "assets/2026-12-22-7.jpg",
+  "img_src": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.bf204d12d7d04c1a9f88ea2270ef4cbd_R.jpg"
  },
  {
   "tag": "AI",
@@ -91,7 +105,9 @@
   "ko": "카메라 로우 19.1은 가정한 빛의 방향으로 선택하는 마스크를 더한다. 윤곽을 읽고, 따뜻한 조명, 피사체만, 인물만, 조각 같은 인물이 받을 면을 표시한 뒤 방향, 퍼짐, 부드러움, 강도를 움직인다. 아직 얼리 액세스인 아날로그 필름은 같은 패널에서 네거티브를 포지티브로 바꾼다. 주황 마스크를 벗기고, 가장자리를 자르고, 프레임을 맞추고, 빛을 고른다. 톤 컨트롤 여섯은 히스토그램 위에서 끌 수 있다.",
   "src": "PetaPixel",
   "url": "https://petapixel.com/2026/12/21/adobe-camera-raw-19-1-arrives-with-analog-film-conversion-and-simulated-lighting-masks/",
-  "img_url": "https://petapixel.com/assets/uploads/2026/12/Adobe-Update-Dec-21-PetaPixel-Cover.jpg"
+  "img_url": "https://petapixel.com/assets/uploads/2026/12/Adobe-Update-Dec-21-PetaPixel-Cover.jpg",
+  "img": "assets/2026-12-22-8.jpg",
+  "img_src": "https://petapixel.com/assets/uploads/2026/12/Adobe-Update-Dec-21-PetaPixel-Cover.jpg"
  },
  {
   "tag": "Motion",
@@ -103,7 +119,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/best-of-stash-2026-3d-style/",
   "video": "https://www.stashmedia.tv/best-of-stash-2026-3d-style/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2026-3D-STYLE-STASH-MAGAZINE.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2026-3D-STYLE-STASH-MAGAZINE.jpg",
+  "img": "assets/2026-12-22-9.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2026-3D-STYLE-STASH-MAGAZINE.jpg"
  },
  {
   "tag": "Visual",
@@ -114,7 +132,9 @@
   "ko": "브라이스 림 스튜디오의 화병은 방 건너편에서 화산암으로 읽힌다. 어둡고, 패이고, 무겁다. 재료는 규격 밖으로 버려진 폴리우레탄 폼이다. 그는 3D 프린트 틀에 붓고, 폼이 부푸는 동안 표면을 처리해 촘촘한 광물 껍질을 만들면서 부드러움은 남긴다. 누르면 물러난다. 2026년 살로네사텔라이트에 나왔고, 양산하지 않는다. 눈은 단단하다 하고, 손은 동의하지 않아도 된다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/21/these-stone-like-vases-are-actually-made-from-squishy-foam/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/these-stone-like-vases-are-actually-made-from-squishy-foam/squishy-07.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/these-stone-like-vases-are-actually-made-from-squishy-foam/squishy-07.jpg",
+  "img": "assets/2026-12-22-10.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/these-stone-like-vases-are-actually-made-from-squishy-foam/squishy-07.jpg"
  },
  {
   "tag": "Visual",
@@ -125,7 +145,9 @@
   "ko": "모션그래퍼가 홈페이지에 빨간 플레이헤드를 올렸다. 잡으면 사이트가 20년을 뒤로 문지르고, 피처, 퀴키, 뉴스가 연도와 함께 움직인다. 첫 글은 2006년 4월 2일에 올라갔다. 12월 31일부터 모션 어워드 수상작을 하루에 하나씩 스무 날 보여주고, 1월 19일에 끝난다. 2027년에는 같은 아카이브가 브라우저를 떠나 인쇄로 간다.",
   "src": "Motionographer",
   "url": "https://motionographer.com/2026/12/21/we-built-you-a-time-machine/",
-  "img_url": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/Motionographer-Playhead-600.gif?fit=600%2C338&ssl=1"
+  "img_url": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/Motionographer-Playhead-600.gif?fit=600%2C338&ssl=1",
+  "img": "assets/2026-12-22-11.gif",
+  "img_src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/Motionographer-Playhead-600.gif?fit=600%2C338&ssl=1"
  },
  {
   "tag": "Realtime",
@@ -136,7 +158,9 @@
   "ko": "파벨 드라브킨의 고양이 소녀 마법사는 지브러시에서 조각하고, 마야에서 면을 줄인 뒤, 아이패드에서 손으로 칠한다. 아직 만드는 플랫페인트가 아이패드에서 메시를 칠한다. 언리얼에서 캐릭터는 언릿이고, 빛과 외곽선은 셰이더에서 온다. 의상은 키프레임이고 천 시뮬레이션은 없다. 원안은 HarryHxH이고, 찌푸린 얼굴과 머리는 남는다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/hand-painted-stylized-fantasy-cat-girl-with-grumpy-expression-in-3d",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51580/images/6b2948a48c8ec/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51580/images/6b2948a48c8ec/contain_1200x630.jpg",
+  "img": "assets/2026-12-22-12.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51580/images/6b2948a48c8ec/contain_1200x630.jpg"
  },
  {
   "tag": "Interaction",
@@ -147,7 +171,9 @@
   "ko": "엘레콤의 시로짱 케이블은 USB-C 플러그 한쪽에 작은 얼굴을 넣는다. 표정은 잔량이 아니라 충전 전력을 따른다. 소비가 낮으면 졸리고, 올라갈수록 깨어나며, 한도는 100와트다. 조금만 빠는 이어폰은 얼굴을 바꾸지 못할 수 있다. 양쪽 다 USB-C다. 데이터는 USB 2.0, 최대 480Mbps, 디스플레이포트는 없다. 겉은 나일론, 하우징은 알루미늄, 검정 또는 하양, 약 1미터 또는 2미터다. 플러그를 보면 휴대폰을 깨울 필요가 없다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/21/this-usb-c-cable-uses-a-sleepy-face-to-hint-at-your-charging-power/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-usb-c-cable-uses-a-sleepy-face-to-hint-at-your-charging-power/elecom-shiro-kun-usb-c-03.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-usb-c-cable-uses-a-sleepy-face-to-hint-at-your-charging-power/elecom-shiro-kun-usb-c-03.jpg",
+  "img": "assets/2026-12-22-13.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/this-usb-c-cable-uses-a-sleepy-face-to-hint-at-your-charging-power/elecom-shiro-kun-usb-c-03.jpg"
  },
  {
   "tag": "Micromobility",
@@ -158,7 +184,9 @@
   "ko": "빈패스트의 키네트는 12월 21일부터 필리핀 전시장에 있고, 얼굴이 먼저다. 풀 LED 프로젝터 둘과 V자 주간주행등. 콕핏은 휴대폰과 붙는 TFT다. 라이더는 GPS를 읽고, 원격으로 찾고, 지오펜스를 그릴 수 있다. 후진은 미는 일이 아니라 힐스타트 옆의 모드다. 모터는 5200와트 허브, 0에서 50km/h까지 6초 안이다. 1.5kWh 팩 둘을 넣어도 시트 아래 22리터가 남는다.",
   "src": "Autocar Philippines",
   "url": "https://autocar.com.ph/vinfast-kinet-electric-motorcycle-launches-in-the-philippines/",
-  "img_url": "https://autocar.com.ph/wp-content/uploads/2026/12/Vinfast-kinet.jpg"
+  "img_url": "https://autocar.com.ph/wp-content/uploads/2026/12/Vinfast-kinet.jpg",
+  "img": "assets/2026-12-22-14.jpg",
+  "img_src": "https://autocar.com.ph/wp-content/uploads/2026/12/Vinfast-kinet.jpg"
  },
  {
   "tag": "Industrial",
@@ -168,7 +196,9 @@
   "zh": "Georgi Djongarski的d=I是一只柜子，拉丝铝板做门，抛光不锈钢做背板。一根不锈钢管既是框架也是轨道。两扇门在角上相接，绕同一根轴转动，并沿着那根管子滑。挪动它们，关上的那一侧就变了：横格关上，或者竖格关上，开口换地方。除此之外没有别的东西在动。金属本身就是表面，门是拉丝的，背板是抛光的。所以机构就是整件物体，而不是藏在柜体里的一副铰链。",
   "ko": "게오르기 종가르스키의 d=I는 브러시드 알루미늄 판과 폴리시드 스테인리스 등으로 된 캐비닛이다. 스테인리스 관은 프레임이자 레일이다. 문 둘이 모서리에서 만나 하나의 축으로 돌고, 그 관을 따라 미끄러진다. 옮기면 닫히는 쪽이 바뀐다. 가로 칸이 닫히거나 세로 칸이 닫히고, 열린 자리가 맞바꾼다. 그 외에는 움직이지 않는다. 금속 자체가 마감이다. 문은 브러시, 등은 폴리시. 그래서 기구가 몸체 속에 숨은 경첩이 아니라 물건 전체다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/design/two-corner-hinged-doors-configuration-brushed-aluminum-steel-cabinet-d-i-georgi-djongarski/"
+  "url": "https://www.designboom.com/design/two-corner-hinged-doors-configuration-brushed-aluminum-steel-cabinet-d-i-georgi-djongarski/",
+  "img": "assets/2026-12-22-15.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/georgi-djongarski-d-i-cabinet-aluminum-steel-designboom-1200.jpg"
  },
  {
   "tag": "Design",
@@ -178,6 +208,8 @@
   "zh": "Tato Architects在明石把一个简单的山墙体切成两个等份，沿对角线错开。一块很挤的地因此有了北侧到达用的园子，和一处被街道挡住视线的南园。铰链是一座全玻璃楼梯，铝框叠到6300毫米高，相对街道转45度，一面玻璃朝南。它把日光送进房间，再把一部分折回阴影里的园子。楼层错开半层，站在楼梯上可以同时看见起居、厨房和儿童房。南侧晾晒院上盖着半透明的波形屋顶。房子136平方米。",
   "ko": "타토 아키텍츠는 아카시의 단순한 박공 볼륨을 둘로 나누고 대각선으로 어긋냈다. 빽빽한 필지에 도착용 북쪽 정원과, 거리에서 가려진 남쪽 정원이 생긴다. 경첩은 전면 유리 계단이다. 알루미늄 프레임을 6300밀리미터까지 쌓고, 거리에 45도로 돌려 유리 한 면이 남쪽을 본다. 층은 반 층씩 어긋나, 계단에서 거실과 부엌과 아이들 방이 한번에 보인다. 집은 136제곱미터다.",
   "src": "designboom",
-  "url": "https://www.designboom.com/architecture/45-degree-glazed-stairwell-two-staggered-volumes-akashi-house-tato-architects/"
+  "url": "https://www.designboom.com/architecture/45-degree-glazed-stairwell-two-staggered-volumes-akashi-house-tato-architects/",
+  "img": "assets/2026-12-22-16.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/house-akashi-tato-architects-two-diagonally-offset-volumes-designboom-1200.jpg"
  }
 ]
