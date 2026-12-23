@@ -10,7 +10,9 @@
   "src": "80 Level",
   "url": "https://80.lv/articles/the-first-legend-of-zelda-movie-trailer-takes-us-to-live-action-hyrule",
   "video": "https://www.youtube.com/watch?v=nij2SeF120M",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51607/images/6b2ac07c226f5/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51607/images/6b2ac07c226f5/contain_1200x630.jpg",
+  "img": "assets/2026-12-23-1.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51607/images/6b2ac07c226f5/contain_1200x630.jpg"
  },
  {
   "tag": "Interaction",
@@ -22,7 +24,9 @@
   "ko": "도요타 연구소와 스탠퍼드의 미국 출원은 12월 3일 공개됐고, 차선 변경을 파트너 댄스처럼 다룬다. 차는 음악의 강박을 찾는다. 그 박에서 차로 유지가 핸들 당김을 풀고, 나머지 박에서는 유지하거나 조인다. 가까운 차는 어긋난 신호를 받아, 같은 틈을 노리는 두 운전자가 따로 움직인다. 강박을 맞추려고 곡을 멈추거나 건너뛸 수도 있다. 카스쿱스가 12월 21일 도면을 다뤘다. 차에 오른 기능이 아니라 특허다.",
   "src": "Carscoops",
   "url": "https://www.carscoops.com/2347574/toyota-patent-change-lanes-beat-of-music/",
-  "img_url": "https://docs.patentlyze.com/share/20260383873-def1a4cd.png"
+  "img_url": "https://docs.patentlyze.com/share/20260383873-def1a4cd.png",
+  "img": "assets/2026-12-23-2.png",
+  "img_src": "https://docs.patentlyze.com/share/20260383873-def1a4cd.png"
  },
  {
   "tag": "Motion",
@@ -35,7 +39,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/best-of-stash-2026-characters/",
   "video": "https://www.stashmedia.tv/best-of-stash-2026-characters/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE4.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE4.jpg",
+  "img": "assets/2026-12-23-3.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE4.jpg"
  },
  {
   "tag": "Interaction",
@@ -47,7 +53,9 @@
   "ko": "modue는 원 터치에서 시작한다. 윈도우나 맥용 좁은 USB-C 터치스크린이다. 슬라이드, 스핀, 클릭이 자석으로 붙고, 금 접점이 전원과 데이터를 넘긴다. 순서는 직접 정한다. 슬라이드 페이더는 값을 보내기만 하지 않는다. 소프트웨어가 값을 바꾸면 모터가 페이더를 그 자리로 옮긴다. 스핀은 돌리고 누르는 노브 셋이고 둘레에 등이 있다. 클릭은 낮은 키 다섯이다. 원 터치는 229달러, 모듈은 개당 199달러다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/22/this-modular-control-deck-puts-your-computers-missing-knobs-and-keys-within-reach/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-modular-control-deck-puts-your-computers-missing-knobs-and-keys-within-reach/modue-modular-control-deck-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-modular-control-deck-puts-your-computers-missing-knobs-and-keys-within-reach/modue-modular-control-deck-01.jpg",
+  "img": "assets/2026-12-23-4.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/this-modular-control-deck-puts-your-computers-missing-knobs-and-keys-within-reach/modue-modular-control-deck-01.jpg"
  },
  {
   "tag": "AI",
@@ -58,7 +66,9 @@
   "ko": "피그마의 12월 14일 워크플로 랩은 디자인 파일이 아니라 실행 중인 앱에서 시작한다. MCP 서버에 붙은 코덱스가 온보딩 화면을 하나씩 잡아 캔버스에 순서대로 놓는다. 댓글은 프레임 위에 있다. 코덱스는 메모를 읽고 에어테이블 단계를 다시 그려 거래가 그 자리에서 보이게 한 뒤, 같은 배치를 다른 연결 페이지에 옮긴다. 화면은 누를 수 있는 프로토타입이 되고, 이어 코드 레이어가 된다. 잡아 온 프레임은 일반 레이어이고, 라이브러리로 돌아가는 연결은 없다.",
   "src": "Figma",
   "url": "https://www.figma.com/blog/workflow-lab-mcp/",
-  "img_url": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format"
+  "img_url": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format",
+  "img": "assets/2026-12-23-5.jpg",
+  "img_src": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format"
  },
  {
   "tag": "Realtime",
@@ -69,7 +79,9 @@
   "ko": "안플라이의 고도 그래스는 3D 뷰포트에 풀과 꽃을 바로 칠한다. 풀 프리셋 24개와 꽃 하나가 있다. 키 큰 풀은 흔들리고 짧은 풀은 뻣뻣하게 둘 수 있으며, 지나간 자리의 휨과 남는 시간을 정한다. 길을 따라 색도 바꾼다. 데모는 풀 15만 포기와 데이지 3만 송이, Forward+에서 약 300프레임, Compatibility에서 약 150프레임이다. 배치는 GPU에서 한다. Compatibility는 CPU로 내려간다. 고도 4.7과 4.8에서 시험했다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/godot-tool-for-creating-stylized-grass-foliage",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51603/images/6b2a9a32adf2c/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51603/images/6b2a9a32adf2c/contain_1200x630.jpg",
+  "img": "assets/2026-12-23-6.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51603/images/6b2a9a32adf2c/contain_1200x630.jpg"
  },
  {
   "tag": "Cockpit",
@@ -92,7 +104,9 @@
   "src": "Dezeen",
   "url": "https://www.dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm/",
   "video": "https://www.youtube.com/watch?v=IFaheaHN5rU",
-  "img_url": "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_hero_0.jpg"
+  "img_url": "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_hero_0.jpg",
+  "img": "assets/2026-12-23-8.jpg",
+  "img_src": "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_hero_0.jpg"
  },
  {
   "tag": "Visual",
@@ -103,7 +117,9 @@
   "ko": "마르쿠스 바스머가 12월에 바스머 레글렛에 콘덴스드 세 스타일을 더했다. 엑스트라라이트, 레귤러, 엑스트라볼드다. 가족은 이제 21스타일로, 아홉 굵기와 이탤릭에 그 셋을 더하고 라틴 문자 언어 예순 이상을 담는다. 이름은 줄 사이 간격을 만들고 결과에서는 사라지는 인쇄용 레글렛에서 왔다. 콘덴스드는 패키지, 포스터, 좁은 인터페이스를 위해 그렸고, 같은 구조를 지키면서 글자를 더 넣는다. 한 스타일은 59유로부터다.",
   "src": "Slanted",
   "url": "https://www.slanted.de/wassmer-reglet/",
-  "img_url": "https://www.slanted.de/wp-content/uploads/2026/12/wassmer_reglet_01.jpg"
+  "img_url": "https://www.slanted.de/wp-content/uploads/2026/12/wassmer_reglet_01.jpg",
+  "img": "assets/2026-12-23-9.jpg",
+  "img_src": "https://www.slanted.de/wp-content/uploads/2026/12/wassmer_reglet_01.jpg"
  },
  {
   "tag": "Interaction",
@@ -114,7 +130,9 @@
   "ko": "욜라의 스마트패드는 앞에 8.4인치 AMOLED를 두고, 2304×1440에 120헤르츠이며, 뒷커버를 바꾸는 화면을 제안한다. e-Ink Other Half는 읽기와 손글씨용 7인치 패널이다. 잠든 동안 마지막 페이지를 남긴다. 태블릿은 세일피시 OS를 돌리고, 안드로이드 계층이 모든 앱을 돌리지는 않는다. 하드웨어는 미디어텍 MT8875, 메모리 16GB, 저장 256GB, 갈 수 있는 7000mAh 배터리다. 커버는 따로 판다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/22/this-tablets-optional-e-ink-back-could-make-a-separate-e-reader-unnecessary/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-tablets-optional-e-ink-back-could-make-a-separate-e-reader-unnecessary/jolla-smartpad-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-tablets-optional-e-ink-back-could-make-a-separate-e-reader-unnecessary/jolla-smartpad-01.jpg",
+  "img": "assets/2026-12-23-10.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/this-tablets-optional-e-ink-back-could-make-a-separate-e-reader-unnecessary/jolla-smartpad-01.jpg"
  },
  {
   "tag": "Micromobility",
@@ -125,7 +143,9 @@
   "ko": "TQ가 12월 22일 전기자전거 앱을 2.0으로 다시 만들었고, HPR40, HPR50, HPR60을 지원한다. 보조 모드마다 모터 출력, 보조 계수, 응답, 보조가 끝나는 속도를 따로 맞춘다. 라이드 화면은 끌 수 있어, 달리는 동안 무엇을 볼지 라이더가 고른다. 화면은 출력, 속도, 배터리, 보조 단계를 보여 주고, 하루 주행 거리도 넣었다. 소프트 차징은 충전을 늦추고, 스토리지 모드는 오래 세워 둘 잔량에서 멈춘다.",
   "src": "Pedelecs und E-Bikes",
   "url": "https://pedelec-elektro-fahrrad.de/news/tq-praesentiert-neue-e-bike-app-2-0-fuer-alle-aktuellen-antriebssysteme/673570/",
-  "img_url": "https://pedelec-elektro-fahrrad.de/wp-content/uploads/2026/12/01_Header_1600x600.jpg"
+  "img_url": "https://pedelec-elektro-fahrrad.de/wp-content/uploads/2026/12/01_Header_1600x600.jpg",
+  "img": "assets/2026-12-23-11.jpg",
+  "img_src": "https://pedelec-elektro-fahrrad.de/wp-content/uploads/2026/12/01_Header_1600x600.jpg"
  },
  {
   "tag": "Visual",
@@ -136,7 +156,9 @@
   "ko": "디자인붐의 12월 22일 글은 페드로 알모도바르의 부엌을 디자인된 방으로 읽는다. 페인 앤 글로리의 마드리드 아파트는 그의 집을 다시 지은 것이고, 파트리시아 우르키올라의 유리 칸막이가 있다. 샬롯 페리앙 테이블, 포르나세티 가구, 에토레 소트사스 조각, 에르메스 컵, 스메그 토스터가 맞춘 세트가 아니라 한 수집으로 놓인다. 살가델로스 자기는 세 작품에 나온다. 2026년 비터 크리스마스는 건축을 뒤로 물려 물건이 더 말하게 한다.",
   "src": "designboom",
   "url": "https://www.designboom.com/design/inside-pedro-almodovars-cinematic-kitchens-a-world-of-design-color-and-iconic-furniture/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/madres-paralelas.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/madres-paralelas.jpg",
+  "img": "assets/2026-12-23-12.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/madres-paralelas.jpg"
  },
  {
   "tag": "AI",
@@ -147,7 +169,9 @@
   "ko": "리얼루전의 보이스 퍼포머는 아이클론 8.77 안에 있고, 대본이나 녹음을 얼굴로 바꾼다. 일레븐랩스가 목소리 1만 8천 개 이상, 언어 30개 이상을 주고, 자기 오디오도 넣을 수 있다. 감정 태그로 문장 한가운데에서 기분을 바꾼다. 연기 프로필은 열둘이고, 줄 사이는 깜빡임이 채운다. 슬라이더가 고개, 눈썹, 턱, 음량을 따르는 정도를 정한다. 12월 14일 패치는 정확한 입 모양을 기본으로 바꿨다. 미리보기는 무료이고, 최종 적용 때 포인트가 든다.",
   "src": "Reallusion",
   "url": "https://www.reallusion.com/iclone/voice-performer.html",
-  "img_url": "https://www.reallusion.com/iclone/includes/images/voice-performer/voice-performer_og.jpg"
+  "img_url": "https://www.reallusion.com/iclone/includes/images/voice-performer/voice-performer_og.jpg",
+  "img": "assets/2026-12-23-13.jpg",
+  "img_src": "https://www.reallusion.com/iclone/includes/images/voice-performer/voice-performer_og.jpg"
  },
  {
   "tag": "Motion",
@@ -159,7 +183,9 @@
   "src": "IGN",
   "url": "https://in.ign.com/video/280209/project-hail-mary-exclusive-vfx-behind-the-scenes-video",
   "video": "https://www.youtube.com/watch?v=sHnQJ5__Kls",
-  "img_url": "https://beforesandafters.com/wp-content/uploads/2026/12/Project-Hail-Mary-Exclusive-VFX-Behind-the-Scenes-Clip-2026-Ryan-Gosling-1-0-screenshot.jpg"
+  "img_url": "https://beforesandafters.com/wp-content/uploads/2026/12/Project-Hail-Mary-Exclusive-VFX-Behind-the-Scenes-Clip-2026-Ryan-Gosling-1-0-screenshot.jpg",
+  "img": "assets/2026-12-23-14.jpg",
+  "img_src": "https://beforesandafters.com/wp-content/uploads/2026/12/Project-Hail-Mary-Exclusive-VFX-Behind-the-Scenes-Clip-2026-Ryan-Gosling-1-0-screenshot.jpg"
  },
  {
   "tag": "Visual",
@@ -171,7 +197,9 @@
   "ko": "도쿠시마의 미요시 러그가 포켓몬 30년을 맞아 핸드터프트 네 점을 냈다. 피카츄는 방석을 겸한다. 메타몽의 느슨한 윤곽은 작은 현관에 맞다. 몬스터볼은 의자용 둥근 패드다. 큰 점은 실물 크기 잠만보다. 가만히 누워 있는 캐릭터가 바닥에서 그 일을 한다. 형태는 원래 그림에 가깝다. 평면 색, 단단한 가장자리, 덧붙인 장식은 없다. 예약은 12월 20일부터 22일, 배송은 2027년 3월 하순이다. 패드는 5500엔, 잠만보는 11만 엔이다.",
   "src": "designboom",
   "url": "https://www.designboom.com/design/pikachu-snorlax-pokemon-rugs-miyoshi-30th-anniversary/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/pikachu-snorlax-pokemon-rugs-miyoshi-30th-anniversary-designboom-3-copy.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/pikachu-snorlax-pokemon-rugs-miyoshi-30th-anniversary-designboom-3-copy.jpg",
+  "img": "assets/2026-12-23-15.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/pikachu-snorlax-pokemon-rugs-miyoshi-30th-anniversary-designboom-3-copy.jpg"
  },
  {
   "tag": "Industrial",
@@ -182,6 +210,8 @@
   "ko": "아디다스 퓨처쿨은 격자 하나로 인쇄한 라이프스타일 스니커다. 구멍이 곧 표면이다. 공기가 그 사이로 지나고, 삼선은 그 망 안에서도 읽힌다. 갑피와 밑창은 따로 된 층이 아니고, 인쇄가 한 형태로 잇는다. 텅과 고무 범퍼는 살짝 한쪽으로 치우치고, 앞쪽의 단단한 가장자리가 격자를 끊는다. 아디다스는 이 통풍을 360도 환기라고 부른다. 한정 수량은 앱 추첨으로 나갔다. 더 넓은 출시는 2027년 4월 1일, 180유로다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/22/adidas-futurecools-3d-printed-sneaker-puts-airflow-on-display/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/adidas-futurecools-3d-printed-sneaker-puts-airflow-on-display/futurecool-0.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/adidas-futurecools-3d-printed-sneaker-puts-airflow-on-display/futurecool-0.jpg",
+  "img": "assets/2026-12-23-16.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/adidas-futurecools-3d-printed-sneaker-puts-airflow-on-display/futurecool-0.jpg"
  }
 ]
