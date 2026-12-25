@@ -9,7 +9,9 @@
   "ko": "12월 23일, 핸들도 페달도 없는 금색 2인승이 오스틴의 매트 홈 집 맞은편에 섰다. 출발은 그가 휴대전화로 눌렀고, 차는 텍사스 기가팩토리에서 스스로 왔다. 실내에는 수동 조작이 하나 남아 있다. 센터 화면의 가상 조이스틱으로, 시속 1~2마일의 짧은 이동용이다. 홈은 그것으로 차를 길에서 진입로로 옮겼다. 도로 주행용이 아니다. 모터원이 12월 24일 이 인도를 적었다.",
   "src": "Motor1",
   "url": "https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/",
-  "img_url": "https://cdn.motor1.com/images/mgl/2N9xO4/s1/tesla-cybercab-first-autonomous-delivery.jpg"
+  "img_url": "https://cdn.motor1.com/images/mgl/2N9xO4/s1/tesla-cybercab-first-autonomous-delivery.jpg",
+  "img": "assets/2026-12-25-1.jpg",
+  "img_src": "https://cdn.motor1.com/images/mgl/2N9xO4/s1/tesla-cybercab-first-autonomous-delivery.jpg"
  },
  {
   "tag": "Interaction",
@@ -21,7 +23,9 @@
   "ko": "기아 디스플레이 테마는 ccNC와 12.3인치 클러스터가 있는 차의 계기와 인포테인먼트를 바꾼다. 테마는 시동과 종료, 게이지와 배경, 홈 카드, 내비게이션, 프로필 화면을 덮는다. 이다영은 클러스터가 게이지와 배경은 바꿔도 경고등은 건드리지 않는다고 했다. 인포테인먼트는 주제를 더 실을 수 있다. 주토피아는 포스터의 횡단보도를 가져온다. 기아는 같은 테마를 기아 원 앱과 실내 조명으로 잇는 방안을 보고 있다. 현대차그룹이 12월 24일 올렸다.",
   "src": "Hyundai Motor Group",
   "url": "https://www.hyundaimotorgroup.com/en/story/kia-display-theme-personalization-sdv",
-  "img_url": "https://www.hyundaimotorgroup.com/image/upload/asset_library/MDA00000000000086110/44b6b437c68643f5a161184c4b9b4066.jpg"
+  "img_url": "https://www.hyundaimotorgroup.com/image/upload/asset_library/MDA00000000000086110/44b6b437c68643f5a161184c4b9b4066.jpg",
+  "img": "assets/2026-12-25-2.jpg",
+  "img_src": "https://www.hyundaimotorgroup.com/image/upload/asset_library/MDA00000000000086110/44b6b437c68643f5a161184c4b9b4066.jpg"
  },
  {
   "tag": "Motion",
@@ -34,7 +38,9 @@
   "src": "Motionographer",
   "url": "https://motionographer.com/quickie/alireza-moradpour-nourison-holiday-mess/",
   "video": "https://motionographer.com/quickie/alireza-moradpour-nourison-holiday-mess/",
-  "img_url": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/alireza-moradpour-nourison-holiday-mess-house.jpg?fit=1200%2C675&quality=89&ssl=1"
+  "img_url": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/alireza-moradpour-nourison-holiday-mess-house.jpg?fit=1200%2C675&quality=89&ssl=1",
+  "img": "assets/2026-12-25-3.jpg",
+  "img_src": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/alireza-moradpour-nourison-holiday-mess-house.jpg?fit=1200%2C675&quality=89&ssl=1"
  },
  {
   "tag": "Realtime",
@@ -46,7 +52,9 @@
   "ko": "산드라 소는 스테파니 채프의 콘셉트를 바탕으로 이터널 스트랜즈의 깃털 멘토 오리아를 ZBrush에서 만들었다. 같은 모델이 게임과 실시간 시네마틱에 쓰인다. 어려운 부분은 깃털이었다. 큰 깃을 먼저 잡고 작은 솜깃을 올린 뒤, 래티스와 커브 디포머로 부채 비율과 흐름을 바꿨다. 조각과 텍스처 뒤에 테크 아티스트 펠릭스 카우에트가 속도와 변화를 조절하는 WPO 움직임을 넣었다. 파블로 메르카도가 리깅했다. 80레벨이 12월 24일 분해를 올렸다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/eternal-strands-character-artist-shared-a-behind-the-scenes-look-at-oria",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51649/images/6b2d3da0b847d/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51649/images/6b2d3da0b847d/contain_1200x630.jpg",
+  "img": "assets/2026-12-25-4.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51649/images/6b2d3da0b847d/contain_1200x630.jpg"
  },
  {
   "tag": "Cockpit",
@@ -57,7 +65,9 @@
   "ko": "도요타 특허는 핸들 양옆에 세로 터치스크린을 하나씩 둔다. 전조등, 방향지시등, 와이퍼, 미러, 운전 보조가 그립 가까운 그 화면에 있다. 설정 때 운전자는 왼손, 오른손, 또는 양손을 등록한다. 차는 운전 조작을 그쪽으로 옮기고, 다른 화면은 다른 정보에 남긴다. 도요타는 한 손 운전을 목표로 하며, 물리 레버를 옮기는 비용이 크다고 했다. 서류는 양산차를 밝히지 않는다. 오토블로그가 12월 24일 다뤘다.",
   "src": "Autoblog",
   "url": "https://www.autoblog.com/news/toyota-may-replace-your-turn-signal-stalks-with-touchscreens",
-  "img_url": "https://www.autoblog.com/.image/NzowMDAwMDAwMDAxMjk3NDU3/toyota-yoke-steering-wheel-with-patented-touch-screens-render.png?profile=share16-9"
+  "img_url": "https://www.autoblog.com/.image/NzowMDAwMDAwMDAxMjk3NDU3/toyota-yoke-steering-wheel-with-patented-touch-screens-render.png?profile=share16-9",
+  "img": "assets/2026-12-25-5.png",
+  "img_src": "https://www.autoblog.com/.image/NzowMDAwMDAwMDAxMjk3NDU3/toyota-yoke-steering-wheel-with-patented-touch-screens-render.png?profile=share16-9"
  },
  {
   "tag": "Motion",
@@ -69,7 +79,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
   "video": "https://www.stashmedia.tv/best-of-stash-2026-short-films/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE6.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE6.jpg",
+  "img": "assets/2026-12-25-6.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE6.jpg"
  },
  {
   "tag": "Visual",
@@ -81,7 +93,9 @@
   "ko": "샤토지리옹의 레 트루아 샤 예배당에서 나무 오토마타 일곱 대가 큰 비단을 움직인다. 피나포와 플뤼비나주가 2026 맹트낭 페스티벌을 위해 파니옹 로코모션을 만들었다. 작품은 6분 30초다. 비단은 공기에 들리고, 느려지고, 엉켜서 같은 프로그램이 같은 길을 두 번 그리지 않는다. 기계는 체크무늬를 입고, 신호 철탑과 샤프 전신을 떠올리게 한다. 출발점은 머이브리지의 애니멀 로코모션이다. 디자인붐이 12월 23일 올렸다.",
   "src": "designboom",
   "url": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-1200.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-1200.jpg",
+  "img": "assets/2026-12-25-7.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage-designboom-1200.jpg"
  },
  {
   "tag": "AI",
@@ -92,7 +106,9 @@
   "ko": "스피드업은 평범한 문장을 받아 시제품 묶음을 내놓는다. 3D 케이스, 회로도, PCB 배치, 설계 메모다. 전시용 시계 픽셀 로우는 32×8 RGB 매트릭스, 카운트다운, USB-C, 위쪽 버튼을 요청했다. 나온 것은 틴트 렌즈 뒤의 픽셀 256개, 버튼 다섯, 기판 둘이다. 차광 격자가 LED마다 제 칸에 가둔다. 케이스는 STEP으로 나가고, 회로는 키캐드에서 열린다. 문장 하나를 더하면 버튼 다섯이 다이얼로 바뀐다. 얀코 디자인이 12월 23일 다뤘다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/23/vibe-hardware-is-here-and-it-can-design-an-entire-product-for-you-down-to-the-circuit-board/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/vibe-hardware-is-here-and-it-can-design-an-entire-product-for-you-down-to-the-circuit-board/SpeedUp.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/vibe-hardware-is-here-and-it-can-design-an-entire-product-for-you-down-to-the-circuit-board/SpeedUp.jpg",
+  "img": "assets/2026-12-25-8.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/vibe-hardware-is-here-and-it-can-design-an-entire-product-for-you-down-to-the-circuit-board/SpeedUp.jpg"
  },
  {
   "tag": "Realtime",
@@ -103,7 +119,9 @@
   "ko": "알렉스 사모로도프가 후디니에서 배고픈 눈을 만들었다. 속눈썹이 있어야 할 자리에 이가 난 안구다. 목표는 섬유 구속, 그것이 수축하는 방식, 살이 주름지는 방식이었다. 단단한 이와 안구를 사면체 살 시뮬레이션과 합쳤고, FEM과 벨룸과 MPM을 썼다. 거의 모든 움직임은 힘과 구속에서 나온다. 안구 회전과 초점은 시뮬레이션 뒤에 더했다. 홍채를 얇은 요소로 두고 침과 철사도 시험했다. 80레벨이 12월 24일 이 습작을 올렸다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/this-creepy-eyeball-is-feeling-christmas-spirit",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51647/images/6b2d1b5c3ef4c/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51647/images/6b2d1b5c3ef4c/contain_1200x630.jpg",
+  "img": "assets/2026-12-25-9.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51647/images/6b2d1b5c3ef4c/contain_1200x630.jpg"
  },
  {
   "tag": "Visual",
@@ -114,7 +132,9 @@
   "ko": "시릴 랑슬랭이 부풀린 육각 모듈을 쌓아 퍼스 클레어몬트 쿼터에 8미터 피라미드 헥스플레이크를 세웠다. 실루엣은 크리스마스 트리로 읽히고, 꼭대기는 눈송이다. 겹친 선이 모듈을 감싸고, 낮에는 주름이 보인다. 해가 지면 빛이 분홍, 빨강, 보라, 파랑, 초록으로 움직인다. 열린 틈으로 걸어 들어가면 부풀린 벽이 아치와 천장이 되고, 소리가 빛과 맞는다. 샤인 투게더 전시는 11월 19일부터 12월 24일까지였다. 디자인붐이 12월 24일 올렸다.",
   "src": "designboom",
   "url": "https://www.designboom.com/art/cyril-lancelin-christmas-tree-immersive-inflatable-hexflake-perth/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/cyril-lancelin-town-and-concrete-hexflake-inflatable-installation-australia-designboom-1200.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/cyril-lancelin-town-and-concrete-hexflake-inflatable-installation-australia-designboom-1200.jpg",
+  "img": "assets/2026-12-25-10.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/cyril-lancelin-town-and-concrete-hexflake-inflatable-installation-australia-designboom-1200.jpg"
  },
  {
   "tag": "Interaction",
@@ -125,7 +145,9 @@
   "ko": "울란지 TC002 픽스바는 16×52 LED 격자의 책상 시계다. 남는 폭 덕분에 시각 옆에 날씨 아이콘이나 다른 업데이트를 둘 수 있고, 블록 픽셀로 그린다. 주황 노브를 돌리면 앱이 바뀌고, 누르면 들어가거나 나오며, 길게 누르면 기능이 열린다. 가운데 바로가기는 BUSY를 띄운다. 픽셀그리드에서 직접 그림을 그릴 수 있다. 시계는 자석 독에 앉거나 배터리로 버티며, 최대 밝기에서 최대 두 시간이다. 얀코 디자인이 12월 24일 다뤘다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/24/this-pixel-clock-keeps-useful-updates-in-view-without-opening-your-phone/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-pixel-clock-keeps-useful-updates-in-view-without-opening-your-phone/ulanzi-tc002-pixbar-smart-pixel-clock-07.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-pixel-clock-keeps-useful-updates-in-view-without-opening-your-phone/ulanzi-tc002-pixbar-smart-pixel-clock-07.jpg",
+  "img": "assets/2026-12-25-11.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/this-pixel-clock-keeps-useful-updates-in-view-without-opening-your-phone/ulanzi-tc002-pixbar-smart-pixel-clock-07.jpg"
  },
  {
   "tag": "Micromobility",
@@ -136,7 +158,9 @@
   "ko": "일렉트렉이 열네 살과 함께 주스드 스크램블러 미니를 탔다. 차는 줄인 스크램블러 코어처럼 보이고, 16인치 타이어와 최대 약 800와트 모터가 있다. 중요한 조작은 스피드 락이다. 출고 때는 초보 모드로 시속 10마일이고, 보호자가 아이가 크면서 상한을 시속 20마일까지 올릴 수 있다. 화면은 탑튜브의 평범한 흑백 장치라, 보려면 무릎 사이를 내려다봐야 한다. 휴가 가격은 약 950달러다. 시승기는 12월 24일에 나왔다.",
   "src": "Electrek",
   "url": "https://electrek.co/2026/12/24/juiced-scrambler-mini-review-this-is-the-e-bike-id-actually-recommend-for-your-teenager/",
-  "img_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/juiced-scrambler-mini-header.jpg?quality=82&strip=all&resize=1200,628"
+  "img_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/juiced-scrambler-mini-header.jpg?quality=82&strip=all&resize=1200,628",
+  "img": "assets/2026-12-25-12.jpg",
+  "img_src": "https://electrek.co/wp-content/uploads/sites/3/2026/12/juiced-scrambler-mini-header.jpg?quality=82&strip=all&resize=1200,628"
  },
  {
   "tag": "AI",
@@ -147,7 +171,9 @@
   "ko": "바이올렛 폰은 모토로라 모토 G 플레이이고, 6.5인치 화면, 메모리 4GB, 저장 공간 64GB이며, 안드로이드 대신 바이올렛OS를 돌린다. 앱을 설명하면 애플 실리콘 맥의 AI 조수가 첫 판을 쓰고, 휴대전화는 그 앱이 머무는 자리다. 미국 가격은 99달러다. 바이올렛OS는 공개되어 있고 seL4 위에 있어, 보통의 안드로이드와 아이폰 앱은 따라오지 않는다. 이 전화는 지금 일반 통화, 문자, 911을 할 수 없다. 얀코 디자인이 12월 24일 다뤘다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/24/this-phone-lets-you-create-your-own-apps-with-ai-instead-of-waiting-for-updates/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-phone-lets-you-create-your-own-apps-with-ai-instead-of-waiting-for-updates/violet-phone-vibe-coded-os-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-phone-lets-you-create-your-own-apps-with-ai-instead-of-waiting-for-updates/violet-phone-vibe-coded-os-01.jpg",
+  "img": "assets/2026-12-25-13.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/this-phone-lets-you-create-your-own-apps-with-ai-instead-of-waiting-for-updates/violet-phone-vibe-coded-os-01.jpg"
  },
  {
   "tag": "Visual",
@@ -158,7 +184,9 @@
   "ko": "1999년에 태어나 서울에 사는 이지민은 빵과 과일과 다른 음식을 섬유 조각으로 꿰맨다. 더 브레드 시리즈는 손님이 오기 전 빵을 굽던 기억에서 시작한다. 집 안의 냄새, 그다음의 맞이. 작품은 반투명한 천으로 부푼 표면과 빵의 따뜻한 색을 남긴다. 자른 토마토, 달걀 프라이, 크루아상이 같은 언어에 있다. 음식은 보통 식사 뒤에 사라진다. 천은 형태와 그 둘레의 연상을 붙든다. 디자인붐이 12월 24일 이 작업을 올렸다.",
   "src": "designboom",
   "url": "https://www.designboom.com/art/lee-jimin-memories-food-family-hospitality-delicate-sculptures/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/lee-jimin-memories-food-family-hospitality-delicate-sculptures-designboom-1200.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/lee-jimin-memories-food-family-hospitality-delicate-sculptures-designboom-1200.jpg",
+  "img": "assets/2026-12-25-14.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/lee-jimin-memories-food-family-hospitality-delicate-sculptures-designboom-1200.jpg"
  },
  {
   "tag": "Visual",
@@ -169,7 +197,9 @@
   "ko": "스티븐 헬러는 크리스마스 전 주를 빗자루 라벨로 닫았다. 종이 수집을 아는 친구가 여러 해 전에 그것들을 건넸다. 라벨은 색이 크고, 종종 인쇄가 어긋나며, 빗자루를 꼭 그릴 의무도 없다. 헬러는 전에 그가 위치타 학파라 부른 전근대 라벨 디자인에 대해 썼다. 집세를 내던 민간 인쇄이고, 작가 이름은 거의 남지 않았다. 크리스마스 글은 짧다. 그림이 일을 한다. PRINT가 이번 호 이틀 전에 올렸다.",
   "src": "PRINT Magazine",
   "url": "https://www.printmag.com/daily-heller/the-daily-heller-a-clean-sweep/",
-  "img_url": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/broom003x.jpg?fit=492%2C618&quality=89&ssl=1"
+  "img_url": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/broom003x.jpg?fit=492%2C618&quality=89&ssl=1",
+  "img": "assets/2026-12-25-15.jpg",
+  "img_src": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/broom003x.jpg?fit=492%2C618&quality=89&ssl=1"
  },
  {
   "tag": "Industrial",
@@ -180,6 +210,8 @@
   "ko": "마란츠 모델 10 앰프는 스트리밍 프리앰프, CD 플레이어와 함께 플래그십 10 시리즈에 있다. 섀시는 구리를 입혔고, 안이 보이는 모아레 메시가 덮는다. 앞면은 브러시드 알루미늄이며, 둥근 현창 디스플레이와 큰 로터리 노브 둘이 있다. 베굼 톰루크는 노브의 무게, 돌릴 때의 저항, 브러시 면이 설명 없이 제작을 말한다고 했다. 제품마다 사운드 마스터 요시노리 오가타가 일본의 리스닝 룸에서 귀로 맞춘다. 디진이 12월 23일 인터뷰를 올렸다.",
   "src": "Dezeen",
   "url": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions/",
-  "img_url": "https://static-2026.dezeen.com/uploads/2026/12/Marantz-flagship-10-Series-range-sq_dezeen_2364_col_0.jpg"
+  "img_url": "https://static-2026.dezeen.com/uploads/2026/12/Marantz-flagship-10-Series-range-sq_dezeen_2364_col_0.jpg",
+  "img": "assets/2026-12-25-16.jpg",
+  "img_src": "https://static-2026.dezeen.com/uploads/2026/12/Marantz-flagship-10-Series-range-sq_dezeen_2364_col_0.jpg"
  }
 ]
