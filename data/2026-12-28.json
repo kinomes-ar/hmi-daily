@@ -9,7 +9,9 @@
   "ko": "M5스택의 카드퍼터 x 아두이노 우노 Q는 46키 키보드, 방향 패드, 320×170의 1.9인치 컬러 화면을 가진 주머니 컴퓨터다. 위쪽 모서리에 800만 화소 카메라가 있다. 리눅스 인터페이스 CPOS는 앱을 그 작은 유리에 모으고, 커뮤니티 소프트웨어 자리를 남긴다. 퀄컴 칩이 리눅스를 돌리고, 마이크로컨트롤러가 센서 타이밍을 맡는다. 이전 카드퍼터는 56키와 1.14인치 화면이었다. 얀코 디자인이 12월 25일 다뤘다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/25/m5stacks-latest-cardputer-packs-linux-a-camera-and-46-tiny-keys/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/draft-cardputer/cardputer_uno_q_1.jpeg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/draft-cardputer/cardputer_uno_q_1.jpeg",
+  "img": "assets/2026-12-28-1.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/draft-cardputer/cardputer_uno_q_1.jpeg"
  },
  {
   "tag": "Motion",
@@ -21,7 +23,9 @@
   "ko": "스태시가 12월 27일 2026 광고 모음을 올렸다. 블링크잉크의 니코스 리브지는 애플 마이티 맥 미니를 40초 클레이 필름으로 만들어 다섯 곱하기 다섯 인치에 성격을 넣었다. 옵티컬 아츠는 다이슨 대걸레 수천 개의 CG 연쇄를 만들었고, 각각이 제 무게로 떨어진다. 코인베이스는 로우폴리 게임 캐릭터를 모델링하지 않고 배우에게 입혔다. 노민트는 BBC 동계올림픽 타이틀을 매끈하기보다 만질 수 있게 했다. 페이지에서 재생된다.",
   "src": "STASH",
   "url": "https://www.stashmedia.tv/best-of-stash-2026-advertising/",
-  "video": "https://www.stashmedia.tv/best-of-stash-2026-advertising/"
+  "video": "https://www.stashmedia.tv/best-of-stash-2026-advertising/",
+  "img": "assets/2026-12-28-2.jpg",
+  "img_src": "http://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE7.jpg"
  },
  {
   "tag": "Visual",
@@ -33,7 +37,9 @@
   "ko": "콘스탄틴 차이킨의 산타 2027 리스트몬은 시간을 얼굴에 둔다. 왼쪽 눈은 시, 오른쪽 눈은 분이고, 각각 속도가 다른 원판 위에 있어 시선이 계속 바뀐다. 웃는 입은 달의 위상을 보여 준다. 사파이어 안경알 아래, 각 눈 원판에 눈송이 일곱이 시선을 따라 움직인다. 40밀리미터 스틸 케이스, 27점 한정이다. 얀코 디자인이 12월 25일 이 시계를 올렸다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/25/santas-eyes-tell-time-in-a-watch-with-a-hidden-snowfall/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/santas-eyes-tell-time-in-a-watch-with-a-hidden-snowfall/santa-2027-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/santas-eyes-tell-time-in-a-watch-with-a-hidden-snowfall/santa-2027-01.jpg",
+  "img": "assets/2026-12-28-3.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/santas-eyes-tell-time-in-a-watch-with-a-hidden-snowfall/santa-2027-01.jpg"
  },
  {
   "tag": "AI",
@@ -44,7 +50,9 @@
   "ko": "레보포인트의 미라코 2는 자체 프로세서와 6인치 2K AMOLED를 가진 핸드헬드 스캐너라, 메시가 노트북이 아니라 기기 위에 나타난다. 여섯 모드가 블루 레이저와 적외선 구조광을 섞고, 다중 레이저는 0.02밀리미터를 내세운다. 스캔 뒤 PC의 레보 에이전트는 평범한 문장을 받아 메시를 편집 가능한 CAD 모델이나 검사 보고서로 바꾼다. 얀코 디자인이 12월 26일 다뤘다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/26/this-handheld-3d-scanner-could-replace-several-specialized-scanners/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-handheld-3d-scanner-could-replace-several-specialized-scanners/revopoint-miraco-2-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-handheld-3d-scanner-could-replace-several-specialized-scanners/revopoint-miraco-2-01.jpg",
+  "img": "assets/2026-12-28-4.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/this-handheld-3d-scanner-could-replace-several-specialized-scanners/revopoint-miraco-2-01.jpg"
  },
  {
   "tag": "Realtime",
@@ -56,7 +64,9 @@
   "ko": "제시 미에티넨의 데칼 컨트롤은 병, 파이프, 팔에 붙이면 늘어나던 스티커를 위한 블렌더 애드온이다. Add Decal을 누르고 이미지를 고른 뒤 끌면, 데칼이 마우스를 따라 표면에 앉는다. UV도, 투영 메시도 없다. 스티커마다 노드 그룹이 있고, N패널에 썸네일과 표시 토글이 있다. 블렌더 4.5 이상이 필요하다. 80레벨이 12월 24일 올렸다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/handy-blender-tool-for-better-surface-decals",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51646/images/6b2d1271870dd/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51646/images/6b2d1271870dd/contain_1200x630.jpg",
+  "img": "assets/2026-12-28-5.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51646/images/6b2d1271870dd/contain_1200x630.jpg"
  },
  {
   "tag": "Interaction",
@@ -67,7 +77,9 @@
   "ko": "하기비스의 미니 PC USB-C 허브는 1990년대의 작은 데스크톱처럼 보인다. 모니터는 실제 3.5인치 IPS이고 해상도는 480×320이며, 컴퓨터는 이를 두 번째 화면으로 받아 시계나 음악 플레이어가 메인 디스플레이를 떠날 수 있다. 받침대에 USB 포트와 카드 리더가 있다. 얀코 디자인이 12월 26일 생산성 기기 모음에 올렸고, 옆에는 키보드 아래 두는 트랙볼이 있다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/26/5-best-productivity-gadgets-to-kickstart-2027/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/5-best-productivity-gadgets-to-kickstart-2027/Best-Productivity-Gadgets_2027_tech_1.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/5-best-productivity-gadgets-to-kickstart-2027/Best-Productivity-Gadgets_2027_tech_1.jpg",
+  "img": "assets/2026-12-28-6.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/5-best-productivity-gadgets-to-kickstart-2027/Best-Productivity-Gadgets_2027_tech_1.jpg"
  },
  {
   "tag": "Motion",
@@ -78,7 +90,9 @@
   "ko": "스태시가 12월 25일 2026 제품 필름 모음을 올렸다. 투모로우 뷰로는 애스턴 마틴 발렌 론칭 필름을 엔진에 맞춰 잘랐다. 소리가 먼저, 그림이 다음이다. 솔브 스튜디오는 리모와 케이스를 재료 연구처럼 밝혔다. 모닝 자이언츠는 슈트의 나사를 중심으로 애니콘 루덴스 X를 움직였다. 벅은 모양을 바꾸는 폰을 위해 낫싱 플레이그라운드 필름을 만들었다. 샤오미 러브 스토리는 눈 없는 먼지 두 덩이를 따라간다. 페이지에서 재생된다.",
   "src": "STASH",
   "url": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
-  "video": "https://www.stashmedia.tv/best-of-stash-2026-product-films/"
+  "video": "https://www.stashmedia.tv/best-of-stash-2026-product-films/",
+  "img": "assets/2026-12-28-7.jpg",
+  "img_src": "http://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE8.jpg"
  },
  {
   "tag": "Visual",
@@ -90,7 +104,9 @@
   "ko": "에인트호번의 글로우 2026을 위해 스튜디오 쿤 스테헤르와 아틀리에 헨드릭슨이 가라앉은 광장 위에 더 버블바스를 걸었다. 지름 약 1미터의 공기 방울 이백 개가 20 곱하기 20미터 캐노피를 이룬다. 방울마다 무선 DMX 전구가 있고, 조명과 함께 사운드가 흐른다. 광장의 타원형 함몰과 물결 벽돌 벽이 이미 대야처럼 읽혀, 방울이 욕조를 완성한다. 디자인붐이 12월 25일 올렸다.",
   "src": "designboom",
   "url": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/glow-eindhoven-studio-koen-steger-atelier-hendriksen-bubbelbath-light-installation-designboom-1200-1.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/glow-eindhoven-studio-koen-steger-atelier-hendriksen-bubbelbath-light-installation-designboom-1200-1.jpg",
+  "img": "assets/2026-12-28-8.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/glow-eindhoven-studio-koen-steger-atelier-hendriksen-bubbelbath-light-installation-designboom-1200-1.jpg"
  },
  {
   "tag": "AI",
@@ -101,7 +117,9 @@
   "ko": "영빈 권의 모자이크는 아직 콘셉트인 책상 트레이이다. 카메라와 모델이 물건을 내려놓는 손과 물건을 알아보고, 트레이가 그 형태에 맞춰 칸을 다시 짠다. 휴대전화가 휴대전화 크기 칸에 맞을 필요가 없고, 케이블 고리가 다른 물건을 위한 칸에서 넘칠 필요도 없다. 얀코 디자인이 12월 27일 책상 정리 모음에서 이를 첫 번째로 올렸다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/27/5-best-desk-organizers-for-a-clutter-free-2027/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/draft-best-desk-organizers-for-a-clutter-free-2027/5_best_desk_organizers_yanko_design_hero.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/draft-best-desk-organizers-for-a-clutter-free-2027/5_best_desk_organizers_yanko_design_hero.jpg",
+  "img": "assets/2026-12-28-9.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/draft-best-desk-organizers-for-a-clutter-free-2027/5_best_desk_organizers_yanko_design_hero.jpg"
  },
  {
   "tag": "Micromobility",
@@ -112,7 +130,9 @@
   "ko": "스즈키 하야부사 튠드 바이 주리는 검정과 흰색에 보라와 노랑, 거미 그래픽, 스트리트 파이터의 한주리 사인을 입는다. 라이드어파트가 12월 22일, 이 차가 2027년형의 EPA와 CARB 인증을 받아 미국 출시를 가리킨다고 전했다. 1,340시시 직렬 4기통은 여전히 약 190마력이다. 이름에 튠드가 있어도 하드웨어는 기본 하야부사다. 가격과 확정된 미국 일정은 아직 없다.",
   "src": "RideApart",
   "url": "https://www.rideapart.com/news/819496/suzuki-street-fighter-hayabusa-coming-to-usa-2027/",
-  "img_url": "https://cdn.motor1.com/images/mgl/nA82A1/s1/suzuki-hayabusa-tuned-by-juri-street-fighter-special-looks-us-bound-for-2027.jpg"
+  "img_url": "https://cdn.motor1.com/images/mgl/nA82A1/s1/suzuki-hayabusa-tuned-by-juri-street-fighter-special-looks-us-bound-for-2027.jpg",
+  "img": "assets/2026-12-28-10.jpg",
+  "img_src": "https://cdn.motor1.com/images/mgl/nA82A1/s1/suzuki-hayabusa-tuned-by-juri-street-fighter-special-looks-us-bound-for-2027.jpg"
  },
  {
   "tag": "Interaction",
@@ -123,7 +143,9 @@
   "ko": "독케이스의 스마트 7-in-1 USB-C 허브는 보통 아무 말도 하지 않는 부품에 1.9인치 터치스크린을 둔다. 유리는 전력 공급과 내부 슬롯 드라이브의 상태를 보여 주고, 슬롯은 M.2 NVMe 2230과 2242, 최대 2테라바이트를 받는다. 가장자리에 SD와 마이크로SD 리더, HDMI, USB-A, USB-C가 있다. 얀코 디자인이 12월 25일 여행 기기 모음에 넣었다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/25/5-best-gadgets-for-working-from-anywhere-in-2027/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/5-best-gadgets-for-working-from-anywhere-in-2027/5_gadgets_work_2027_yanko_design_hero.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/5-best-gadgets-for-working-from-anywhere-in-2027/5_gadgets_work_2027_yanko_design_hero.jpg",
+  "img": "assets/2026-12-28-11.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/5-best-gadgets-for-working-from-anywhere-in-2027/5_gadgets_work_2027_yanko_design_hero.jpg"
  },
  {
   "tag": "Visual",
@@ -134,7 +156,9 @@
   "ko": "위 아 리와인드의 블래스터 고릴라즈는 밴드의 2001년 데뷔 앨범 표지 속 지프의 위장을 카세트 붐박스에 두른다. 상자에는 그 앨범의 흰 카세트와, 주인이 붙일 스티커가 들어 있다. 저음, 고음, 밸런스에 노브가 하나씩 있고, 백라이트 VU 미터 둘이 재생과 녹음 레벨을 보여 준다. 테이프 데크 옆에 블루투스 5.4와 3.5밀리미터 잭이 있다. 얀코 디자인이 12월 27일 올렸다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/27/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-09.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-09.jpg",
+  "img": "assets/2026-12-28-12.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-09.jpg"
  },
  {
   "tag": "Realtime",
@@ -145,7 +169,9 @@
   "ko": "사쿠라 래빗의 유니티 HDRP 데모는 신발을 집어 돌리고, 맞는 발로 가져가게 한다. 캐릭터가 중심을 바꾸고 발을 넣으며, 플랫, 미드 힐, 하이힐이 각자의 밑창과 굽 높이로 신긴다. 부드러운 조직이 신발 아래에서 눌린다. 느슨한 스트랩은 버클까지 당길 때까지 중력에 늘어진다. 스타킹은 검정 또는 흰색이다. 80레벨이 12월 24일 이 데모를 올렸다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/pick-your-favorite-shoes-try-them-on-this-girl-in-real-time",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51642/images/6b2cf7a97ce44/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51642/images/6b2cf7a97ce44/contain_1200x630.jpg",
+  "img": "assets/2026-12-28-13.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51642/images/6b2cf7a97ce44/contain_1200x630.jpg"
  },
  {
   "tag": "Visual",
@@ -156,7 +182,9 @@
   "ko": "테레시타 페르난데스의 블루 스카이스는 케네디 공항 6터미널 그랜드 홀에 걸려 있다. 스테인리스 스틸과 분체 도장 알루미늄이 파랑과 흰색 덩어리를 이루고, 멀리서는 나무, 가까이서는 하늘의 조각으로 읽힌다. 작품은 큰 채광창 아래 있어 바깥 하루에 따라 색이 바뀐다. 퍼블릭 아트 펀드는 캐노피가 아래를 지나는 사람들의 움직임도 받는다고 했다. 얀코 디자인이 12월 25일 다뤘다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/25/jfk-airports-art-canopy-brings-the-sky-inside-without-a-window-seat/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/jfk-airports-art-canopy-brings-the-sky-inside-without-a-window-seat/blue-skies-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/jfk-airports-art-canopy-brings-the-sky-inside-without-a-window-seat/blue-skies-01.jpg",
+  "img": "assets/2026-12-28-14.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/jfk-airports-art-canopy-brings-the-sky-inside-without-a-window-seat/blue-skies-01.jpg"
  },
  {
   "tag": "Interaction",
@@ -167,7 +195,9 @@
   "ko": "필라멘트는 비접촉 은행 카드를 둘로 나눴다. 어른 쪽은 칩과 핀을 남기고 보통 카드처럼 보인다. 아이 쪽은 고리에 걸 수 있는 고무 키다. 키를 카드에 끼워 회로가 닫힐 때만 비접촉 결제가 된다. 글래스고 스튜디오는 휴대전화를 한 번 대는 대신, 아이가 조부모와 계산대에 서기를 바란다. 디진이 12월 27일 이 콘셉트를 올렸다.",
   "src": "Dezeen",
   "url": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
-  "img_url": "https://static-2026.dezeen.com/uploads/2026/12/weetap-bank-card-filament-multigenerational-families-hero.jpg"
+  "img_url": "https://static-2026.dezeen.com/uploads/2026/12/weetap-bank-card-filament-multigenerational-families-hero.jpg",
+  "img": "assets/2026-12-28-15.jpg",
+  "img_src": "https://static-2026.dezeen.com/uploads/2026/12/weetap-bank-card-filament-multigenerational-families-hero.jpg"
  },
  {
   "tag": "Industrial",
@@ -178,6 +208,8 @@
   "ko": "루카 스튜디오의 TD-1은 폭 3인치의 가공 알루미늄 바에서 레코드를 세로로 재생한다. 톤암이 디스크를 가로지르고, 자석 클램프가 바이닐을 작은 플래터에 붙든다. 침압은 카트리지에 맞춰 정해지고, 디스크가 조금 휘어도 돌아가는 동안 유지된다. 바는 벽에 걸거나 플로어 스탠드에 둘 수 있다. 앱은 없다. 디자인붐이 12월 26일 올렸다.",
   "src": "designboom",
   "url": "https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/td-1-turntable-ruka-studio-designboom-FB.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/td-1-turntable-ruka-studio-designboom-FB.jpg",
+  "img": "assets/2026-12-28-16.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/td-1-turntable-ruka-studio-designboom-FB.jpg"
  }
 ]
