@@ -1,0 +1,89 @@
+{
+ "week": "2026-W52",
+ "from": "2026-12-21",
+ "to": "2026-12-25",
+ "title": {
+  "en": "A joystick parks the Cybercab, a rim opens into a yoke, Hyrule shot as live action",
+  "zh": "摇杆把Cybercab挪进车道，方向盘打开成轭，海拉鲁被拍成真人",
+  "ko": "조이스틱이 사이버캡을 주차하고, 림이 요크로 열리며, 하이랄이 실사로 찍히다"
+ },
+ "intro": {
+  "en": "The week opened on LG's GX9, a 45-inch OLED that splits into a 16:9 pane and a 5:9 pane, and closed on Tesla's Cybercab: no wheel, no pedals, a phone starts the trip, and a screen joystick crawls the car into the driveway at 1 to 2 mph. In between, Wenxuan Zhao's FH.9 opened a circle into two C halves, Nintendo's live-action Zelda trailer put Hyrule on camera, and Kia let a Zootopia theme redraw the cluster while leaving the telltales alone. No story took a heart. None was marked not for me. The pictures people would send were the joystick on the glass, the rim that opens, and Link standing in Hyrule.",
+  "zh": "这一周从LG GX9开场：一块45英寸OLED分成16:9和5:9两块。收在特斯拉Cybercab：没有方向盘，没有踏板，手机发起行程，屏幕上的摇杆以时速1到2英里把车挪进车道。中间，赵文轩的FH.9把一个圆打开成两个C，任天堂的真人塞尔达预告把海拉鲁放到镜头前，起亚让Zootopia主题重画仪表，警示灯不动。没有故事得到红心。也没有故事被标成不想看。会被转发的画面，是玻璃上的摇杆、打开的方向盘，以及站在海拉鲁里的林克。",
+  "ko": "이번 주는 LG GX9로 열렸다. 45인치 OLED가 16:9 칸과 5:9 칸으로 갈라진다. 닫힌 곳은 테슬라 사이버캡이다. 핸들도 페달도 없고, 휴대전화가 출발을 누르며, 화면 조이스틱이 시속 1~2마일로 차를 진입로에 넣는다. 그사이 자오 원쉬안의 FH.9는 원을 두 개의 C로 열었고, 닌텐도의 실사 젤다 예고편은 하이랄을 카메라 앞에 두었으며, 기아는 주토피아 테마가 클러스터를 다시 그리되 경고등은 그대로 두게 했다. 하트를 받은 이야기는 없다. 마음에 안 든다고 표시된 것도 없다. 보내게 되는 그림은 유리 위의 조이스틱, 열리는 림, 하이랄에 선 링크다."
+ },
+ "cats": [
+  {
+   "tag": "Cockpit",
+   "en": "Seven cabins, none hearted. Bugatti's Tourbillon drops the speaker grilles and lets Ac2ated exciters shake the doors and the dash. Rivian's D2 keeps the wheel on an Uber robotaxi. Wenxuan Zhao's FH.9 is a full circle in traffic and two C halves in Track Mode. AGC and Distance hold speed and nav in a dark band on the windshield. Volvo says displays take half a percent of a driver's time. LG's Wide Hover HUD is twenty inches and under four litres. A Toyota patent puts two vertical screens beside the wheel. The opening rim and the windshield band are the two controls.",
+   "zh": "七个座舱，没有红心。布加迪Tourbillon去掉扬声器网罩，让Ac2ated激励器去振车门和仪表台。Rivian的D2在Uber robotaxi上留下方向盘，后侧窗显示姓名缩写。赵文轩的FH.9在路上是整圆，赛道模式变成两个C。AGC和Distance把速度、续航和导航放在挡风玻璃下沿的暗带里，激光雷达画在真实距离上。捷尼赛思G90用一块能弯进仪表台的18英寸OLED换掉12.3英寸LCD。LG Wide Hover HUD是二十英寸，体积不到四升。丰田一项专利在方向盘两侧放两块竖屏，把拨杆移到司机惯用的那只手。打开的方向盘和挡风玻璃上的暗带，是两个控制。",
+   "ko": "콕핏 일곱, 하트 없음. 부가티 투르비용은 스피커 그릴을 빼고 아크투에이티드 가진기가 도어와 대시를 울리게 한다. 리비안의 D2는 우버 로보택시에 핸들을 남기고, 뒤쪽 쿼터 유리에 이니셜을 띄운다. 자오 원쉬안의 FH.9는 도로에서 온전한 원이고, 트랙 모드에서 두 개의 C가 된다. AGC와 디스턴스는 속도, 주행거리, 내비를 윈드실드 아래 어두운 띠에 두고, 라이다는 그 위에 실제 깊이로 그린다. 제네시스 G90은 12.3인치 LCD를 대시 안으로 굽는 18인치 OLED로 바꾼다. LG 와이드 호버 HUD는 20인치이고 4리터 아래다. 도요타 특허는 핸들 옆에 세로 화면 둘을 두고, 레버를 운전자가 쓰는 손으로 옮긴다. 열리는 림과 윈드실드의 띠가 조작 둘이다.",
+   "items": ["2026-12-21-3", "2026-12-21-7", "2026-12-22-1", "2026-12-22-3", "2026-12-23-7", "2026-12-24-4", "2026-12-25-5"]
+  },
+  {
+   "tag": "Interaction",
+   "en": "Thirteen controls, none hearted. LG's GX9 SideStage parks a 16:9 window beside a 5:9 pane. The Genesis G90 swaps a 12.3-inch LCD for an 18-inch OLED that bends into the dash. Bell and Ross put Mars on the hours and Earth on the minutes. Toyota's patent waits for the downbeat before a lane change. FiiO's KG13 puts three EQ sliders and two lit knobs on a sloped desk. Tesla's Cybercab keeps one manual control: a screen joystick for 1 to 2 mph. Kia's Display Themes redraw the cluster and leave the telltales. The joystick and the Zootopia cluster are the two a cabin designer would try.",
+   "zh": "十三条控制，没有红心。LG GX9的SideStage把16:9窗口停在5:9窗旁边。Bell & Ross把Astro Moon的指针换成火星走小时、地球走分钟。丰田的专利要等到正拍才允许变道。modue的推子自己走回去。smartPad翻过来，页面还在。飞傲KG13在斜面上放三根均衡推子和两只带灯的旋钮。极星4用语音接下32件座舱差事。Syitren N200用42个光点显示音量。特斯拉Cybercab只留一个手动控制：时速1到2英里的屏幕摇杆。起亚Display Themes重画开机、仪表和主页卡片，警示灯不动。Ulanzi Pixbar是16乘52的LED格子，外加一只旋钮。摇杆，以及Zootopia仪表，是座舱设计师会去试的两个。",
+   "ko": "조작 열셋, 하트 없음. LG GX9의 사이드스테이지는 16:9 창을 5:9 칸 옆에 둔다. 벨앤로스는 아스트로 문의 바늘을 시는 화성, 분은 지구로 바꿨다. 도요타 특허는 박자가 떨어질 때까지 차선 변경을 기다린다. 모듀의 페이더는 스스로 돌아간다. 스마트패드는 태블릿을 뒤집어도 페이지가 남는다. 피오 KG13은 기울어진 면에 EQ 슬라이더 셋과 빛나는 노브 둘을 둔다. 폴스타 4는 음성으로 실내 일 32가지를 받는다. 시이트렌 N200은 점 마흔둘로 음량을 보여 준다. 테슬라 사이버캡에 남은 수동 조작은 시속 1~2마일의 화면 조이스틱 하나다. 기아 디스플레이 테마는 시동, 게이지, 홈 카드를 다시 그리고 경고등은 둔다. 울란지 픽스바는 16 곱하기 52 LED 격자와 노브다. 조이스틱과 주토피아 클러스터가 콕핏 디자이너가 시험할 둘이다.",
+   "items": ["2026-12-21-1", "2026-12-22-7", "2026-12-21-11", "2026-12-23-2", "2026-12-24-1", "2026-12-25-1", "2026-12-25-2", "2026-12-25-11"]
+  },
+  {
+   "tag": "AI",
+   "en": "Ten tool stories, none hearted. Adobe opened Photoshop, Express and Firefly inside a ChatGPT thread. Bosch and Microsoft let Ally.Cockpit hear park behind the red SUV and move the car. Craft's confirm is a small pool table. Camera Raw 19.1 builds a mask from a pretended light. Figma put the live app on the canvas. Premiere can time a sound effect from a clip already on the timeline. Cadillac's Lyriq takes cabin jobs through Gemini. SpeedUp designs the enclosure before the board. The pool-table confirm and the live canvas are the two you can try in your head.",
+   "zh": "十条工具，没有红心。Adobe把Photoshop、Express和Firefly开进ChatGPT的营销对话。博世和微软让Ally.Cockpit听一句“停在那辆红色SUV后面”，然后挪车。Craft的确认是一张小台球桌：按住，母球落袋。Camera Raw 19.1按假装的光线方向做遮罩。Figma把正在运行的应用放到画布上。Voice Performer让一句台词中途改情绪。Premiere的Generate Sound Effects可以用时间线上已有的片段来定时。凯迪拉克Lyriq通过Gemini接座舱差事。SpeedUp先设计外壳，再画电路板。Violet Phone让你描述一个应用，再把它带走。台球桌上的确认和活的画布，是脑子里就能试的两个。",
+   "ko": "도구 열, 하트 없음. 어도비는 포토샵, 익스프레스, 파이어플라이를 ChatGPT 마케팅 대화 안에 열었다. 보쉬와 마이크로소프트는 앨리 콕핏이 “빨간 SUV 뒤에 세워”라는 말을 듣고 차를 움직이게 한다. 크래프트의 확인은 작은 당구대다. 누르고 있으면 큐볼이 포켓에 떨어진다. 카메라 로 19.1은 가정한 빛 방향으로 마스크를 만든다. 피그마는 살아 있는 앱을 캔버스에 올렸다. 보이스 퍼포머는 한 줄의 기분을 중간에 바꾼다. 프리미어의 생성 효과음은 타임라인에 있는 클립의 타이밍을 가져올 수 있다. 캐딜락 리릭은 제미나이로 실내 일을 받는다. 스피드업은 기판보다 케이스를 먼저 설계한다. 바이올렛 폰은 앱을 설명하고 결과를 들고 다니게 한다. 당구대 확인과 살아 있는 캔버스가 머릿속으로 시험할 둘이다.",
+   "items": ["2026-12-21-5", "2026-12-21-13", "2026-12-22-4", "2026-12-22-8", "2026-12-23-5", "2026-12-24-5", "2026-12-24-10", "2026-12-25-8"]
+  },
+  {
+   "tag": "Micromobility",
+   "en": "Five rider pieces, none hearted. Yozma's IN 11 Pro holds a wheelie in mode 4: the LCD stores no angle, the rider sets it. VinFast's Kinet leads with a V of daytime running light, a TFT, a phone link, and reverse as a mode. TQ's app 2.0 lets the rider pick the ride screen, then the assist. The Valtinsu EM-5 Ultra Storm is an off-road dirt bike with reverse still in the saddle and three speed caps. Juiced's Scrambler Mini treats speed as a parent setting: Speed Lock starts at 10 mph. The wheelie hold and the parent lock are the two controls.",
+   "zh": "五件骑行，没有红心。Yozma IN 11 Pro在模式4里保持翘头：液晶不存角度，由骑手来定。VinFast Kinet先给人看日行灯的V、一块TFT、手机连接，以及作为模式的倒车。TQ应用2.0让骑手先选骑行画面，再选助力。Valtinsu EM-5 Ultra Storm是一台越野电摩，人还在座上就能倒车，并有三档速度上限。Juiced Scrambler Mini把速度当成家长设置：Speed Lock从时速10英里开始。保持翘头和家长锁，是两个控制。",
+   "ko": "라이더 다섯, 하트 없음. 요즈마 IN 11 프로는 모드 4에서 윌리를 유지한다. LCD는 각도를 저장하지 않고, 라이더가 정한다. 빈패스트 키넷은 주간주행등의 V, TFT, 폰 연결, 모드로서의 후진을 앞에 둔다. TQ 앱 2.0은 라이더가 주행 화면을 고른 뒤 어시스트를 고르게 한다. 발틴수 EM-5 울트라 스톰은 안장에 앉은 채로 후진하는 오프로드 더트 바이크이고, 속도 상한이 셋이다. 주스드 스크램블러 미니는 속도를 부모 설정으로 둔다. 스피드 락은 시속 10마일에서 시작한다. 윌리 유지와 부모 잠금이 조작 둘이다.",
+   "items": ["2026-12-21-14", "2026-12-22-14", "2026-12-23-11", "2026-12-24-13", "2026-12-25-12"]
+  },
+  {
+   "tag": "Visual",
+   "en": "Eighteen graphic stories, none hearted. Sharp Type's Mr. Shrimp keeps each letter's own surprise from a 1922 specimen. AREA 17 rebuilt Spellbook around a double diamond and an S. Jimmi Jakobsen rebuilt Winamp in 1,856 bricks. Motionographer put a red playhead on the homepage and let the site scrub back to 2006. Processing Foundation's rebrand treats the loom as the grid. Pinaffo and Pluvinage's Fanion draws the air in silk. Cyril Lancelin's Hexflake stacks an eight-metre inflatable tree. The shrimp letters and the silk are the two a designer would forward.",
+   "zh": "十八条图形，没有红心。Sharp Type的Mr. Shrimp让每个字母保留1922年样本里自己的意外。AREA 17用双菱形、沙漏和字母S重做Spellbook。Andrew Healey做出Astigmo，让il1I和0Oo在纵向模糊之后仍能分开。Marie Chemorin把静物挂在明胶里。Jimmi Jakobsen用1856块积木重做Winamp。Studio Bryce Lim的花瓶远看像石头，手指落下才知道是软的。Motionographer在首页放了一根红色播放头，网站可以拖回2006年。Reglet是三款窄体，同样安静。Miyoshi Rug让Snorlax成为地板。Processing基金会的新标志把织机当成网格。Ben Rousseau的Tempus Terra用三圈光报时。Pinaffo和Pluvinage的Fanion用丝绸画出空气。虾字母和丝绸，是设计师会转发的两个。",
+   "ko": "그래픽 열여덟, 하트 없음. 샤프 타입의 미스터 슈림프는 1922년 견본의 글자마다 제 놀라움을 남긴다. 에어리어 17은 이중 마름모, 모래시계, S로 스펠북을 다시 지었다. 앤드루 힐리는 세로 번짐 뒤에도 il1I와 0Oo가 갈라지게 아스티그모를 키웠다. 마리 슈모랭은 정물을 젤라틴에 건다. 지미 야콥슨은 벽돌 1,856개로 위냄프를 다시 만들었다. 스튜디오 브라이스 림의 화병은 손가락이 닿기 전까지 돌로 읽힌다. 모션그래퍼는 홈에 빨간 플레이헤드를 두고 사이트를 2006년까지 되돌리게 했다. 레글렛은 같은 고요를 가진 좁은 세 컷이다. 미요시 러그는 잠만보를 바닥으로 만들었다. 프로세싱 재단의 새 얼굴은 베틀을 격자로 다룬다. 벤 루소의 템푸스 테라는 빛 고리 셋으로 시간을 알린다. 피나포와 플뤼비나주의 파니옹은 비단으로 공기를 그린다. 새우 글자와 비단은 디자이너가 보낼 둘이다.",
+   "items": ["2026-12-21-4", "2026-12-21-9", "2026-12-21-12", "2026-12-22-5", "2026-12-22-11", "2026-12-24-12", "2026-12-25-7", "2026-12-25-10"]
+  },
+  {
+   "tag": "Motion",
+   "en": "Eleven films, none hearted. THE STRAYS puts eight masked strangers in a room and lets the audience set the rules. Joshua Davis posted five HUD walls, a hundred looping cells on one grid. STASH 3D Style opens on Aether Scent, a film the tests were allowed to choose. Rocky is a puppet first, CG after. Holiday Mess follows Santa across a dirty rug. The short-film reel opens on a boy whose home is a flying whale. The HUD walls and the whale are the two with a process you can steal.",
+   "zh": "十一条片子，没有红心。Julien Vallée和Eve Duhamel的THE STRAYS把八个戴面具的陌生人放进一个房间，规则由观众来定。Steelworks让Oakley的青蛙走过冰和沙漠。Joshua Davis放出五面HUD墙，一张网格上一百个循环格子。STASH的3D Style合集从Aether Scent开始，片子由试验来选定。Characters收了Telstra的瓷砖和一只鸭子。Etihad的沙虫是四节车厢、一颗泡沫头。Rocky先是木偶，CG在后。STASH品牌片从MADE先搭建、再播放开始。Alex Andre在镜头里拍Unrendered Matter：两个泡变成一个。Holiday Mess跟着圣诞老人走过脏地毯。短片合集从一个家是飞鲸的男孩开始。HUD墙和那头鲸，是能偷走做法的两部。",
+   "ko": "필름 열하나, 하트 없음. 쥘리앵 발레와 에브 뒤아멜의 더 스트레이즈는 가면 쓴 낯선 이 여덟을 방에 두고 규칙을 관객이 정하게 한다. 스틸웍스는 오클리의 개구리를 얼음과 사막으로 보냈다. 조슈아 데이비스는 HUD 벽 다섯을 올렸고, 격자 하나에 루프 칸이 백이다. 스태시의 3D 스타일 모음은 에테르 센트로 시작하며, 필름은 테스트가 고르게 했다. 캐릭터 모음은 텔스트라 타일과 오리 한 마리를 모았다. 에티하드의 샌드웜은 객차 넷과 폼 머리 하나다. 로키는 퍼펫이 먼저, CG가 다음이다. 스태시 브랜드 필름은 메이드가 쌓고 나서 재생하는 장면으로 연다. 알렉스 앙드레는 언렌더드 매터를 카메라로 찍었다. 거품 둘이 하나가 된다. 홀리데이 메스는 더러운 러그를 가로지르는 산타를 따라간다. 단편 모음은 하늘을 나는 고래가 집인 소년으로 시작한다. HUD 벽과 그 고래는 과정을 가져갈 수 있는 둘이다.",
+   "items": ["2026-12-21-2", "2026-12-21-8", "2026-12-22-2", "2026-12-22-9", "2026-12-23-3", "2026-12-23-8", "2026-12-24-3", "2026-12-25-3"]
+  },
+  {
+   "tag": "Realtime",
+   "en": "Ten real-time pieces, none hearted. Cartesian Caramel rebuilt The Spot in Blender from billboard particles. DreamSfx's Build Brush PRO paints a floor plan; erase a cell and the walls return. Nintendo's live-action Zelda trailer put Hyrule on camera. A Godot tool paints a path and daisies follow. Paulina Perez drives Mystique's outline from a painted map. Sandra Soh blocked Oria's feathers, then fanned them. The live-action Hyrule and the outline map are the two frames worth stealing.",
+   "zh": "十条实时，没有红心。Cartesian Caramel在Blender里用广告牌粒子重建The Spot。The Third Floor的Optimus Awakening用造型器把二维姿势骗进三维。DreamSfx的Build Brush PRO在Blender里画平面图，擦掉一格，墙会回来。Pavel Drabkin在iPad上给网格上色，再把角色以无光照放进虚幻。任天堂的真人塞尔达预告把海拉鲁放到镜头前。一个Godot工具画出一条路，雏菊跟着长。Paulina Perez用一张画出来的地图驱动Mystique的轮廓。Nibir Khan的云海村子把湿石头和水当成两个着色器。Sandra Soh先铺Oria的羽毛，再把它们展开。Alex Samorodov在眼球该长睫毛的地方放了牙。真人海拉鲁和那张轮廓地图，是值得偷的两帧。",
+   "ko": "리얼타임 열, 하트 없음. 카르테시안 캐러멜은 빌보드 파티클로 블렌더에서 더 스팟을 다시 만들었다. 더 서드 플로어의 옵티머스 각성은 셰이퍼로 2D 포즈를 3D로 속인다. 드림SFX의 빌드 브러시 프로는 블렌더에서 평면도를 그리고, 칸을 지우면 벽이 돌아온다. 파벨 드랍킨은 아이패드에서 메시를 칠한 뒤 언리얼에서 캐릭터를 언릿으로 둔다. 닌텐도의 실사 젤다 예고편은 하이랄을 카메라 앞에 두었다. 고도 도구는 길을 칠하면 데이지가 따라온다. 파울리나 페레즈는 칠한 지도로 미스틱의 윤곽을 움직인다. 니비르 칸의 윈하이 마을은 젖은 돌과 물을 셰이더 둘로 다룬다. 산드라 소는 오리아의 깃털을 먼저 잡고 펼쳤다. 알렉스 사모로도프는 안구의 속눈썹 자리에 이를 두었다. 실사 하이랄과 그 윤곽 지도가 가져갈 두 프레임이다.",
+   "items": ["2026-12-21-6", "2026-12-21-10", "2026-12-22-6", "2026-12-23-1", "2026-12-23-6", "2026-12-24-2", "2026-12-24-7", "2026-12-25-4"]
+  },
+  {
+   "tag": "Design",
+   "en": "One design story, none hearted. Tato Architects split a simple gable in Akashi into two equal volumes and slid them apart on a diagonal, so a dense lot gets a north garden for arrival and a south garden screened from the street. The hinge is a fully glazed stair, 6,300 mm long, set at 45 degrees. The stair is the piece a designer would photograph: two houses, one diagonal of glass.",
+   "zh": "一条设计，没有红心。Tato Architects把明石一座简单的双坡屋顶拆成两个相等的体量，沿对角线错开，让一块密的地得到北边迎客的园子和南边避开街道的园子。铰链是一座全玻璃楼梯，长6300毫米，斜45度。楼梯是设计师会拍下来的那一件：两栋房子，一条玻璃的对角线。",
+   "ko": "디자인 하나, 하트 없음. 타토 아키텍츠는 아카시의 단순한 박공을 같은 크기 둘로 나누고 대각선으로 밀어, 빽빽한 땅에 도착을 위한 북쪽 정원과 거리에서 가려진 남쪽 정원을 준다. 경첩은 길이 6,300밀리미터, 45도로 선 전면 유리 계단이다. 계단은 디자이너가 찍을 하나다. 집 둘, 유리의 대각선 하나.",
+   "items": ["2026-12-22-16"]
+  },
+  {
+   "tag": "Industrial",
+   "en": "Five objects, none hearted. Sweet'n Savoury Studio printed 999 as one piece of nylon: no hinges, magnets close the glasses into a loop. Georgi Djongarski's d=I cabinet lets two corner-hinged doors trade the open side. adidas Futurecool is a lattice: the holes are the shoe, and the Three Stripes stay readable inside the net. Ressence Type 10 DN floats the dial in oil and keeps the movement in air. Marantz Model 10 puts a weighted knob on a copper-plated chassis under a moiré mesh. The magnet loop and the oil dial are the two with a job you can feel.",
+   "zh": "五件物品，没有红心。Sweet'n Savoury Studio把999打印成一整块尼龙：没有铰链，磁铁把眼镜收成一个环。Georgi Djongarski的d=I柜子让两扇角铰链门交换打开的一侧。adidas Futurecool是一张网格：洞就是鞋，三条纹仍能在网里读出来。Ressence Type 10 DN把表盘浮在油里，机芯留在空气中。Marantz Model 10在镀铜机身上放一只有分量的旋钮，外面是云纹网。磁铁环和油里的表盘，是能摸到差事的两个。",
+   "ko": "사물 다섯, 하트 없음. 스위트 앤 세이보리 스튜디오는 999를 나일론 한 덩어리로 출력했다. 경첩은 없고, 자석이 안경을 고리로 닫는다. 게오르기 존가르스키의 d=I 캐비닛은 모서리 경첩 문 둘이 열리는 쪽을 바꾸게 한다. 아디다스 퓨처쿨은 격자다. 구멍이 신발이고, 삼선은 그물 안에서 읽힌다. 레센스 타입 10 DN은 다이얼을 기름에 띄우고 무브먼트는 공기에 둔다. 마란츠 모델 10은 구리 도금 섀시 위에 무게 있는 노브를 두고, 무아레 메시로 덮는다. 자석 고리와 기름 속 다이얼이 손으로 느껴지는 둘이다.",
+   "items": ["2026-12-21-16", "2026-12-22-15", "2026-12-23-16", "2026-12-24-15", "2026-12-25-16"]
+  }
+ ],
+ "top": [],
+ "feedback": {
+  "skipped": [],
+  "actions": {
+   "en": "This week drew no hearts and no skips, so the five editions did not say which kind of story to repeat or to drop. There is no most-hearted story and no most-skipped story. The rolling window is the same: \"0 reaction(s) in the window (< 5): not enough signal, base quotas apply.\" Next week stays on the base mix: HMI 4, Micromobility 1, AI 2, Visual 6, Realtime 2, Product 1. No source is favoured, and none is deprioritised.",
+   "zh": "这一周没有红心，也没有“不想看”，五期没有说明该多做或少做哪一类。没有最受欢迎的故事，也没有最被跳过的故事。滚动窗口一样：“0 reaction(s) in the window (< 5): not enough signal, base quotas apply.”下周维持基础配比：HMI 4、微出行 1、AI 2、视觉 6、实时 2、产品 1。没有来源被优先，也没有来源被降权。",
+   "ko": "이번 주는 하트도 스킵도 없어서, 다섯 판이 어떤 이야기를 더 하거나 덜 할지 말하지 않는다. 가장 많이 하트된 이야기도, 가장 많이 건너뛴 이야기도 없다. 굴리는 창도 같다. “0 reaction(s) in the window (< 5): not enough signal, base quotas apply.” 다음 주는 기본 배분이다. HMI 4, 마이크로모빌리티 1, AI 2, 비주얼 6, 리얼타임 2, 제품 1. 우선하는 출처도, 뒤로 미는 출처도 없다."
+  }
+ }
+}
