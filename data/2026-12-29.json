@@ -9,7 +9,9 @@
   "ko": "사이에노의 무료 팬 플레이어는 원작 슈퍼패미컴 파이널 판타지 VI 아래에 새 렌더러를 둔다. 레이크에스네스가 이동, 대화, 전투를 맡는다. 렌더러는 장면을 3D 디오라마로 짠다. 캐릭터는 픽셀로 남고, 가로등이 거리를 밝히고, 물이 비치고, 마도아머 헤드라이트가 나르셰로 들어가는 눈을 받는다. F1을 누르면 재시작 없이 슈퍼패미컴 화면으로 돌아간다. 마을, 던전, 월드맵, 전투를 다룬다. 첫 공개는 12월 26일, 80레벨이 12월 28일 다뤘다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/this-fan-project-finally-lets-you-play-the-original-final-fantasy-vi-in-hd-2d",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51663/images/6b32b9f836844/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51663/images/6b32b9f836844/contain_1200x630.jpg",
+  "img": "assets/2026-12-29-1.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51663/images/6b32b9f836844/contain_1200x630.jpg"
  },
  {
   "tag": "Interaction",
@@ -21,7 +23,9 @@
   "ko": "아마존의 에코 쇼 16은 태블릿처럼 쓰도록 만들어졌고, 알렉사는 여러 입력 가운데 하나다. 새 메뉴 바로 가족 캘린더, 스마트홈, 파이어 TV, 쇼핑, 음악을 오간다. 스크린 스타일은 본업을 캘린더, 홈 대시보드, 사진 액자 중에서 고르게 한다. 대시보드 타일은 알렉사 앱 없이 유리 위에서 옮기고 크기를 바꾸고 지울 수 있다. 캘린더는 사람별로 색이 다르다. 알렉사 플러스는 글자 벽 대신 고정할 수 있는 카드로 답한다. 더 버지가 12월 28일 리뷰했다.",
   "src": "The Verge",
   "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-  "img_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0%2C8.5099026825435%2C100%2C78.534031413613&w=1200"
+  "img_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0%2C8.5099026825435%2C100%2C78.534031413613&w=1200",
+  "img": "assets/2026-12-29-2.jpg",
+  "img_src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0%2C8.5099026825435%2C100%2C78.534031413613&w=1200"
  },
  {
   "tag": "Motion",
@@ -34,7 +38,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/",
   "video": "https://www.stashmedia.tv/best-of-stash-2026-passion-projects/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE10.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE10.jpg",
+  "img": "assets/2026-12-29-3.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2025-SHORT-FILMS-_-STASH-MAGZINE10.jpg"
  },
  {
   "tag": "Interaction",
@@ -46,7 +52,9 @@
   "ko": "일레크로우의 싱크노드 M8은 메시타스틱 라디오, GPS, 1.54인치 전자잉크 화면을 손목에 올린다. 화면은 200×200 픽셀, 흑백이며 터치스크린이 아니다. 로터리 크라운이 페이지를 넘기고, 누르면 메뉴를 열고 고른다. 메시 메시지는 휴대전화를 페어링하지 않아도 도착할 수 있고, 버저가 알린다. 블루투스는 설정과 긴 입력을 위해 시계를 메시타스틱 앱에 연결한다. 일레크로우는 53.01달러로 올렸다. 얀코 디자인이 12월 28일 다뤘다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/28/the-thinknode-m8-is-an-e-ink-smartwatch-with-its-own-off-grid-mesh-radio/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/draft-elecrow/thinknode_m8_watch_1.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/draft-elecrow/thinknode_m8_watch_1.jpg",
+  "img": "assets/2026-12-29-4.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/draft-elecrow/thinknode_m8_watch_1.jpg"
  },
  {
   "tag": "AI",
@@ -57,7 +65,9 @@
   "ko": "메타는 6월에 사내에서 8년 키운 디자인 시스템 아스트릭스를 공개했다. 12월 28일 노트는 공개 후 반년을 돌아본다. 컴포넌트는 리액트 19와 스타일X 위에 있다. 테마는 CSS 커스텀 속성 덮어쓰기라, 소스를 포크하지 않고 모양을 바꿀 수 있다. CLI, 템플릿, 문서는 사람과 코딩 에이전트가 같은 부품을 찾게 쓰였다. 12월 15일까지 깃허브 스타는 3만 6천 개를 넘겼다. 아랍어와 쿠르드어 요청이 오른쪽에서 왼쪽 레이아웃을 시스템에 넣었다.",
   "src": "Engineering at Meta",
   "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
-  "img_url": "https://engineering.fb.com/wp-content/uploads/2026/12/Astryx-Building-a-Design-System-With-the-Community-hero.png"
+  "img_url": "https://engineering.fb.com/wp-content/uploads/2026/12/Astryx-Building-a-Design-System-With-the-Community-hero.png",
+  "img": "assets/2026-12-29-5.png",
+  "img_src": "https://engineering.fb.com/wp-content/uploads/2026/12/Astryx-Building-a-Design-System-With-the-Community-hero.png"
  },
  {
   "tag": "Motion",
@@ -69,7 +79,9 @@
   "src": "FrameRate",
   "url": "https://framerate.tv/watch/9pAXY2fQ",
   "video": "https://framerate.tv/watch/9pAXY2fQ",
-  "img_url": "https://nddkbgiieurtcomzihzq.supabase.co/storage/v1/object/public/thumbnails/20b755bc-49c9-4e92-a8da-461d7cd2eaab/f33b0475-abe0-46b6-b9c0-4b99bbe1d324.jpg?t=1797345246357"
+  "img_url": "https://nddkbgiieurtcomzihzq.supabase.co/storage/v1/object/public/thumbnails/20b755bc-49c9-4e92-a8da-461d7cd2eaab/f33b0475-abe0-46b6-b9c0-4b99bbe1d324.jpg?t=1797345246357",
+  "img": "assets/2026-12-29-6.jpg",
+  "img_src": "https://nddkbgiieurtcomzihzq.supabase.co/storage/v1/object/public/thumbnails/20b755bc-49c9-4e92-a8da-461d7cd2eaab/f33b0475-abe0-46b6-b9c0-4b99bbe1d324.jpg?t=1797345246357"
  },
  {
   "tag": "Visual",
@@ -81,7 +93,9 @@
   "ko": "엘레만트라의 H01 노바 로터스 누아르는 보통 바늘을 없앤다. 겹친 레이저 컷 알루미늄 원판 셋이 시, 분, 초로 다른 속도로 돌며 플라워 오브 라이프 무늬를 다시 쓴다. 빨간 삼각형 둘이 시와 분을 가리킨다. 가운데 엠블럼은 초 원판과 함께 돈다. 41밀리미터 스틸 케이스는 두께 12.9밀리미터이고, 베젤 없는 돔 사파이어가 덮는다. 안에는 ETA 2824-2가 있다. 50점 한정은 예약이었고, 인도는 2027년 5월이다. 얀코 디자인이 12월 28일 올렸다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/28/a-watch-without-hands-tells-time-with-a-shifting-flower-pattern/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/a-watch-without-hands-tells-time-with-a-shifting-flower-pattern/lotus-noir-0.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/a-watch-without-hands-tells-time-with-a-shifting-flower-pattern/lotus-noir-0.jpg",
+  "img": "assets/2026-12-29-7.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/a-watch-without-hands-tells-time-with-a-shifting-flower-pattern/lotus-noir-0.jpg"
  },
  {
   "tag": "Interaction",
@@ -92,7 +106,9 @@
   "ko": "비튜어와 CD 프로젝트 레드는 사이버펑크 2077 5주년용 루마 사이버 XR 안경을 만들었다. 프레임은 반투명이라 회로가 조금 보이고, 다리에 노랑이 있다. 소니 마이크로 OLED가 152인치에 해당한다는 가상 화면을 최대 120헤르츠로 그린다. 안경은 스팀 덱, ROG 앨리, 리전 고용 화면이지 게임이 든 콘솔이 아니다. 스위치 2는 별도 독이 필요하다. 1만 개 한정, 549달러, 지금은 매진이다. 얀코 디자인이 12월 28일 올렸다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/28/cyberpunk-xr-glasses-bring-a-big-screen-without-the-tv/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/cyberpunk-xr-glasses-bring-a-big-screen-without-the-tv/viture-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/cyberpunk-xr-glasses-bring-a-big-screen-without-the-tv/viture-01.jpg",
+  "img": "assets/2026-12-29-8.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/cyberpunk-xr-glasses-bring-a-big-screen-without-the-tv/viture-01.jpg"
  },
  {
   "tag": "AI",
@@ -102,7 +118,9 @@
   "zh": "Gmail的AI Inbox开始出现在个人和工作账户里。它不再堆一列主题，而是给出一份短待办，想读原文时再链回那封信。一条可以稍后提醒，也可以标成完成。有一个按钮会跳进线索并起草回复，发送仍由你自己按。Gemini回答收件箱问题已经大约一年；这个视图把其余邮件藏起来。The Verge的Allison Johnson在12月28日写了这篇。",
   "ko": "지메일의 AI 인박스가 개인 계정과 업무 계정에 나타나기 시작했다. 제목 더미 대신 짧은 할 일 목록을 보여 주고, 원문을 읽고 싶을 때 그 메일로 연결한다. 항목을 미루거나 완료로 표시할 수 있다. 버튼 하나가 스레드로 들어가 답장을 초안하지만, 보내는 것은 여전히 본인이다. 제미나이가 받은편지함 질문에 답한 지는 약 1년이다. 이 화면은 나머지 메일을 숨긴다. 더 버지의 앨리슨 존슨이 12월 28일 썼다.",
   "src": "The Verge",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+  "img": "assets/2026-12-29-9.jpg",
+  "img_src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
  },
  {
   "tag": "Micromobility",
@@ -113,7 +131,9 @@
   "ko": "이탈젯의 로드스터 400 파운더스 에디션은 46분 만에 예약 777건을 받았다. 로드스터 400 세리에는 일반 양산 후속이고, 이탈리아 가격은 7,995유로, 파운더스 바이크는 9,990유로다. 올린즈와 트윈 아크라포비치 배기는 마르조치와 이탈젯 자체 배기로 바뀌고, 브렘보 브레이크는 남는다. 400시시 단기통은 여전히 CVT로 41.5마력을 낸다. 특허 다이내믹 링키지는 조향과 서스펜션 움직임을 나눈다. 라이드어파트가 12월 28일 세리에를 올렸다.",
   "src": "RideApart",
   "url": "https://www.rideapart.com/news/819660/italjet-roadster400-serie-preorders-open/",
-  "img_url": "https://cdn.motor1.com/images/mgl/zx0nl8/s1/italjet-roadster-400-serie-debuts-as-a-more-affordable-production-scooter.jpg"
+  "img_url": "https://cdn.motor1.com/images/mgl/zx0nl8/s1/italjet-roadster-400-serie-debuts-as-a-more-affordable-production-scooter.jpg",
+  "img": "assets/2026-12-29-10.jpg",
+  "img_src": "https://cdn.motor1.com/images/mgl/zx0nl8/s1/italjet-roadster-400-serie-debuts-as-a-more-affordable-production-scooter.jpg"
  },
  {
   "tag": "Interaction",
@@ -124,7 +144,9 @@
   "ko": "12월 20일에 나온 티저는 전기 박스터의 충전 플랩에 718 GTS를 찍는다. 플랩은 리어 범퍼 한가운데 있고, 연료 도어처럼 젖혀지지 않고 미끄러져 열린다. 전기 718은 모두 후륜구동이다. E-Shift는 스티어링 휠 패들로 변속을 흉내 내고, 다시 만든 수평대향 6기통 소리를 붙인다. 후륜 조향이 박스터에 처음 들어온다. 출력, 배터리, 주행거리, 가격은 아직 없다. 차는 2027년 2월 23일에 공개된다. 모터1이 12월 28일 다뤘다.",
   "src": "Motor1",
   "url": "https://www.motor1.com/news/820169/porsche-718-boxster-gts-electric/",
-  "img_url": "https://cdn.motor1.com/images/mgl/JO60A6/s1/porsche-718-boxster-gts-final-teaser.jpg"
+  "img_url": "https://cdn.motor1.com/images/mgl/JO60A6/s1/porsche-718-boxster-gts-final-teaser.jpg",
+  "img": "assets/2026-12-29-11.jpg",
+  "img_src": "https://cdn.motor1.com/images/mgl/JO60A6/s1/porsche-718-boxster-gts-final-teaser.jpg"
  },
  {
   "tag": "Visual",
@@ -135,7 +157,9 @@
   "ko": "맷 프록터는 포틀랜드의 1902년 목조 창고에서 일렉트릭 기타를 만들고, 17년 동안 그 형태를 조각으로 다뤄 왔다. 자연사하거나 폭풍에 쓰러진 나무를 쓰고, 강철, 구리, 알루미늄, 청동, 말총, 가죽을 더한다. 깎아 낸 돌기, 불규칙한 구멍, 가지 친 구조가, 여전히 음을 지키고 연주되어야 하는 악기 위에 앉는다. 기타 하나에 약 석 달이 걸린다. 특정 디자인의 주문은 받지 않는다. 가격은 1만 달러부터다. 디자인붐이 12월 28일 인터뷰했다.",
   "src": "designboom",
   "url": "https://www.designboom.com/design/matt-proctor-electric-guitars-wood-sculptural-interview/",
-  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/matt-proctor-electric-guitars-wood-sculptural-interview-designboom-1200.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/matt-proctor-electric-guitars-wood-sculptural-interview-designboom-1200.jpg",
+  "img": "assets/2026-12-29-12.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/uploads/2026/12/matt-proctor-electric-guitars-wood-sculptural-interview-designboom-1200.jpg"
  },
  {
   "tag": "Realtime",
@@ -146,7 +170,9 @@
   "ko": "덴키웍스의 타누키: 폰의 여름은 너구리가 BMX를 타고, 교토와 삿포로, 벳푸에서 가져온 가상의 일본 섬을 돌며 소포를 배달한다. 팀은 지브리를 참고하지 않고 밖으로 나가 실물을 봤다. 사진집 라이크 어 신 프롬 언 애니메(아키네 코코)는 시골 사진을 애니 색에 가깝게 보정했고, 그것이 화면의 기준이 됐다. 유니티 지형 도구는 늦게 버렸고, 섬은 블록으로 다시 쌓았다. 80레벨이 12월 28일 감독 리엄 에드워즈를 인터뷰했다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/building-a-delivery-sim-with-a-bmx-riding-raccoon-set-on-a-japanese-island",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51485/images/6b2178a36fa04/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51485/images/6b2178a36fa04/contain_1200x630.jpg",
+  "img": "assets/2026-12-29-13.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51485/images/6b2178a36fa04/contain_1200x630.jpg"
  },
  {
   "tag": "Visual",
@@ -157,7 +183,9 @@
   "ko": "민준 최의 스노캡은 작은 집 모양의 명함 꽂이다. 벽은 쌓인 명함의 가장자리다. 명함을 하나 더하면 나무 굴뚝이 접힌 분체 도장 스틸 지붕 사이로 올라간다. 굴뚝 안의 금속 추가 문진 역할도 한다. 지붕은 그대로이고, 더미 높이만 바뀐다. 최는 서울 을지로 장인들과 함께 윈터 글로우 아이보리와 윈터 모스 그린으로 만들었다. 얀코 디자인이 12월 28일 올렸다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/28/business-cards-build-the-walls-of-this-quietly-clever-tiny-house/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/business-cards-build-the-walls-of-this-quietly-clever-tiny-house/snowcap-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/business-cards-build-the-walls-of-this-quietly-clever-tiny-house/snowcap-01.jpg",
+  "img": "assets/2026-12-29-14.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/business-cards-build-the-walls-of-this-quietly-clever-tiny-house/snowcap-01.jpg"
  },
  {
   "tag": "Visual",
@@ -179,6 +207,8 @@
   "ko": "다프나 치지키야후의 다프나 체어는 놀이터를 떠나지 않고 수유할 수 있게 한 공공 좌석이다. 굽은 등받이와 높은 옆면이 몸과 팔을 받친다. 앞은 열려 있어 부모가 그네를 바라볼 수 있다. 더 가리고 싶을 때는 천을 양쪽 자석 점에 걸 수 있다. 의자는 자외선 차단이 있는 회전 성형 폴리에틸렌이고, 공원, 병원, 쇼핑몰을 위한 것이다. 이스라엘 샤아르 하네게브 지역에 설치 기록이 있다. 얀코 디자인이 12월 28일 올렸다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/28/a-nursing-chair-makes-room-for-privacy-without-leaving-the-playground/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/a-nursing-chair-makes-room-for-privacy-without-leaving-the-playground/dafna-chair-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/a-nursing-chair-makes-room-for-privacy-without-leaving-the-playground/dafna-chair-01.jpg",
+  "img": "assets/2026-12-29-16.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/a-nursing-chair-makes-room-for-privacy-without-leaving-the-playground/dafna-chair-01.jpg"
  }
 ]
