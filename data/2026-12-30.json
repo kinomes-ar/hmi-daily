@@ -10,7 +10,9 @@
   "src": "80 Level",
   "url": "https://80.lv/articles/jon-favreau-s-oswald-series-revives-a-100-year-old-disney-character-in-hand-drawn-2d",
   "video": "https://www.youtube.com/watch?v=RUEoBAXjhls",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51665/images/6b32d7eb76403/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51665/images/6b32d7eb76403/contain_1200x630.jpg",
+  "img": "assets/2026-12-30-1.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51665/images/6b32d7eb76403/contain_1200x630.jpg"
  },
  {
   "tag": "Interaction",
@@ -22,7 +24,9 @@
   "ko": "뷰의 데스크노브는 위에 2.1인치 원형 터치스크린이 있는 책상 다이얼이다. 몸통을 돌려 값을 바꾸고, 유리는 인쇄된 라벨 대신 지금 하는 일을 보여 준다. 화면 아래 RGB LED 열두 개가 상태 링으로 켜질 수 있다. 몸체는 약 2.7인치다. 안에는 ESP32-S31과 와이파이 6, 블루투스 5.4, 지그비와 스레드, 750밀리암페어시 배터리가 있다. 완성 리모컨이 아니라 메이커용 키트다. 얀코 디자인이 12월 29일 올렸다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/29/this-smart-knob-can-take-on-more-than-one-job-at-your-desk/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-smart-knob-can-take-on-more-than-one-job-at-your-desk/viewe-desknob-smart-control-08.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-smart-knob-can-take-on-more-than-one-job-at-your-desk/viewe-desknob-smart-control-08.jpg",
+  "img": "assets/2026-12-30-2.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/this-smart-knob-can-take-on-more-than-one-job-at-your-desk/viewe-desknob-smart-control-08.jpg"
  },
  {
   "tag": "Motion",
@@ -35,7 +39,9 @@
   "src": "STASH",
   "url": "https://www.stashmedia.tv/best-of-stash-2026-title-design/",
   "video": "https://www.stashmedia.tv/best-of-stash-2026-title-design/",
-  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2026-Title-Design-STASH-MAGZINE.jpg"
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2026-Title-Design-STASH-MAGZINE.jpg",
+  "img": "assets/2026-12-30-3.jpg",
+  "img_src": "https://www.stashmedia.tv/wp-content/uploads/Best-of-Stash-2026-Title-Design-STASH-MAGZINE.jpg"
  },
  {
   "tag": "Interaction",
@@ -46,7 +52,9 @@
   "ko": "스틸시리즈의 에이온 프로는 컨트롤러 위쪽, 엑스박스 버튼 바로 위에 작은 OLED를 둔다. 뷰와 메뉴를 3초 누르면 방향 패드와 페이스 버튼이 게임 대신 그 화면을 움직인다. 키 재배치, 프로필 전환, 스틱 대각선 동작을 바꾼다. 더 버지의 12월 29일 리뷰는 8점을 줬다. 홀 효과 스틱과 기계식 버튼이 완성된 부분이다. 뒤쪽 패들은 실수로 누르기 쉽다. 가격은 259.99달러다.",
   "src": "The Verge",
   "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-  "img_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  "img_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "img": "assets/2026-12-30-4.jpg",
+  "img_src": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
  },
  {
   "tag": "AI",
@@ -58,7 +66,9 @@
   "ko": "헤얼룸은 베르네 로보틱스를 위해 사람처럼 보이려 하지 않는 작업 로봇 아르단을 디자인했다. 일하는 바닥이 평평해서 다리가 없고, 길을 잡는 카메라는 숨겨 옆 사람이 감시받는다고 느끼지 않게 했다. 껍질은 파스텔 핑크, 테라코타, 노랑이다. 작업자는 손에 든 그리퍼로 가르치고, 베르네의 V0.5 플랫폼이 동작을 따라 하며 로봇 무리의 이백만 회가 넘는 시연을 쓴다. 디진이 12월 28일 올렸다.",
   "src": "Dezeen",
   "url": "https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/",
-  "img_url": "https://static-2026.dezeen.com/uploads/2026/12/verne-robotics-heirloom-ai-powered-robot-design-sq.jpg"
+  "img_url": "https://static-2026.dezeen.com/uploads/2026/12/verne-robotics-heirloom-ai-powered-robot-design-sq.jpg",
+  "img": "assets/2026-12-30-5.jpg",
+  "img_src": "https://static-2026.dezeen.com/uploads/2026/12/verne-robotics-heirloom-ai-powered-robot-design-sq.jpg"
  },
  {
   "tag": "Visual",
@@ -70,7 +80,9 @@
   "ko": "저우 장의 푸가는 관객에게 지금 기분을 입력하게 한 뒤 그 문장을 흩뜨린다. 글자가 떨어지고, 쌓이고, 가지 친 그래프로 굳었다가 노이즈로 풀린다. 프로젝션 매핑, 현수선으로 늘어진 어드레서블 LED, 활자처럼 매달린 오린 글자가 그 일을 하고, 안내 화면은 없다. 새 문장은 방에 이미 있는 문장에 겹친다. 전시 푸가: 온 더 웨이트 오브 워즈는 8월 로스앤젤레스 2N1T3에서 액추얼 오브젝트와 함께 열렸다. 디자인붐이 12월 29일 이 설치를 올렸다.",
   "src": "designboom",
   "url": "https://www.designboom.com/readers/zeo-zhang-fugue-on-the-weight-of-words-art-installation/",
-  "img_url": "https://www.designboom.com/twitterimages/dbsub/471571/2026-12-16/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-3-6b223975cd4d5.jpg"
+  "img_url": "https://www.designboom.com/twitterimages/dbsub/471571/2026-12-16/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-3-6b223975cd4d5.jpg",
+  "img": "assets/2026-12-30-6.jpg",
+  "img_src": "https://www.designboom.com/twitterimages/dbsub/471571/2026-12-16/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-3-6b223975cd4d5.jpg"
  },
  {
   "tag": "Realtime",
@@ -81,7 +93,9 @@
   "ko": "모하나드 호삼은 2016년의 빅토리아 배트맨을 2026년 캐릭터 연구로 다시 만들었다. 빛은 가이 리치의 셜록 홈스 영화에서 가져왔다. 지브러시로 조각하고, 서브스턴스 3D 페인터의 3D 패스 툴로 카울을 따라 바느질을 넣고 가죽 주름에 맞춰 울게 했다. 금속은 황동 색과 긁힘이 있는 러프니스 맵에서 시작한다. 텍스처 세트는 열한 개, 대부분 4K, 망토는 8K다. 렌더는 마모셋 툴백이다. 80레벨이 12월 29일 올렸다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/reimagining-batman-as-a-victorian-steampunk-hero-in-3d-with-zbrush-substance-3d-painter",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51587/images/6b2bc50a8f27d/contain_1200x630.jpeg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51587/images/6b2bc50a8f27d/contain_1200x630.jpeg",
+  "img": "assets/2026-12-30-7.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51587/images/6b2bc50a8f27d/contain_1200x630.jpeg"
  },
  {
   "tag": "Interaction",
@@ -92,7 +106,9 @@
   "ko": "후이 벡터의 이잉크 타이퍼는 작은 노트북처럼 접힌다. 뚜껑을 열면 4.26인치 흑백 전자종이가 기계식 키 마흔 개 위에 있고, 화면 위에 작은 등이 있다. 숫자 열은 없다. 스위치는 납땜 없이 바꿀 수 있다. 초안은 마이크로SD에 저장된다. 자체 와이파이로 DOCX와 파운틴 파일을 넘기거나, 블루투스로 컴퓨터 키보드가 될 수 있다. ESP32-S3가 화면을 움직인다. 직접 조립하는 기기다. 얀코 디자인이 12월 29일 올렸다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/29/this-diy-e-ink-typewriter-looks-like-a-tiny-laptop-made-just-for-writing/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-diy-e-ink-typewriter-looks-like-a-tiny-laptop-made-just-for-writing/diy-eink-typer-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-diy-e-ink-typewriter-looks-like-a-tiny-laptop-made-just-for-writing/diy-eink-typer-01.jpg",
+  "img": "assets/2026-12-30-8.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/this-diy-e-ink-typewriter-looks-like-a-tiny-laptop-made-just-for-writing/diy-eink-typer-01.jpg"
  },
  {
   "tag": "AI",
@@ -114,7 +130,9 @@
   "ko": "노턴이 맨스 R 퍼스트 에디션 인도를 시작했다. 8인치 TFT는 원래 차에 있었고, 새로운 점은 계기판과 조명이 각자 시동 애니메이션을 갖는다는 것이다. 그 장면 둘레에 빌릿 스위치, 노란 브렘보 하이퓨어 캘리퍼, 엠보싱 가죽 시트가 있다. 퍼스트 에디션은 영국에서 5만 파운드, 기본 맨스 R은 2만 250파운드이며, 엔진은 같은 206마력 1,200시시 V4다. 라이드어파트가 12월 29일 인도 소식을 올렸다.",
   "src": "RideApart",
   "url": "https://www.rideapart.com/news/820113/norton-manx-r-first-edition-details-specs-price/",
-  "img_url": "https://cdn.motor1.com/images/mgl/ko82WM/s1/norton-manx-r-first-edition-deliveries-begin-ahead-of-us-motorcycle-launch.jpg"
+  "img_url": "https://cdn.motor1.com/images/mgl/ko82WM/s1/norton-manx-r-first-edition-deliveries-begin-ahead-of-us-motorcycle-launch.jpg",
+  "img": "assets/2026-12-30-10.jpg",
+  "img_src": "https://cdn.motor1.com/images/mgl/ko82WM/s1/norton-manx-r-first-edition-deliveries-begin-ahead-of-us-motorcycle-launch.jpg"
  },
  {
   "tag": "Visual",
@@ -136,7 +154,9 @@
   "ko": "프리트비 마노지 바스카란의 MP-2는 렌더로만 있는 뮤직 플레이어 콘셉트이고, 살 수 있는 제품이 아니다. 솟은 막대가 있는 큰 원형 다이얼이 타임라인을 움직이게 되어 있다. 들어간 키 두 개 옆에 세로 화면이 곡, 파형, 진행, 배터리를 보여 준다. 옆의 노란 키에는 콘서트가 적혀 있고, 무엇을 하는지는 없다. 아래쪽에 헤드폰 잭과 USB-C가 있고, 모서리에 카라비너를 건다. 얀코 디자인이 12월 29일 올렸다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/29/music-player-concept-brings-back-physical-controls-without-a-phone/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/music-player-concept-brings-back-physical-controls-without-a-phone/mp2-0.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/music-player-concept-brings-back-physical-controls-without-a-phone/mp2-0.jpg",
+  "img": "assets/2026-12-30-12.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/music-player-concept-brings-back-physical-controls-without-a-phone/mp2-0.jpg"
  },
  {
   "tag": "Visual",
@@ -147,7 +167,9 @@
   "ko": "캐스크는 박세연, 최완혁, 이화인, 권솔, 윤영실이 만든 가죽 가구 세트다. 넓은 가죽이 좌판과 등받이를 이루고, 버클과 금속 프레임이 붙잡는다. 디자인드 리빙 피니시라는 마감은 색과 무늬를 겉칠 아래 두고 그 두께를 달리한다. 손과 앉는 자세가 표면을 닳게 하면 숨긴 색이 디자이너가 정한 순서로 드러나고, 각자의 습관이 다시 고친다. 세트는 라운지 체어, 암체어, 스툴이다. 가격은 없다. 얀코 디자인이 12월 29일 올렸다.",
   "src": "Yanko Design",
   "url": "https://www.yankodesign.com/2026/12/29/leather-furniture-collection-reveals-hidden-patterns-as-it-wears/",
-  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/leather-furniture-collection-reveals-hidden-patterns-as-it-wears/cask-01.jpg"
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/leather-furniture-collection-reveals-hidden-patterns-as-it-wears/cask-01.jpg",
+  "img": "assets/2026-12-30-13.jpg",
+  "img_src": "https://www.yankodesign.com/images/design_news/2026/12/leather-furniture-collection-reveals-hidden-patterns-as-it-wears/cask-01.jpg"
  },
  {
   "tag": "Motion",
@@ -159,7 +181,9 @@
   "src": "FrameRate",
   "url": "https://framerate.tv/watch/XF8zR0xv",
   "video": "https://framerate.tv/watch/XF8zR0xv",
-  "img_url": "https://nddkbgiieurtcomzihzq.supabase.co/storage/v1/object/public/thumbnails/d2517b28-6910-451b-96d3-92226320c2d3/7790b351-7a43-49c2-9d48-2d2ff5d82bdf/thumbnail.jpg"
+  "img_url": "https://nddkbgiieurtcomzihzq.supabase.co/storage/v1/object/public/thumbnails/d2517b28-6910-451b-96d3-92226320c2d3/7790b351-7a43-49c2-9d48-2d2ff5d82bdf/thumbnail.jpg",
+  "img": "assets/2026-12-30-14.jpg",
+  "img_src": "https://nddkbgiieurtcomzihzq.supabase.co/storage/v1/object/public/thumbnails/d2517b28-6910-451b-96d3-92226320c2d3/7790b351-7a43-49c2-9d48-2d2ff5d82bdf/thumbnail.jpg"
  },
  {
   "tag": "Realtime",
@@ -170,7 +194,9 @@
   "ko": "데살리차오 스튜디오의 캔들테일은 나무 탁자 위 초록 사각 격자에 작은 인물을 둔다. 걸어가면 판이 넓어지며 강, 상인, 모닥불이 로딩 화면 없이 드러난다. 폐허는 크기가 다른 모듈로 짜였고, 한 탐험 테스트에서는 버려진 도시처럼 이어졌다. 한 번에 보이는 면이 작아서, 다시 찾고 싶은 상인에 깃발을 꽂을 수 있다. 사거리 안에서는 전투가 실시간이 되고, 주사위를 던질 때는 시간이 멈춘다. 80레벨이 12월 29일 올렸다.",
   "src": "80 Level",
   "url": "https://80.lv/articles/explore-endless-procedural-world-in-this-tabletop-roguelike",
-  "img_url": "https://cdn.80.lv/api/upload/meta/51470/images/6b213c6f86e09/contain_1200x630.jpg"
+  "img_url": "https://cdn.80.lv/api/upload/meta/51470/images/6b213c6f86e09/contain_1200x630.jpg",
+  "img": "assets/2026-12-30-15.jpg",
+  "img_src": "https://cdn.80.lv/api/upload/meta/51470/images/6b213c6f86e09/contain_1200x630.jpg"
  },
  {
   "tag": "Industrial",
@@ -181,6 +207,8 @@
   "ko": "오리 오리선 메르하브의 스튜디오 메이드 바이 인섹츠는 셸락의 원료인 케리아 라카 곤충의 랙을 다룬다. 셀마 함스트라와 함께 유리처럼 불어 거품과 늘인 방울을 만든다. 진저 애디티브와 이 년 반 동안 만든 전용 프린터가 스캔한 곤충 구조를 출력한다. 수십 개의 출력 조각으로 붙인 모르포제네시스 용기 가운데 하나는 올해 퐁피두 센터가 소장했다. 디진이 12월 29일 이 스튜디오를 올렸다.",
   "src": "Dezeen",
   "url": "https://www.dezeen.com/2026/12/29/made-by-insects-ori-orisun-merhav/",
-  "img_url": "https://static-2026.dezeen.com/uploads/2026/12/made-by-insects-ori-orisun-merhav-design_dezeen_2364_hero.jpg"
+  "img_url": "https://static-2026.dezeen.com/uploads/2026/12/made-by-insects-ori-orisun-merhav-design_dezeen_2364_hero.jpg",
+  "img": "assets/2026-12-30-16.jpg",
+  "img_src": "https://static-2026.dezeen.com/uploads/2026/12/made-by-insects-ori-orisun-merhav-design_dezeen_2364_hero.jpg"
  }
 ]
