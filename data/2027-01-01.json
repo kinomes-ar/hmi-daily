@@ -93,7 +93,9 @@
   "src": "LG",
   "url": "https://www.lg.com/global/newsroom/news/vehicle-solutions/lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-vehicle/",
   "img_url": "https://cdn.dtmg.xyz/uploads/2026/12/lg-onspire-ai-mobility-solutions.jpg",
-  "img_from": "https://www.digitaltrends.com/cars/lg-wants-ai-to-run-your-whole-dashboard-and-it-makes-regular-carplay-look-like-a-glorified-phone-mirror/"
+  "img_from": "https://www.digitaltrends.com/cars/lg-wants-ai-to-run-your-whole-dashboard-and-it-makes-regular-carplay-look-like-a-glorified-phone-mirror/",
+  "img": "assets/2027-01-01-7.jpg",
+  "img_src": "https://cdn.dtmg.xyz/uploads/2026/12/lg-onspire-ai-mobility-solutions.jpg"
  },
  {
   "tag": "Micromobility",
@@ -195,7 +197,9 @@
   "ko": "아드리안 판 호이동크는 노이에 클라쎄라는 이름이 마케팅이 아니라 디자인 팀에서 나왔다고 말했다. 2019년부터 스튜디오는 당시 언어에서 벗어나려 했고, 1960년대 이름을 다시 봤다. 목표는 한 세대를 건너뛰되 BMW로 읽히게 하는 것이었다. iX3가 첫 양산차이고, 다음 M3는 1월로 예상된다. 모터1이 12월 31일 올렸다.",
   "src": "Motor1",
   "url": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/",
-  "img_url": "https://cdn.motor1.com/images/mgl/E6PRQw/s1/bmw-neue-klasse-ev-concept.jpg"
+  "img_url": "https://cdn.motor1.com/images/mgl/E6PRQw/s1/bmw-neue-klasse-ev-concept.jpg",
+  "img": "assets/2027-01-01-15.jpg",
+  "img_src": "https://cdn.motor1.com/images/mgl/E6PRQw/s1/bmw-neue-klasse-ev-concept.jpg"
  },
  {
   "tag": "Visual",
