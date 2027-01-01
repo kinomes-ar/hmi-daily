@@ -1,0 +1,183 @@
+[
+ {
+  "tag": "Interaction",
+  "t": "AiPod: Touch ID before the agent pays",
+  "blurb": "Action talks, Touch ID signs; the clip folds into a stand for Iris on the desk",
+  "pick": true,
+  "en": "Antonio De Rosa's AiPod Clip looks like a sixth-generation iPod nano: almost square face, aluminium body, a clip that folds into a stand. It is a fan concept, not an Apple product. An Action button on one side talks to Iris, Siri spelled backward; Touch ID on the other signs a payment. The screen shows the real recipient if a page tries to swap it. A small on-device model stays on the clip; AgentDrop hands a brief to a nearby Mac, then returns with a log. Yanko Design posted it on 30 December.",
+  "zh": "Antonio De Rosa的AiPod Clip像第六代iPod nano：近方形的脸、铝机身，夹子能折成支架。粉丝概念，不是苹果产品。一侧Action键对Iris说话，另一侧Touch ID签付款。页面若换收款人，屏幕显示真名。端侧小模型留在夹子上；靠近Mac时AgentDrop递出任务，回来带着记录。Yanko Design 12月30日发稿。",
+  "ko": "안토니오 데 로사의 AiPod Clip은 6세대 아이팟 나노처럼 보인다. 팬 콘셉트이지 애플 제품이 아니다. 한쪽 Action 버튼은 Iris에게 말을 걸고, 다른 쪽 Touch ID는 결제를 서명한다. 수취인이 바뀌면 화면이 실제 이름을 보여 준다. AgentDrop은 가까운 맥에 일을 넘기고 기록과 함께 돌아온다. 얀코 디자인이 12월 30일 올렸다.",
+  "src": "Yanko Design",
+  "url": "https://www.yankodesign.com/2026/12/30/this-ipod-nano-inspired-ai-wearable-wants-to-keep-your-ai-agents-in-check/",
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/draft-aipod/adr_aipod_1.jpeg"
+ },
+ {
+  "tag": "Motion",
+  "t": "ORAGE: light cuts the CLK GTR",
+  "blurb": "Stance lights the mid-engine V12 as choreography; Cinema 4D, V-Ray, Houdini, no generative AI",
+  "pick": true,
+  "en": "Stance Studio's ORAGE sets a Mercedes-Benz CLK GTR against fashion figures and treats light as part of the cut. Director Alexander Protsyuk, Blvckstance, built the film in Cinema 4D and V-Ray, with Houdini for simulations, over about a year beside commercial work. Stillness holds, then the car bursts; lighting, camera and edit were planned together so a lamp move can land on a cut. The studio says every frame is traditional CGI, with no generative AI. STASH posted the film on 31 December. The page plays it.",
+  "zh": "Stance Studio的ORAGE把CLK GTR和时装人物放在一起，把光当成剪辑。导演Blvckstance用Cinema 4D和V-Ray做片，Houdini做模拟，商业项目旁边做了大约一年。先停住，再让车冲出去；灯的移动可以落在切点上。每一帧都是传统CGI，没有生成式AI。STASH在12月31日发片，页面可以播放。",
+  "ko": "스탠스 스튜디오의 ORAGE는 CLK GTR를 패션 인물과 맞세우고 빛을 편집의 일부로 쓴다. 블브크스탠스는 시네마 4D와 브이레이로 만들고 후디니로 시뮬레이션했으며 약 1년을 들였다. 멈춤 뒤 차가 튀어 나가고, 램프의 움직임이 컷에 떨어진다. 전통 CGI이고 생성형 AI는 없다. 스태시가 12월 31일 올렸고 페이지에서 재생된다.",
+  "src": "STASH",
+  "url": "https://www.stashmedia.tv/between-calm-and-chaos-stance-fashions-fever-dream-around-mercedes-benz-clk-gtr/",
+  "video": "https://www.stashmedia.tv/between-calm-and-chaos-stance-fashions-fever-dream-around-mercedes-benz-clk-gtr/",
+  "img_url": "https://www.stashmedia.tv/wp-content/uploads/ORAGE-short-film-by-Stance-Studio-featuring-the-Mercedes-Benz-CLK-GTR-_-STASH-MAGAZINE8-1.jpg"
+ },
+ {
+  "tag": "Realtime",
+  "t": "Frutiger Space: gloss above the clouds",
+  "blurb": "Studio Ginestra rebuilds Vista-era gloss; sky rivers, Dorfins, a demo on 12 January",
+  "pick": true,
+  "en": "Frutiger Space from Studio Ginestra rebuilds the mid-2000s look named after Adrian Frutiger: bright colour, gloss, skeuomorphism, the mood of Windows Vista, the Xbox 360 and the Wii. You make a character called a Webiie, decorate a page like a 2000s profile, build a home, and race Dorfins on sky rivers, up to 12 players. A free demo lands on 12 January 2027; Dorfin Bay and the sky races wait for Early Access. 80 Level wrote it up on 31 December. The picture is the interface of that decade, walked around.",
+  "zh": "Studio Ginestra的Frutiger Space重做2000年代中期的样子：亮色、高光、拟物，Vista、Xbox 360和Wii的气氛。你做Webiie，把页面装成当年的主页，盖房子，在天上的河里赛Dorfins，最多12人。免费试玩在2027年1月12日。80 Level在12月31日写了这篇。",
+  "ko": "스튜디오 지네스트라의 프루티거 스페이스는 2000년대 중반의 밝은 색, 광택, 스큐어모피즘을 다시 짓는다. 웨비를 만들고, 그 시절 프로필처럼 페이지를 꾸미고, 집을 짓고, 하늘 강에서 도핀 경주를 최대 12명이 한다. 무료 데모는 2027년 1월 12일이다. 80레벨이 12월 31일 다뤘다.",
+  "src": "80 Level",
+  "url": "https://80.lv/articles/check-out-this-nostalgic-game-inspired-by-the-2000s-frutiger-aero-aesthetic",
+  "img_url": "https://cdn.80.lv/api/upload/meta/51517/images/6b23cd223dbd9/contain_1200x630.jpg"
+ },
+ {
+  "tag": "Cockpit",
+  "t": "M135: climate lives only on the glass",
+  "blurb": "10.25-inch cluster and 10.7-inch centre under one curve; vent aim is a toggle beside the slat",
+  "en": "Carscoops lived with the BMW M135 for a week and posted the drive on 31 December. The cabin keeps a 10.25-inch cluster and a 10.7-inch centre display under one curved pane, with clear graphics and a HUD. Climate lives only on the screen. Vent direction is a small toggle beside or below the slat, not a tab on the vent itself. The cluster offers little layout choice. Massaging seats, a 12-speaker Harman Kardon set and a heated wheel are standard. Australian cars start at AU$95,109.",
+  "zh": "Carscoops把宝马M135开了一周，12月31日发了试驾。座舱仍是一块曲面玻璃下的10.25英寸仪表和10.7英寸中控，图形清楚，并有HUD。空调只能在屏幕上调。出风方向是叶片旁边或下面的小拨钮，不是出风口自己的拨片。仪表能改的布局很少。按摩座椅、12只Harman Kardon扬声器和加热方向盘是标配。澳大利亚起价95,109澳元。",
+  "ko": "카스쿱스가 BMW M135를 일주일 타고 12월 31일 시승기를 올렸다. 실내는 한 장의 곡면 유리 아래 10.25인치 계기판과 10.7인치 중앙 화면을 두고, 그래픽은 또렷하며 HUD가 있다. 공조는 화면에서만 만진다. 풍향은 날개 옆이나 아래의 작은 토글이지, 송풍구 자체의 탭이 아니다. 계기판 레이아웃 선택지는 적다. 마사지 시트, 하만카돈 12스피커, 열선 스티어링이 기본이다. 호주 시작가는 95,109호주달러다.",
+  "src": "Carscoops",
+  "url": "https://www.carscoops.com/2357665/2026-bmw-m135-review/",
+  "img_url": "https://www.carscoops.com/img/gallery/the-bmw-m135-may-have-gone-soft-but-its-still-fun/l-intro-1797951545.jpg"
+ },
+ {
+  "tag": "Interaction",
+  "t": "VidaSnap: a 3.5-inch pause on the back",
+  "blurb": "Flip the iPhone: 90-second breath, three-minute sit, Ekoko; own Wi-Fi, $129 preorder",
+  "pick": true,
+  "en": "VidaEKO's VidaSnap magnets to the back of a compatible iPhone and puts a 3.5-inch screen there, with a physical button under the glass. Turn the phone over: a 90-second breath, a three-minute meditation, affirmations, and a companion named Ekoko. It has its own Wi-Fi and battery, rated at three hours of playback or three days standby, and charges with a magnetic cable. Setup needs a companion app and iOS 18 or later; Android is out. Preorder is $129. Yanko Design posted it on 31 December.",
+  "zh": "VidaEKO的VidaSnap磁吸在兼容iPhone背面，放一块3.5英寸屏，玻璃下有实体键。把手机翻过来，小屏对着你：90秒呼吸、三分钟静坐、肯定语，还有一个叫Ekoko的同伴。配件自带Wi-Fi和电池，标称播放三小时或待机三天，用磁吸线充电。设置要配套应用，iOS 18或更新；不支持安卓。预售129美元。Yanko Design在12月31日发了这篇。",
+  "ko": "비다에코의 비다스냅은 호환 아이폰 뒤에 자석으로 붙고, 3.5인치 화면과 유리 아래 물리 버튼을 둔다. 폰을 뒤집으면 작은 화면이 얼굴을 향한다. 90초 호흡, 3분 명상, 확언, 에코코라는 동반자가 있다. 액세서리는 자체 와이파이와 배터리를 갖고, 재생 3시간 또는 대기 3일로 적혀 있으며, 자석 케이블로 충전한다. 설정에는 컴패니언 앱과 iOS 18 이상이 필요하고, 안드로이드는 없다. 사전 주문은 129달러다. 얀코 디자인이 12월 31일 올렸다.",
+  "src": "Yanko Design",
+  "url": "https://www.yankodesign.com/2026/12/31/this-iphone-accessory-adds-a-second-screen-just-for-taking-a-break/",
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/12/this-iphone-accessory-adds-a-second-screen-just-for-taking-a-break/vidaeko-vidasnap-05.jpg"
+ },
+ {
+  "tag": "Visual",
+  "t": "Spoons: copper tastes, gold barely does",
+  "blurb": "Laughlin's seven metals at Quilon; Jeon's lip bumps; Goûte asks you to lick a glass finger",
+  "pick": true,
+  "en": "At a 2012 dinner at Quilon in London, Zoe Laughlin gave fifteen guests seven teaspoons of the same shape, plated in different metals. Gold and chromium barely tasted; copper and zinc read bitter, and could push a cream's main flavour. designboom's 31 December essay follows that into Table Manners at Melbourne Design Week 2026, Jinhyun Jeon's spoons with bumps that brush the lips, and Michel and Fabian's Goûte, a glass rod you lick honey from like a fingertip. The spoon is treated as part of the meal.",
+  "zh": "2012年伦敦Quilon晚饭上，Zoe Laughlin给十五位客人七把外形相同、镀了不同金属的茶匙。金和铬几乎没味道；铜和锌发苦，还能把奶油的主味推上去。designboom 12月31日把这件事接到墨尔本设计周的Table Manners、Jinhyun Jeon擦过嘴唇的凸点勺，以及Goûte——先收再鼓的玻璃棒，蜂蜜要像舔手指那样舔下来。",
+  "ko": "2012년 런던 퀼론에서 조이 로플린은 금속만 다른 티스푼 일곱 개를 줬다. 금과 크롬은 맛이 거의 없고, 구리와 아연은 쓰다. 디자인붐의 12월 31일 글은 그 작업을 테이블 매너스, 입술을 스치는 진현 전의 숟가락, 꿀을 손가락처럼 핥는 유리 막대 구테로 잇는다.",
+  "src": "designboom",
+  "url": "https://www.designboom.com/design/intimacy-spoons-how-changes-taste-food-cutlery/",
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/intimacy-cutlery-spoons-change-taste-food-designboom-FB.jpg"
+ },
+ {
+  "tag": "AI",
+  "t": "Onspire: traffic while moving, game when parked",
+  "blurb": "LG morph display and wide hover HUD; a master agent holds the cabin until the car stops",
+  "en": "LG will show Onspire at CES 2027, posted on 31 December: one name for sensing, computing, connectivity, displays, and a master agent. The cognitive-display line is the wide hover HUD already covered on 23 December, plus a morph display that changes what it shows with the drive. In LG's tailgate example the glass keeps traffic while the car moves, then a richer game preview once it has stopped. Gemini App Functions sit in the agent layer. The demo is for invited carmakers; no production model is named.",
+  "zh": "LG将在CES 2027展示Onspire，12月31日发布：感知、计算、连接、显示，加上一个主代理，收在一个名字下。认知显示这一条，是12月23日已经写过的宽幅悬浮HUD，再加上一块随驾驶状态改画面的morph display。LG的赛前聚会例子里，车在动时玻璃先留交通，停稳后再给更满的比赛预览。Gemini的App Functions放在代理层。演示只给受邀车厂，没有点名量产车。",
+  "ko": "LG는 CES 2027에서 온스파이어를 보여 준다고 12월 31일 적었다. 센싱, 컴퓨팅, 연결, 디스플레이, 마스터 에이전트를 한 이름 아래 묶는다. 인지 디스플레이에는 12월 23일에 다룬 와이드 호버 HUD와, 주행에 따라 바뀌는 모프 디스플레이가 있다. 차가 움직이는 동안 유리는 교통을 남기고, 멈춘 뒤에 경기 미리보기를 준다. 시연은 초청 완성차용이고 양산 모델은 없다.",
+  "src": "LG",
+  "url": "https://www.lg.com/global/newsroom/news/vehicle-solutions/lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-vehicle/",
+  "img_url": "https://www.lg.com/content/dam/channel/wcms/global/newsroom/news/vehicle-component-solutions/lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-vehicle/main-image-desktopmobile-onspire-464.png"
+ },
+ {
+  "tag": "Micromobility",
+  "t": "Knog: the tail light wakes on its own",
+  "blurb": "250 lumens, 330 degrees, brake flash and lean cue; ModeMaker in the browser, no app",
+  "en": "Knog's Cobber Reflex Adaptive Rear Brake Light wraps 330 degrees and puts out up to 250 lumens. A motion sensor turns it on when the bike rolls and off after a set idle; deceleration brightens it as a brake lamp, and tilt changes the pattern in a lean. Nothing wires into the bike. The light weighs 39 grams, is IP67, and charges over USB-C from an 800 mAh cell. ModeMaker 2.0 is a browser page: plug in, set modes, no account. Price is $79.99. Electrek posted the ride on 30 December.",
+  "zh": "Knog的Cobber Reflex尾灯包住330度，最亮250流明。车一滚动就亮，停够设定时间后关掉；减速时变亮当刹车灯，倾斜时改图案。不用接到车上。重39克，IP67，USB-C充电。ModeMaker 2.0在浏览器里设模式，不用账号。售价79.99美元。Electrek 12月30日发稿。",
+  "ko": "노그 코버 리플렉스 후미등은 330도를 감싸고 최대 250루멘을 낸다. 자전거가 구르면 켜지고, 감속하면 브레이크등처럼 밝아지며, 기울이면 패턴이 바뀐다. 자전거 전기에 연결하지 않는다. 39그램, IP67, USB-C 충전. 모드메이커 2.0은 브라우저에서 맞추고 계정은 없다. 79.99달러. 일렉트렉이 12월 30일 올렸다.",
+  "src": "Electrek",
+  "url": "https://electrek.co/2026/12/30/i-found-the-perfect-bike-light-for-e-bike-riders-who-forget-to-turn-on-their-lights/",
+  "img_url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/knog-rear-light-head.jpg?quality=82&strip=all&resize=1200,628"
+ },
+ {
+  "tag": "Visual",
+  "t": "Necromancy: Rand's stone sits ajar",
+  "blurb": "Two cubes, sans-serif dates; Weiss sandblasts 500 words onto a turning oval or sphere",
+  "en": "Steven Heller's Daily Heller on 31 December reprints a PRINT essay on how graves are designed. Paul Rand asked Fred Troller for two heavy cubes, the top one sitting ajar, his name and dates in sans-serif, with polished stones at the base. Ali Weiss sandblasts a 500-word life onto a rotating oval, sphere or rectangle. Later stones take photo etches, team logos, even Comic Sans. Drew Dernavich has cut type and pictures into nearly 1,000 markers with a Dremel. The craft is lettering that has to stay solemn.",
+  "zh": "Steven Heller在12月31日重刊一篇PRINT旧文，谈墓碑怎么被设计。Paul Rand请Fred Troller做两块厚石，上面一块错开，名字和年份用无衬线。Ali Weiss把五百词生平喷砂到可转动的椭圆、球或矩形上。后来的碑有照片蚀刻、球队标志，甚至Comic Sans。Drew Dernavich用Dremel在近一千块碑上刻字和图像。",
+  "ko": "스티븐 헬러의 12월 31일 글은 무덤 디자인에 대한 PRINT 옛 글을 다시 싣는다. 폴 랜드는 무거운 정육면체 둘을 부탁했고, 위 돌은 비껴 앉으며 이름과 날짜는 산세리프다. 알리 바이스는 500단어 생애를 돌아가는 돌에 새긴다. 이후 비석에는 사진 에칭과 코믹 산스도 오른다. 드루 더나비치는 드레멜로 거의 1,000기에 글과 그림을 새겼다.",
+  "src": "PRINT Magazine",
+  "url": "https://www.printmag.com/daily-heller/the-daily-heller-the-design-of-necromancy/",
+  "img_url": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-30-at-9.28.57-PM.png?fit=1235%2C670&quality=80&ssl=1"
+ },
+ {
+  "tag": "Visual",
+  "t": "BAO BAO: triangle lenses hold the harbour",
+  "blurb": "Yuji Okitsu folds the bag's facets into walk-through screens at K11 MUSEA and the pier",
+  "en": "Yuji Okitsu built two lens structures for BAO BAO ISSEY MIYAKE's The Motion of Light in Hong Kong, 6 to 30 November. Modular triangles take the bag's fold from flat sheet to volume and turn it into screens. Inside K11 MUSEA a freestanding lit volume wraps the pop-up; kaleidoscope repeats shift as you walk. On the harbour promenade overlapping panels split Victoria Harbour and throw it back with the daylight. Light objects inside match the bags' size. designboom posted the project on 31 December.",
+  "zh": "Yuji Okitsu为BAO BAO ISSEY MIYAKE在香港的The Motion of Light做了两座透镜结构，展期是11月6日到30日。模块化三角把包从平面折成立体的做法，放大成屏。K11 MUSEA里一座独立发光体包住快闪店，人走动时万花筒重复会变。海滨长廊上重叠的板把维多利亚港拆开，再随日光送回来。店里的光物件按包的尺寸来做。designboom在12月31日发了这个项目。",
+  "ko": "유지 오키쓰는 홍콩에서 열린 바오 바오 이세이 미야케의 더 모션 오브 라이트, 11월 6일부터 30일까지, 를 위해 렌즈 구조 둘을 지었다. 모듈 삼각형이 가방이 평면에서 입체로 접히는 방식을 스크린으로 키운다. K11 뮤제아 안에서는 스스로 선 발광 볼륨이 팝업을 감싸고, 걸을 때마다 만화경 반복이 바뀐다. 항구 산책로의 겹친 판은 빅토리아 항을 쪼개 햇빛과 함께 되돌린다. 안의 빛 오브제는 가방 크기에 맞춘다. 디자인붐이 12월 31일 이 프로젝트를 올렸다.",
+  "src": "designboom",
+  "url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
+  "img_url": "https://www.designboom.com/twitterimages/uploads/2026/12/yuji-okitsu-bao-bao-issey-miyake-geometric-bag-optical-lens-installation-hong-kong-designboom-1200-1.jpg"
+ },
+ {
+  "tag": "Visual",
+  "t": "Millman: Europa waveforms on a snowboard",
+  "blurb": "H2O(s) keeps 103 spoken waters; GILSON recuts the vault plate for skis that will scratch",
+  "en": "PRINT posted Amelia Nash's interview with Debbie Millman on 22 December. In 2021 Millman drew NASA's Europa Clipper vault plate: waveforms of the word water in 103 languages, around the ASL sign. GILSON Snow now prints that artwork on skis and a snowboard as H2O(s). The plate is a triangle; the boards are long and meant to move, so scale and placement were redrawn rather than stamped. Millman says she would rather find a scratched board in ten years than a perfect one.",
+  "zh": "PRINT在12月22日刊出Debbie Millman访谈。2021年她为NASA的Europa Clipper舱板作画：103种语言里“水”的声波，围着美国手语的水。GILSON Snow把这件作品印到滑雪板和双板上，系列名H2O(s)。原板是三角，雪板要动，比例和位置是重画的。Millman说十年后更想看到有划痕的板。",
+  "ko": "프린트는 12월 22일 데비 밀먼 인터뷰를 올렸다. 2021년 밀먼은 유로파 클리퍼 볼트 플레이트에 103개 언어의 water 파형을 그렸다. 길슨 스노는 그 그림을 스키와 스노보드에 H2O(s)로 올린다. 원판은 삼각형이고 보드는 움직이므로 크기와 배치는 다시 그렸다. 밀먼은 흠집 난 보드를 보고 싶다고 한다.",
+  "src": "PRINT Magazine",
+  "url": "https://www.printmag.com/uncategorized/from-the-catskills-to-the-cosmos-and-back-again/",
+  "img_url": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/GILSONxDM_cover.jpg?fit=1920%2C1080&quality=89&ssl=1"
+ },
+ {
+  "tag": "Realtime",
+  "t": "PRIMAL: comic ink on a 3D bust",
+  "blurb": "Pinaud paints Tooth Wu's warrior in 3DCoat; inverted-hull outline, thickness drawn by nodes",
+  "en": "Quentin Pinaud spent about a month turning Tooth Wu's illustration into PRIMAL, a hand-painted bust. He sculpted in ZBrush, blocked hair strand by strand, and laid UVs across six 4K UDIM tiles so the face kept a full tile. Colour was painted in 3DCoat. Comic lines sit on the mesh; the outer contour is an inverted hull whose thickness changes. Final frames are Marmoset, Lambert plus emissive so the paint still takes a rim light. 80 Level posted the breakdown on 31 December.",
+  "zh": "Quentin Pinaud用大约一个月，把Tooth Wu的插画做成手绘胸像PRIMAL。ZBrush里雕，头发一缕缕搭，UV铺在六张4K UDIM上，脸独占一张。颜色在3DCoat里画。漫画线在网格上；外轮廓是法线反转的壳，粗细会变。成图在Marmoset。80 Level在12月31日发了拆解。",
+  "ko": "캉탱 피노는 약 한 달 동안 투스 우의 일러스트를 손으로 칠한 흉상 PRIMAL로 옮겼다. 지브러시로 조각하고 UV를 4K UDIM 여섯 장에 나눴다. 색은 3DCoat에서 칠했다. 바깥 윤곽은 두께가 바뀌는 인버티드 헐이다. 최종 프레임은 마모셋이다. 80레벨이 12월 31일 분해를 올렸다.",
+  "src": "80 Level",
+  "url": "https://80.lv/articles/creating-tribal-inspired-female-warrior-character-portrait-in-3d",
+  "img_url": "https://cdn.80.lv/api/upload/meta/51656/images/6b2e536d9b7d2/contain_1200x630.jpg"
+ },
+ {
+  "tag": "Realtime",
+  "t": "Parting Placer: click a braid line on",
+  "blurb": "Hover the scalp, drop a part; bake colour, roughness and normals for a game mesh",
+  "en": "Ebonix's Parting Placer Tool puts braid, cornrow and loc partings onto a head mesh in Blender 4.4 or newer. You hover and click; the line projects onto the scalp and does not deform the mesh. Masks run from sharp squares to triangles, and you can load your own. It ignores UVs, so partings stay even on a curved skull. Then you bake colour, roughness and normals for export. Mirrored geometry will not bake. 80 Level posted the tool on 31 December.",
+  "zh": "Ebonix的Parting Placer Tool在Blender 4.4或更新版本里，把头皮上的辫、玉米垄和脏辫分缝放到头部网格上。悬停再点一下，线从顶到两侧投影上去，网格不变形。遮罩从硬边方到三角，也可以载入自己的。它不靠UV，所以弯的头骨上分缝仍均匀。图对了就烘焙颜色、粗糙度和法线，方便进游戏。镜像几何烘不出来，叠加层仍绑在原来的UV上。80 Level在12月31日发了这个工具。",
+  "ko": "에보닉스의 파팅 플레이서 툴은 블렌더 4.4 이상에서 땋기와 콘로의 가르마를 머리 메시에 올린다. 클릭하면 선이 두피에 투영되고 메시는 변형되지 않는다. UV를 쓰지 않아 굽은 두개골에서도 가르마가 고르다. 색, 러프니스, 노멀을 구워 낸다. 80레벨이 12월 31일 올렸다.",
+  "src": "80 Level",
+  "url": "https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender",
+  "img_url": "https://cdn.80.lv/api/upload/meta/51575/images/6b291a419bf2f/contain_1200x630.jpg"
+ },
+ {
+  "tag": "Industrial",
+  "t": "Entkatert: a red ball stops the sip",
+  "blurb": "TPU sphere blocks the rim after a mouthful; the carafe's water wall makes wine look more",
+  "en": "Toni Müller, a product-design student at UdK Berlin, made Entkatert: a wine glass and a carafe that slow the drink. A red food-grade TPU sphere sits in the bowl, cuts the volume, and blocks the narrow opening after a small sip. Swirl and the same ball aerates the wine. Fill and remove it through a hole in the side. The carafe has a water jacket that magnifies the wine, cools it, and offers a second spout. Borosilicate, blown at TU Berlin. Dezeen posted it on 31 December.",
+  "zh": "柏林艺术大学产品设计学生Toni Müller做了Entkatert：一只酒杯和一只醒酒器，用来把喝酒放慢。碗里一颗食品级红色TPU球，减少容量，小啜一口后堵住窄口，让人停一下。摇杯时同一颗球给酒透气。从侧面的孔装酒、取球。不对称的碗和斜口要求开口一直朝上。醒酒器有一层水夹套，把酒看起来放大、降温，并另有出水口，让水杯挨着酒杯。硼硅玻璃，在柏林工业大学吹制。Dezeen在12月31日发了这篇。",
+  "ko": "토니 뮐러는 술을 늦추는 와인잔과 카라페, 엔트카터트를 만들었다. 빨간 TPU 구가 용량을 줄이고, 한 모금 뒤 좁은 입구를 막는다. 잔을 돌리면 같은 구가 와인을 숨 쉬게 한다. 카라페의 물 재킷은 와인을 커 보이게 하고 식힌다. 붕규산 유리. 디진이 12월 31일 올렸다.",
+  "src": "Dezeen",
+  "url": "https://www.dezeen.com/2026/12/31/toni-muller-entkatert-glassware/",
+  "img_url": "https://static-2026.dezeen.com/uploads/2026/12/toni-muller-glassware-to-stop-people-getting-drunk-design-hero-1.jpg"
+ },
+ {
+  "tag": "Design",
+  "t": "Neue Klasse: designers asked for the name",
+  "blurb": "Van Hooydonk says the 2019 studio wanted to skip a generation, not a marketing brief",
+  "en": "BMW design chief Adrian van Hooydonk told the Behind the Scenes podcast that the Neue Klasse name came from the design team, not marketing. As early as 2019 the studio wanted a break from the current language, then looked back to the 1960s Neue Klasse. The aim was to skip a generation of styling and still read as a BMW. The iX3 was the first production car on that architecture; the next M3 is expected in January. Motor1 posted the note on 31 December. The useful part is who asked for the leap, and when.",
+  "zh": "宝马设计负责人Adrian van Hooydonk说，Neue Klasse这个名字来自设计团队，不是市场部。2019年工作室就想离开当时的造型，随后回头看1960年代的Neue Klasse。目标是跳过一代造型，仍读得出是宝马。iX3是第一款量产车；下一代M3预计一月亮相。Motor1在12月31日发了这篇。",
+  "ko": "아드리안 판 호이동크는 노이에 클라쎄라는 이름이 마케팅이 아니라 디자인 팀에서 나왔다고 말했다. 2019년부터 스튜디오는 당시 언어에서 벗어나려 했고, 1960년대 이름을 다시 봤다. 목표는 한 세대를 건너뛰되 BMW로 읽히게 하는 것이었다. iX3가 첫 양산차이고, 다음 M3는 1월로 예상된다. 모터1이 12월 31일 올렸다.",
+  "src": "Motor1",
+  "url": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/"
+ },
+ {
+  "tag": "Visual",
+  "t": "Warhol: the Factory fits in a soup can",
+  "blurb": "1,117 bricks; closed it is Campbell packaging, open it is a silver studio with a disco ball",
+  "en": "HonorableImmenseWorriz's LEGO Ideas proposal puts Andy Warhol's Factory inside a Campbell's Soup can. Closed, 1,117 pieces read as oversized grocery packaging. Open, three hinged sections show silver walls, miniature pictures, a Warhol figure, a couch, a motorcycle and a disco ball. The shell and the room are one object, so the model has a reason to open. Keep the label intact and most of the interior disappears. Yanko Design posted the roundup on 31 December. It is a fan submission, not a set you can buy.",
+  "zh": "HonorableImmenseWorriz的LEGO Ideas提案把安迪·沃霍尔的工厂放进一只金宝汤罐头。合上时，1117块积木读起来像放大的食品包装。打开后，三片铰接板露出银墙、小画、沃霍尔人仔、沙发、摩托和迪斯科球。外壳和房间是同一个物件，所以模型有理由被打开。标签保持完整，里面大半就看不见。Yanko Design在12月31日发了这组盘点。这是粉丝投稿，不是能买的套装。",
+  "ko": "아너러블이멘스워리즈의 레고 아이디어 제안은 앤디 워홀의 팩토리를 캠벨 수프 캔 안에 넣는다. 닫으면 1,117피스가 커진 식품 포장으로 읽힌다. 열면 경첩 세 쪽이 은색 벽, 작은 그림, 워홀 피겨, 소파, 오토바이, 디스코 볼을 보여 준다. 껍질과 방이 한 물건이라 모델이 열릴 이유가 있다. 라벨을 그대로 두면 내부 대부분이 사라진다. 얀코 디자인이 12월 31일 이 묶음을 올렸다. 살 수 있는 세트가 아니라 팬 제출작이다.",
+  "src": "Yanko Design",
+  "url": "https://www.yankodesign.com/2026/12/31/5-lego-designs-that-turn-bricks-into-display-worthy-objects/",
+  "img_url": "https://www.yankodesign.com/images/design_news/2026/11/lego-designs-that-turn-bricks-into-display-worthy-objects/5_best_lego_yanko_design_hero.jpg"
+ }
+]
